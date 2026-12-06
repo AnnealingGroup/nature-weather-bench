@@ -2,6 +2,12 @@
 
 > **Daily dynamically updated, multi-granularity, station-verified Nature-as-Verifier weather benchmark for LLM Agents.**
 
+## Live Leaderboard
+
+![Nature Weather Bench Leaderboard](assets/leaderboard.png)
+
+*Verified against real-world NOAA AviationWeather METAR & Open-Meteo observations ([full standings & history](leaderboard/README.md) · regenerate via `scripts/generate_leaderboard_chart.py`).*
+
 ## Why Nature Weather Bench?
 
 Existing weather benchmarks either evaluate gridded NWP/AI weather models against delayed ERA5 reanalysis (e.g., WeatherBench 2, FINAL-Bench) or focus on static QA / macro prediction markets (e.g., WeatherQA, ForecastBench). **Nature Weather Bench** fills the gap specifically for **LLM & Agentic forecasting systems**:
@@ -32,7 +38,10 @@ Existing weather benchmarks either evaluate gridded NWP/AI weather models agains
 │   ├── scoring.py                    # L1/L2/L3 + Composite scoring engine
 │   └── cli.py                        # `nwb` CLI (`generate`, `settle`, `score`, `leaderboard`)
 ├── scripts/
-│   └── run_claude_deepseek_baseline.py  # Claude Code + DeepSeek agent baseline runner
+│   ├── run_claude_deepseek_baseline.py  # Claude Code + DeepSeek agent baseline runner
+│   └── generate_leaderboard_chart.py    # Artificial Analysis-style leaderboard chart generator
+├── assets/
+│   └── leaderboard.png                  # Rendered leaderboard overview chart
 ├── tasks/
 │   └── weather-forecast-eval-v1/     # Harbor-compatible evaluation task (Oracle + Nop verified)
 ├── packs/                            # Daily timestamp-locked benchmark packs
