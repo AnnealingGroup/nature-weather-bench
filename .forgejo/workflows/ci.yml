@@ -1,0 +1,115 @@
+name: CI & Meta-Validator (Forgejo)
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    paths:
+      - "tasks/**"
+      - "src/**"
+      - "tests/**"
+      - "harbor.yaml"
+      - ".forgejo/workflows/ci.yml"
+      - ".github/workflows/ci.yml"
+  workflow_dispatch:
+    inputs:
+      task_path:
+        description: "Optional single Harbor task directory (e.g. tasks/weather-forecast-eval-v1)"
+        required: false
+        default: ""
+
+jobs:
+  unit-tests:
+    name: Python Unit Tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Run unit tests
+        run: |
+          python3 --version
+          PYTHONPATH=src python3 -m unittest discover -s tests -v
+
+  validate:
+    name: Harbor Task Meta-Validator (L1 + L2)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Checkout AnnealingGroup/meta-validator (v1)
+        uses: actions/checkout@v4
+        with:
+          repository: AnnealingGroup/meta-validator
+          ref: v1
+          path: .meta-validator
+          token: ${{ secrets.META_VALIDATOR_TOKEN || github.token }}
+
+      - name: Discover Harbor Tasks
+        id: discover
+        env:
+          IN_TASK_PATH: ${{ inputs.task_path || '' }}
+        run: |
+          python3 - <<'PY'
+          import json, os, pathlib
+
+          raw = os.environ.get("IN_TASK_PATH", "").strip()
+          root = pathlib.Path(raw) if raw else pathlib.Path("tasks")
+          discovered = []
+          if (root / "task.toml").is_file():
+              discovered.append(root.as_posix())
+          elif root.is_dir():
+              discovered = sorted(p.parent.as_posix() for p in root.rglob("task.toml"))
+
+          if not discovered:
+              raise SystemExit(f"No Harbor tasks found under {root}")
+
+          print("Discovered Harbor tasks:", discovered)
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as fh:
+              fh.write(f"tasks_list={' '.join(discovered)}\n")
+              fh.write(f"tasks_json={json.dumps(discovered)}\n")
+          PY
+
+      - name: L1 Static Preflight (Strict Canary)
+        env:
+          TASKS_LIST: ${{ steps.discover.outputs.tasks_list }}
+        run: |
+          set -euo pipefail
+          for task in $TASKS_LIST; do
+            echo "=== L1 Preflight: ${task} ==="
+            python3 .meta-validator/scripts/preflight.py --require-canary "$task"
+            python3 .meta-validator/scripts/preflight.py --require-canary --markdown "$task" >> "$GITHUB_STEP_SUMMARY"
+          done
+
+      - name: Setup uv & Harbor CLI
+        run: |
+          curl -LsSf https://astral.sh/uv/install.sh | sh
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+          export PATH="$HOME/.local/bin:$PATH"
+          uv tool install harbor
+          harbor --version || harbor --help | head -n 5
+
+      - name: L2 Execution Gate (Docker Build + Harbor Oracle & Nop)
+        env:
+          TASKS_LIST: ${{ steps.discover.outputs.tasks_list }}
+          ORACLE_MIN_REWARD: "1.0"
+          NOP_MAX_REWARD: "0.0"
+          OUT_DIR: "harbor-output"
+        run: |
+          set -euo pipefail
+          export PATH="$HOME/.local/bin:$PATH"
+          for task in $TASKS_LIST; do
+            echo "=== L1+L2 run_smoke.sh: ${task} ==="
+            bash .meta-validator/scripts/run_smoke.sh "$task"
+          done
+
+      - name: Upload Harbor Artifacts
+        if: always()
+        continue-on-error: true
+        uses: https://code.forgejo.org/forgejo/upload-artifact@v4
+        with:
+          name: harbor-validation-nature-weather-bench
+          path: harbor-output/
+          if-no-files-found: ignore
+          retention-days: 14
