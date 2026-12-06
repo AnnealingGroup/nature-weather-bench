@@ -1,0 +1,203 @@
+{
+  "model": "ncep_aigfs025",
+  "track": "track_b",
+  "pack_date": "2026-12-05",
+  "external_source": {
+    "api": "open-meteo-previous-runs-api (previous_day1)",
+    "display_name": "NOAA AIGFS 0.25° (AI)",
+    "provider": "NOAA NCEP",
+    "model_type": "ai_weather",
+    "benchmark_ref": "FINAL-Bench / Open-Meteo"
+  },
+  "l1_station": {
+    "ZBAA": {
+      "2026-12-06": {
+        "tmax_c": 1.5,
+        "tmin_c": -1.1,
+        "precip_mm": 10.82,
+        "max_wind_kt": 4.4
+      }
+    },
+    "ZGSZ": {
+      "2026-12-06": {
+        "tmax_c": 29.5,
+        "tmin_c": 24.0,
+        "precip_mm": 0.0,
+        "max_wind_kt": 12.8
+      }
+    },
+    "ZWWW": {
+      "2026-12-06": {
+        "tmax_c": -6.9,
+        "tmin_c": -12.9,
+        "precip_mm": 0.0,
+        "max_wind_kt": 3.9
+      }
+    },
+    "ZHHH": {
+      "2026-12-06": {
+        "tmax_c": 14.0,
+        "tmin_c": 6.3,
+        "precip_mm": 8.71,
+        "max_wind_kt": 13.2
+      }
+    },
+    "FAOR": {
+      "2026-12-06": {
+        "tmax_c": 23.8,
+        "tmin_c": 12.1,
+        "precip_mm": 0.22,
+        "max_wind_kt": 11.7
+      }
+    },
+    "KJFK": {
+      "2026-12-06": {
+        "tmax_c": 13.7,
+        "tmin_c": 6.5,
+        "precip_mm": 0.12,
+        "max_wind_kt": 11.2
+      }
+    },
+    "KMIA": {
+      "2026-12-06": {
+        "tmax_c": 28.5,
+        "tmin_c": 24.9,
+        "precip_mm": 0.12,
+        "max_wind_kt": 9.4
+      }
+    },
+    "LEMD": {
+      "2026-12-06": {
+        "tmax_c": 10.2,
+        "tmin_c": 5.2,
+        "precip_mm": 0.0,
+        "max_wind_kt": 14.6
+      }
+    },
+    "EFHK": {
+      "2026-12-06": {
+        "tmax_c": 4.4,
+        "tmin_c": 2.0,
+        "precip_mm": 0.0,
+        "max_wind_kt": 10.5
+      }
+    },
+    "KORD": {
+      "2026-12-06": {
+        "tmax_c": 9.1,
+        "tmin_c": 6.3,
+        "precip_mm": 15.2,
+        "max_wind_kt": 15.0
+      }
+    },
+    "NZAA": {
+      "2026-12-06": {
+        "tmax_c": 22.3,
+        "tmin_c": 17.5,
+        "precip_mm": 0.49,
+        "max_wind_kt": 13.8
+      }
+    },
+    "RJCC": {
+      "2026-12-06": {
+        "tmax_c": 2.2,
+        "tmin_c": -1.5,
+        "precip_mm": 0.0,
+        "max_wind_kt": 10.5
+      }
+    }
+  },
+  "l2_events": {
+    "ZBAA": {
+      "2026-12-06": {
+        "snow_prob": 0.99,
+        "heavy_rain_prob": 0.5713,
+        "cold_snap_prob": 0.1824
+      }
+    },
+    "ZGSZ": {
+      "2026-12-06": {
+        "snow_prob": 0.03,
+        "heavy_rain_prob": 0.0293,
+        "cold_snap_prob": 0.01
+      }
+    },
+    "ZWWW": {
+      "2026-12-06": {
+        "snow_prob": 0.03,
+        "heavy_rain_prob": 0.0293,
+        "cold_snap_prob": 0.0139
+      }
+    },
+    "ZHHH": {
+      "2026-12-06": {
+        "snow_prob": 0.03,
+        "heavy_rain_prob": 0.389,
+        "cold_snap_prob": 0.3543
+      }
+    },
+    "FAOR": {
+      "2026-12-06": {
+        "snow_prob": 0.03,
+        "heavy_rain_prob": 0.0316,
+        "cold_snap_prob": 0.1571
+      }
+    },
+    "KJFK": {
+      "2026-12-06": {
+        "snow_prob": 0.03,
+        "heavy_rain_prob": 0.0305,
+        "cold_snap_prob": 0.4551
+      }
+    },
+    "KMIA": {
+      "2026-12-06": {
+        "snow_prob": 0.03,
+        "heavy_rain_prob": 0.0305,
+        "cold_snap_prob": 0.0448
+      }
+    },
+    "LEMD": {
+      "2026-12-06": {
+        "snow_prob": 0.03,
+        "heavy_rain_prob": 0.0293,
+        "cold_snap_prob": 0.01
+      }
+    },
+    "EFHK": {
+      "2026-12-06": {
+        "snow_prob": 0.03,
+        "heavy_rain_prob": 0.0293,
+        "cold_snap_prob": 0.0377
+      }
+    },
+    "KORD": {
+      "2026-12-06": {
+        "snow_prob": 0.03,
+        "heavy_rain_prob": 0.8606,
+        "cold_snap_prob": 0.201
+      }
+    },
+    "NZAA": {
+      "2026-12-06": {
+        "snow_prob": 0.03,
+        "heavy_rain_prob": 0.0346,
+        "cold_snap_prob": 0.0704
+      }
+    },
+    "RJCC": {
+      "2026-12-06": {
+        "snow_prob": 0.03,
+        "heavy_rain_prob": 0.0293,
+        "cold_snap_prob": 0.01
+      }
+    }
+  },
+  "l3_gradients": {
+    "KJFK-KMIA": {
+      "2026-12-06": {
+        "delta_tmax_c": -14.8
+      }
+    }
+  }
+}

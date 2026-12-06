@@ -1,0 +1,296 @@
+{
+  "synced_at_utc": "2026-12-06T05:31:20Z",
+  "pack_date": "2026-12-05",
+  "target_date": "2026-12-06",
+  "aligned_sources": [
+    {
+      "name": "Open-Meteo Previous Runs API (Global AI & Agency NWP Suite)",
+      "status": "fully_aligned_12_stations",
+      "models_synced": [
+        "ecmwf_aifs025_single",
+        "ncep_aigfs025",
+        "ecmwf_ifs",
+        "ukmo_seamless",
+        "jma_seamless",
+        "meteofrance_seamless",
+        "cma_grapes_global",
+        "gem_seamless"
+      ],
+      "alignment": "Exact same 12 ICAO airport coordinates, exact same 2026-12-06 UTC calendar day, T+1 (previous_day1) archived forecasts scored on all 85 L1/L2/L3 items against locked NOAA METAR + Open-Meteo ground truth."
+    },
+    {
+      "name": "FINAL-Bench Global Weather Model Leaderboard (Hugging Face)",
+      "url": "https://huggingface.co/spaces/FINAL-Bench/Weather-Model-Leaderboard",
+      "fetched_from": "https://huggingface.co/spaces/FINAL-Bench/Weather-Model-Leaderboard/resolve/main/outlook.json",
+      "issued_utc": "2026-12-06T01:40Z",
+      "status": "partially_aligned_5_overlapping_cities",
+      "overlapping_cities": [
+        "Beijing (ZBAA)",
+        "New York (KJFK)",
+        "Chicago (KORD)",
+        "Madrid (LEMD)",
+        "Johannesburg (FAOR)"
+      ],
+      "alignment_notes": "Shares 5/12 cities (Beijing, New York, Chicago, Madrid, Johannesburg) and 2026-12-06 target date; differs in coordinate (city center vs ICAO airport), calendar boundary (local day vs UTC day), and primary truth (ERA5 reanalysis vs real-time NOAA METAR). Darwin-Prediction-Weather daily predictions are not exported in outlook.json, so its 2026 YTD 24-city 1-day RMSE is cited as reference."
+    }
+  ],
+  "non_alignable_benchmarks": [
+    {
+      "name": "WeatherBench 2 (Google Research)",
+      "url": "https://sites.research.google/weatherbench/",
+      "reason": "Offline historical gridded benchmark anchored on 2020 ERA5 reanalysis (0.25°/1.5° global grids); no live 2026-12-06 station-level point forecasts."
+    },
+    {
+      "name": "Operational WeatherBench (Brightband / WeatherBench-X)",
+      "url": "https://www.brightband.com/",
+      "reason": "Live daily gridded verification against ECMWF IFS operational analysis rather than public ICAO airport METAR point forecasts for our 12 stations."
+    },
+    {
+      "name": "Kalshi (KXHIGH*) & Polymarket Weather Markets",
+      "reason": "Binary temperature-bucket contracts in °F settled via US NWS Daily Climate Reports (e.g., Central Park / Midway / Miami) in local time, covering only a handful of US cities (no China/Europe/Asia/Southern Hemisphere stations); public APIs are also network/geo-restricted from this host."
+    },
+    {
+      "name": "Prophet Arena & ForecastBench (FRI)",
+      "url": "https://www.forecastbench.org/",
+      "reason": "General-purpose LLM event forecasting leaderboards scored by Brier Score / simulated PnL on bi-weekly or Kalshi-derived binary questions; no daily continuous station-level Tmax/Tmin/precip/wind/snow outputs aligned to 2026-12-06."
+    }
+  ],
+  "final_bench_5city_2026_12_06": {
+    "cities": [
+      {
+        "city": "Beijing",
+        "icao": "ZBAA",
+        "target_date": "2026-12-06",
+        "nwb_metar_tmax_c": 3.0,
+        "final_bench_obs_tmax_c": 4.9,
+        "claude_code_deepseek_track_b_tmax_c": 2.6,
+        "final_bench_source_bucket": "recent (lead=1d, local calendar day)",
+        "final_bench_model_tmax_c": {
+          "ecmwf_ifs025": 3.9,
+          "ecmwf_aifs025_single": 3.6,
+          "gfs_seamless": 5.3,
+          "ncep_aigfs025": 2.6,
+          "icon_seamless": 3.4,
+          "jma_seamless": 3.6,
+          "gem_seamless": 0.3,
+          "metno_seamless": 5.3
+        }
+      },
+      {
+        "city": "New York",
+        "icao": "KJFK",
+        "target_date": "2026-12-06",
+        "nwb_metar_tmax_c": 15.0,
+        "final_bench_obs_tmax_c": null,
+        "claude_code_deepseek_track_b_tmax_c": 15.8,
+        "final_bench_source_bucket": "outlook (day+1, local calendar day; UTC- city)",
+        "final_bench_model_tmax_c": {
+          "ecmwf_ifs025": 11.4,
+          "ecmwf_aifs025_single": 12.1,
+          "gfs_seamless": 11.6,
+          "ncep_aigfs025": 12.9,
+          "icon_seamless": 12.5,
+          "jma_seamless": 13.3,
+          "gem_seamless": 13.8,
+          "metno_seamless": 12.3
+        }
+      },
+      {
+        "city": "Chicago",
+        "icao": "KORD",
+        "target_date": "2026-12-06",
+        "nwb_metar_tmax_c": 10.1,
+        "final_bench_obs_tmax_c": null,
+        "claude_code_deepseek_track_b_tmax_c": 10.3,
+        "final_bench_source_bucket": "outlook (day+1, local calendar day; UTC- city)",
+        "final_bench_model_tmax_c": {
+          "ecmwf_ifs025": 9.7,
+          "ecmwf_aifs025_single": 10.1,
+          "gfs_seamless": 9.2,
+          "ncep_aigfs025": 8.7,
+          "icon_seamless": 10.2,
+          "jma_seamless": 6.3,
+          "gem_seamless": 9.9,
+          "metno_seamless": 10.3
+        }
+      },
+      {
+        "city": "Madrid",
+        "icao": "LEMD",
+        "target_date": "2026-12-06",
+        "nwb_metar_tmax_c": 4.0,
+        "final_bench_obs_tmax_c": 4.7,
+        "claude_code_deepseek_track_b_tmax_c": 10.2,
+        "final_bench_source_bucket": "recent (lead=1d, local calendar day)",
+        "final_bench_model_tmax_c": {
+          "ecmwf_ifs025": 10.7,
+          "ecmwf_aifs025_single": 10.2,
+          "gfs_seamless": 11.1,
+          "ncep_aigfs025": 9.9,
+          "icon_seamless": 10.7,
+          "jma_seamless": 10.1,
+          "gem_seamless": 10.7,
+          "metno_seamless": 10.6
+        }
+      },
+      {
+        "city": "Johannesburg",
+        "icao": "FAOR",
+        "target_date": "2026-12-06",
+        "nwb_metar_tmax_c": 17.0,
+        "final_bench_obs_tmax_c": 15.4,
+        "claude_code_deepseek_track_b_tmax_c": 25.0,
+        "final_bench_source_bucket": "recent (lead=1d, local calendar day)",
+        "final_bench_model_tmax_c": {
+          "ecmwf_ifs025": 24.6,
+          "ecmwf_aifs025_single": 24.8,
+          "gfs_seamless": 24.8,
+          "ncep_aigfs025": 23.9,
+          "icon_seamless": 23.4,
+          "jma_seamless": 19.6,
+          "gem_seamless": 26.6,
+          "metno_seamless": 24.3
+        }
+      }
+    ],
+    "summary_vs_nwb_metar": [
+      {
+        "model": "jma_seamless",
+        "source": "FINAL-Bench outlook.json (local day, city-center)",
+        "n_cities": 5,
+        "tmax_mae_c": 2.96,
+        "tmax_rmse_c": 3.512
+      },
+      {
+        "model": "claude-code-deepseek-track_b",
+        "source": "Nature Weather Bench (UTC METAR)",
+        "n_cities": 5,
+        "tmax_mae_c": 3.12,
+        "tmax_rmse_c": 4.545
+      },
+      {
+        "model": "icon_seamless",
+        "source": "FINAL-Bench outlook.json (local day, city-center)",
+        "n_cities": 5,
+        "tmax_mae_c": 3.22,
+        "tmax_rmse_c": 4.296
+      },
+      {
+        "model": "ncep_aigfs025",
+        "source": "FINAL-Bench outlook.json (local day, city-center)",
+        "n_cities": 5,
+        "tmax_mae_c": 3.34,
+        "tmax_rmse_c": 4.218
+      },
+      {
+        "model": "ecmwf_aifs025_single",
+        "source": "FINAL-Bench outlook.json (local day, city-center)",
+        "n_cities": 5,
+        "tmax_mae_c": 3.5,
+        "tmax_rmse_c": 4.649
+      },
+      {
+        "model": "metno_seamless",
+        "source": "FINAL-Bench outlook.json (local day, city-center)",
+        "n_cities": 5,
+        "tmax_mae_c": 3.82,
+        "tmax_rmse_c": 4.679
+      },
+      {
+        "model": "ecmwf_ifs025",
+        "source": "FINAL-Bench outlook.json (local day, city-center)",
+        "n_cities": 5,
+        "tmax_mae_c": 3.84,
+        "tmax_rmse_c": 4.829
+      },
+      {
+        "model": "gem_seamless",
+        "source": "FINAL-Bench outlook.json (local day, city-center)",
+        "n_cities": 5,
+        "tmax_mae_c": 4.08,
+        "tmax_rmse_c": 5.4
+      },
+      {
+        "model": "gfs_seamless",
+        "source": "FINAL-Bench outlook.json (local day, city-center)",
+        "n_cities": 5,
+        "tmax_mae_c": 4.3,
+        "tmax_rmse_c": 5.078
+      }
+    ]
+  },
+  "final_bench_2026_ytd_reference": [
+    {
+      "rank": 1,
+      "model": "Darwin-Prediction-Weather",
+      "developer": "VIDRAFT",
+      "type": "AI (Fusion)",
+      "tmax_rmse_1d_c": 0.84,
+      "tmin_rmse_1d_c": 0.91
+    },
+    {
+      "rank": 2,
+      "model": "ECMWF AIFS",
+      "developer": "ECMWF",
+      "type": "AI",
+      "tmax_rmse_1d_c": 1.36,
+      "tmin_rmse_1d_c": 1.52
+    },
+    {
+      "rank": 3,
+      "model": "ICON",
+      "developer": "DWD",
+      "type": "Physics",
+      "tmax_rmse_1d_c": 1.44,
+      "tmin_rmse_1d_c": null
+    },
+    {
+      "rank": 4,
+      "model": "ECMWF IFS",
+      "developer": "ECMWF",
+      "type": "Physics",
+      "tmax_rmse_1d_c": 1.45,
+      "tmin_rmse_1d_c": null
+    },
+    {
+      "rank": 5,
+      "model": "AIGFS",
+      "developer": "NOAA NCEP",
+      "type": "AI",
+      "tmax_rmse_1d_c": 1.56,
+      "tmin_rmse_1d_c": null
+    },
+    {
+      "rank": 6,
+      "model": "MET Nordic / IFS",
+      "developer": "MET Norway",
+      "type": "Physics",
+      "tmax_rmse_1d_c": 1.61,
+      "tmin_rmse_1d_c": null
+    },
+    {
+      "rank": 7,
+      "model": "GFS",
+      "developer": "NOAA NCEP",
+      "type": "Physics",
+      "tmax_rmse_1d_c": 1.83,
+      "tmin_rmse_1d_c": null
+    },
+    {
+      "rank": 8,
+      "model": "JMA GSM",
+      "developer": "JMA",
+      "type": "Physics",
+      "tmax_rmse_1d_c": 1.92,
+      "tmin_rmse_1d_c": null
+    },
+    {
+      "rank": 9,
+      "model": "GEM",
+      "developer": "ECCC",
+      "type": "Physics",
+      "tmax_rmse_1d_c": 2.03,
+      "tmin_rmse_1d_c": null
+    }
+  ]
+}

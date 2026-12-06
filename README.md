@@ -6,7 +6,22 @@
 
 ![Nature Weather Bench Leaderboard](assets/leaderboard.png)
 
-*Verified against real-world NOAA AviationWeather METAR & Open-Meteo observations ([full standings & history](leaderboard/README.md) · regenerate via `scripts/generate_leaderboard_chart.py`).*
+*15 models verified on the exact same 12 ICAO stations & `2026-12-05 → 2026-12-06` UTC window against NOAA AviationWeather METAR & Open-Meteo observations ([full standings](leaderboard/README.md) · sync external baselines via `scripts/sync_external_benchmarks.py` · regenerate charts via `scripts/generate_leaderboard_chart.py`).*
+
+## External Public Benchmark Alignment
+
+![External Public Benchmark Comparison](assets/external_benchmarks_comparison.png)
+
+We audited major public weather & forecasting leaderboards for **"same station/city, same target date (`2026-12-06`), same continuous physical targets"** comparability (full machine-readable audit in [external_benchmarks/public_benchmarks_sync.json](external_benchmarks/public_benchmarks_sync.json)):
+
+| Public Benchmark / Source | Alignment Status | Overlap & Key Findings |
+| --- | :---: | --- |
+| **Open-Meteo Previous Runs API** (`previous_day1` archived T+1) | **Full (12/12 stations)** | Synced 8 operational AI & national NWP models (`ECMWF AIFS 0.25° AI`, `NOAA AIGFS 0.25° AI`, `UKMO Unified Model`, `ECMWF IFS 9km`, `JMA GSM`, `Météo-France ARPEGE`, `CMA GRAPES Global`, `ECCC GEM`) into the unified 15-model leaderboard above. `Claude Code + DeepSeek (Track B)` ranks **#1 overall (0.765)** and **#1 Tmax MAE (1.85°C)**, edging `ECMWF IFS 0.25°` (0.761), `UKMO` (0.732, best L2 Brier `0.0405`), and `ECMWF AIFS AI` (0.713, Tmax `1.88°C`). |
+| **[FINAL-Bench Weather Leaderboard](https://huggingface.co/spaces/FINAL-Bench/Weather-Model-Leaderboard)** (Hugging Face) | **Partial (5/12 cities)** | Shares 5 cities (`Beijing/ZBAA`, `New York/KJFK`, `Chicago/KORD`, `Madrid/LEMD`, `Johannesburg/FAOR`) on `2026-12-06`. Across those 5 overlapping cities vs. NWB METAR, `Claude Code + DeepSeek (Track B)` achieves **3.12°C Tmax MAE (#2)**, behind FINAL-Bench `JMA GSM` (2.96°C) and ahead of `ICON` (3.22°C), `NOAA AIGFS` (3.34°C), `ECMWF AIFS` (3.50°C), `ECMWF IFS` (3.84°C), and `GFS` (4.30°C). Note: FINAL-Bench uses city-center local-day ERA5 reanalysis (and does not export daily `Darwin-Prediction-Weather` forecasts in `outlook.json`, so its 2026 YTD 24-city RMSE `0.84°C` is shown as reference). |
+| **WeatherBench 2** (Google Research) | **Not alignable** | Offline historical gridded benchmark (`0.25°`/`1.5°` global fields) anchored on **2020 ERA5 reanalysis**; no live `2026-12-06` station point forecasts. |
+| **Operational WeatherBench** (Brightband / WBX) | **Not alignable** | Live daily gridded scoring against ECMWF IFS operational analysis; does not publish ICAO airport METAR point forecasts for our 12 stations. |
+| **Kalshi (`KXHIGH*`) & Polymarket Weather** | **Not alignable** | Binary °F temperature-bucket contracts settled via US NWS Daily Climate Reports (e.g., Central Park / Midway / Miami) in local time, covering only a handful of US cities (no China/Europe/Asia/Southern Hemisphere coverage) and API-restricted from this host. |
+| **Prophet Arena & ForecastBench (FRI)** | **Not alignable** | General-purpose LLM event forecasting benchmarks (Brier Score / simulated market PnL over bi-weekly or Kalshi binary questions); no daily continuous station-level Tmax/Tmin/precip/wind/snow forecasts aligned to `2026-12-06`. |
 
 ## Why Nature Weather Bench?
 
@@ -39,9 +54,13 @@ Existing weather benchmarks either evaluate gridded NWP/AI weather models agains
 │   └── cli.py                        # `nwb` CLI (`generate`, `settle`, `score`, `leaderboard`)
 ├── scripts/
 │   ├── run_claude_deepseek_baseline.py  # Claude Code + DeepSeek agent baseline runner
+│   ├── sync_external_benchmarks.py      # Sync Open-Meteo Previous Runs + FINAL-Bench snapshots
 │   └── generate_leaderboard_chart.py    # Artificial Analysis-style leaderboard chart generator
 ├── assets/
-│   └── leaderboard.png                  # Rendered leaderboard overview chart
+│   ├── leaderboard.png                  # Rendered 15-model unified leaderboard chart
+│   └── external_benchmarks_comparison.png # FINAL-Bench 5-city overlap & 2026 YTD reference
+├── external_benchmarks/
+│   └── public_benchmarks_sync.json      # Machine-readable cross-benchmark alignment & audit
 ├── tasks/
 │   └── weather-forecast-eval-v1/     # Harbor-compatible evaluation task (Oracle + Nop verified)
 ├── packs/                            # Daily timestamp-locked benchmark packs

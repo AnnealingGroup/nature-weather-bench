@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-06T05:19:31Z",
+  "updated_at_utc": "2026-12-06T05:31:17Z",
   "standings": [
     {
       "model": "claude-code-deepseek-track_b",
@@ -38,6 +38,18 @@
       "l3_grad_mae_c": 0.33
     },
     {
+      "model": "ukmo_seamless",
+      "track": "track_b",
+      "packs_evaluated": 1,
+      "composite_score": 0.7324,
+      "tmax_mae_c": 2.05,
+      "tmin_mae_c": 2.1667,
+      "precip_mae_mm": 1.3333,
+      "wind_mae_kt": 1.9833,
+      "l2_brier": 0.0405,
+      "l3_grad_mae_c": 0.0
+    },
+    {
       "model": "gfs_seamless",
       "track": "track_b",
       "packs_evaluated": 1,
@@ -50,6 +62,18 @@
       "l3_grad_mae_c": 0.1
     },
     {
+      "model": "ecmwf_aifs025_single",
+      "track": "track_b",
+      "packs_evaluated": 1,
+      "composite_score": 0.713,
+      "tmax_mae_c": 1.875,
+      "tmin_mae_c": 1.725,
+      "precip_mae_mm": 1.4425,
+      "wind_mae_kt": 2.4333,
+      "l2_brier": 0.0662,
+      "l3_grad_mae_c": 0.2
+    },
+    {
       "model": "icon_seamless",
       "track": "track_b",
       "packs_evaluated": 1,
@@ -60,6 +84,78 @@
       "wind_mae_kt": 2.65,
       "l2_brier": 0.059,
       "l3_grad_mae_c": 1.1
+    },
+    {
+      "model": "ecmwf_ifs",
+      "track": "track_b",
+      "packs_evaluated": 1,
+      "composite_score": 0.7057,
+      "tmax_mae_c": 2.0833,
+      "tmin_mae_c": 1.7,
+      "precip_mae_mm": 1.975,
+      "wind_mae_kt": 2.0833,
+      "l2_brier": 0.0535,
+      "l3_grad_mae_c": 0.5
+    },
+    {
+      "model": "jma_seamless",
+      "track": "track_b",
+      "packs_evaluated": 1,
+      "composite_score": 0.6728,
+      "tmax_mae_c": 2.1,
+      "tmin_mae_c": 2.55,
+      "precip_mae_mm": 0.7258,
+      "wind_mae_kt": 3.7667,
+      "l2_brier": 0.0446,
+      "l3_grad_mae_c": 2.0
+    },
+    {
+      "model": "ncep_aigfs025",
+      "track": "track_b",
+      "packs_evaluated": 1,
+      "composite_score": 0.6378,
+      "tmax_mae_c": 2.15,
+      "tmin_mae_c": 2.2,
+      "precip_mae_mm": 1.2783,
+      "wind_mae_kt": 3.1,
+      "l2_brier": 0.0779,
+      "l3_grad_mae_c": 2.2
+    },
+    {
+      "model": "meteofrance_seamless",
+      "track": "track_b",
+      "packs_evaluated": 1,
+      "composite_score": 0.6261,
+      "tmax_mae_c": 2.4917,
+      "tmin_mae_c": 1.975,
+      "precip_mae_mm": 1.5667,
+      "wind_mae_kt": 2.3917,
+      "l2_brier": 0.0723,
+      "l3_grad_mae_c": 3.4
+    },
+    {
+      "model": "cma_grapes_global",
+      "track": "track_b",
+      "packs_evaluated": 1,
+      "composite_score": 0.6193,
+      "tmax_mae_c": 2.5667,
+      "tmin_mae_c": 3.0083,
+      "precip_mae_mm": 0.9725,
+      "wind_mae_kt": 2.8417,
+      "l2_brier": 0.0618,
+      "l3_grad_mae_c": 3.1
+    },
+    {
+      "model": "gem_seamless",
+      "track": "track_b",
+      "packs_evaluated": 1,
+      "composite_score": 0.6076,
+      "tmax_mae_c": 2.6083,
+      "tmin_mae_c": 3.7667,
+      "precip_mae_mm": 1.6667,
+      "wind_mae_kt": 2.7417,
+      "l2_brier": 0.0589,
+      "l3_grad_mae_c": 1.7
     },
     {
       "model": "persistence",
