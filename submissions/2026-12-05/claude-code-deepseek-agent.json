@@ -1,0 +1,209 @@
+{
+  "model": "claude-code-deepseek-agent",
+  "category": "llm_agent",
+  "pack_date": "2026-12-05",
+  "l1_station": {
+    "ZBAA": {
+      "2026-12-06": {
+        "tmax_c": 4.1,
+        "tmin_c": -1.9,
+        "precip_mm": 8.0,
+        "max_wind_kt": 4.5
+      }
+    },
+    "ZGSZ": {
+      "2026-12-06": {
+        "tmax_c": 27.7,
+        "tmin_c": 23.8,
+        "precip_mm": 0.1,
+        "max_wind_kt": 10.7
+      }
+    },
+    "ZWWW": {
+      "2026-12-06": {
+        "tmax_c": -5.8,
+        "tmin_c": -10.8,
+        "precip_mm": 0.9,
+        "max_wind_kt": 3.6
+      }
+    },
+    "ZHHH": {
+      "2026-12-06": {
+        "tmax_c": 15.9,
+        "tmin_c": 7.5,
+        "precip_mm": 12.8,
+        "max_wind_kt": 12.6
+      }
+    },
+    "FAOR": {
+      "2026-12-06": {
+        "tmax_c": 24.8,
+        "tmin_c": 13.9,
+        "precip_mm": 0.5,
+        "max_wind_kt": 12.6
+      }
+    },
+    "KJFK": {
+      "2026-12-06": {
+        "tmax_c": 17.0,
+        "tmin_c": 5.8,
+        "precip_mm": 0.0,
+        "max_wind_kt": 10.8
+      }
+    },
+    "KMIA": {
+      "2026-12-06": {
+        "tmax_c": 27.7,
+        "tmin_c": 24.0,
+        "precip_mm": 0.0,
+        "max_wind_kt": 9.9
+      }
+    },
+    "LEMD": {
+      "2026-12-06": {
+        "tmax_c": 7.5,
+        "tmin_c": 3.4,
+        "precip_mm": 0.0,
+        "max_wind_kt": 8.7
+      }
+    },
+    "EFHK": {
+      "2026-12-06": {
+        "tmax_c": 6.6,
+        "tmin_c": 2.5,
+        "precip_mm": 0.0,
+        "max_wind_kt": 13.5
+      }
+    },
+    "KORD": {
+      "2026-12-06": {
+        "tmax_c": 10.3,
+        "tmin_c": 7.5,
+        "precip_mm": 20.4,
+        "max_wind_kt": 11.2
+      }
+    },
+    "NZAA": {
+      "2026-12-06": {
+        "tmax_c": 23.9,
+        "tmin_c": 18.7,
+        "precip_mm": 1.5,
+        "max_wind_kt": 18.9
+      }
+    },
+    "RJCC": {
+      "2026-12-06": {
+        "tmax_c": 1.2,
+        "tmin_c": -3.6,
+        "precip_mm": 0.0,
+        "max_wind_kt": 8.5
+      }
+    }
+  },
+  "l2_events": {
+    "ZBAA": {
+      "2026-12-06": {
+        "snow_prob": 0.702,
+        "heavy_rain_prob": 0.202,
+        "cold_snap_prob": 0.0
+      }
+    },
+    "ZGSZ": {
+      "2026-12-06": {
+        "snow_prob": 0.06,
+        "heavy_rain_prob": 0,
+        "cold_snap_prob": 0
+      }
+    },
+    "ZWWW": {
+      "2026-12-06": {
+        "snow_prob": 0.85,
+        "heavy_rain_prob": 0,
+        "cold_snap_prob": 0.0
+      }
+    },
+    "ZHHH": {
+      "2026-12-06": {
+        "snow_prob": 0.02,
+        "heavy_rain_prob": 0.769,
+        "cold_snap_prob": 0.028
+      }
+    },
+    "FAOR": {
+      "2026-12-06": {
+        "snow_prob": 0.02,
+        "heavy_rain_prob": 0,
+        "cold_snap_prob": 0.0
+      }
+    },
+    "KJFK": {
+      "2026-12-06": {
+        "snow_prob": 0.02,
+        "heavy_rain_prob": 0,
+        "cold_snap_prob": 0.0
+      }
+    },
+    "KMIA": {
+      "2026-12-06": {
+        "snow_prob": 0.02,
+        "heavy_rain_prob": 0,
+        "cold_snap_prob": 0.0
+      }
+    },
+    "LEMD": {
+      "2026-12-06": {
+        "snow_prob": 0.02,
+        "heavy_rain_prob": 0,
+        "cold_snap_prob": 0.0
+      }
+    },
+    "EFHK": {
+      "2026-12-06": {
+        "snow_prob": 0.02,
+        "heavy_rain_prob": 0,
+        "cold_snap_prob": 0.0
+      }
+    },
+    "KORD": {
+      "2026-12-06": {
+        "snow_prob": 0.02,
+        "heavy_rain_prob": 0.956,
+        "cold_snap_prob": 0.0
+      }
+    },
+    "NZAA": {
+      "2026-12-06": {
+        "snow_prob": 0.02,
+        "heavy_rain_prob": 0,
+        "cold_snap_prob": 0.0
+      }
+    },
+    "RJCC": {
+      "2026-12-06": {
+        "snow_prob": 0.02,
+        "heavy_rain_prob": 0,
+        "cold_snap_prob": 0.0
+      }
+    }
+  },
+  "l3_gradients": {
+    "KJFK-KMIA": {
+      "2026-12-06": {
+        "delta_tmax_c": -10.7
+      }
+    }
+  },
+  "agent_telemetry": {
+    "runner": "claude-code+deepseek-flash",
+    "mode": "retrospective",
+    "tools_enabled": "default (web disabled for anti-leakage)",
+    "turns": 42,
+    "duration_sec": 145.58,
+    "tool_calls_total": 17,
+    "tool_calls_by_name": {
+      "Bash": 17
+    },
+    "network_api_calls": 0,
+    "trace_file": "trajectories/2026-12-05/claude-code-deepseek-agent.trace.json"
+  }
+}

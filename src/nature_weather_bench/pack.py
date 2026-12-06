@@ -233,10 +233,10 @@ def build_deterministic_baselines(pack: dict[str, Any]) -> list[dict[str, Any]]:
 
     results: list[dict[str, Any]] = []
 
-    # 1. Persistence baseline (Track A)
+    # 1. Persistence reference baseline (sanity floor)
     pers: dict[str, Any] = {
         "model": "persistence",
-        "track": "track_a",
+        "category": "reference_baseline",
         "pack_date": pack_date,
         "l1_station": {},
         "l2_events": {},
@@ -273,11 +273,11 @@ def build_deterministic_baselines(pack: dict[str, Any]) -> list[dict[str, Any]]:
         }
     results.append(pers)
 
-    # 2. Individual NWP models (Track B)
+    # 2. Individual NWP models
     for model_name in NWP_MODELS:
         sub: dict[str, Any] = {
             "model": model_name,
-            "track": "track_b",
+            "category": "nwp_physics",
             "pack_date": pack_date,
             "l1_station": {},
             "l2_events": {},
@@ -309,10 +309,10 @@ def build_deterministic_baselines(pack: dict[str, Any]) -> list[dict[str, Any]]:
                     sub["l3_gradients"][pair["pair"]][td] = {"delta_tmax_c": round(ta - tb, 2)}
         results.append(sub)
 
-    # 3. Multi-Model Equal-Weight Ensemble Mean (Track B)
+    # 3. Multi-Model Equal-Weight Ensemble Mean
     ens: dict[str, Any] = {
         "model": "ensemble_mean",
-        "track": "track_b",
+        "category": "nwp_ensemble",
         "pack_date": pack_date,
         "l1_station": {},
         "l2_events": {},
@@ -463,32 +463,46 @@ def rebuild_leaderboard(out_root: Path) -> None:
             rows = json.loads(sc_file.read_text(encoding="utf-8"))
             all_runs.extend(rows)
 
-    # Aggregate per (model, track)
-    by_key: dict[tuple[str, str], list[dict[str, Any]]] = {}
+    # Aggregate per model (unified task leaderboard)
+    by_model: dict[str, list[dict[str, Any]]] = {}
     for r in all_runs:
-        key = (r["model"], r["track"])
-        by_key.setdefault(key, []).append(r)
+        by_model.setdefault(r["model"], []).append(r)
 
     summary: list[dict[str, Any]] = []
-    for (model, track), rows in by_key.items():
+    for model, rows in by_model.items():
         def _avg(vals: list[float | None]) -> float | None:
             clean = [v for v in vals if v is not None]
             return round(sum(clean) / len(clean), 4) if clean else None
 
-        summary.append(
-            {
-                "model": model,
-                "track": track,
-                "packs_evaluated": len(rows),
-                "composite_score": _avg([r["composite_score"] for r in rows]),
-                "tmax_mae_c": _avg([r["l1"]["tmax_c"]["mae"] for r in rows]),
-                "tmin_mae_c": _avg([r["l1"]["tmin_c"]["mae"] for r in rows]),
-                "precip_mae_mm": _avg([r["l1"]["precip_mm"]["mae"] for r in rows]),
-                "wind_mae_kt": _avg([r["l1"]["max_wind_kt"]["mae"] for r in rows]),
-                "l2_brier": _avg([r["l2"]["brier_overall"] for r in rows]),
-                "l3_grad_mae_c": _avg([r["l3"]["delta_tmax_mae"] for r in rows]),
-            }
-        )
+        category = next((r.get("category") for r in rows if r.get("category")), "nwp_physics")
+        telemetries = [r["agent_telemetry"] for r in rows if isinstance(r.get("agent_telemetry"), dict)]
+        tools_summary = "-"
+        if telemetries:
+            latest_t = telemetries[-1]
+            by_name = latest_t.get("tool_calls_by_name") or {}
+            total_calls = latest_t.get("tool_calls_total", 0)
+            if by_name:
+                parts = [f"{k}:{v}" for k, v in sorted(by_name.items())]
+                tools_summary = f"{total_calls} calls ({', '.join(parts)})"
+            else:
+                tools_summary = f"{total_calls} calls"
+
+        entry: dict[str, Any] = {
+            "model": model,
+            "category": category,
+            "packs_evaluated": len(rows),
+            "composite_score": _avg([r["composite_score"] for r in rows]),
+            "tmax_mae_c": _avg([r["l1"]["tmax_c"]["mae"] for r in rows]),
+            "tmin_mae_c": _avg([r["l1"]["tmin_c"]["mae"] for r in rows]),
+            "precip_mae_mm": _avg([r["l1"]["precip_mm"]["mae"] for r in rows]),
+            "wind_mae_kt": _avg([r["l1"]["max_wind_kt"]["mae"] for r in rows]),
+            "l2_brier": _avg([r["l2"]["brier_overall"] for r in rows]),
+            "l3_grad_mae_c": _avg([r["l3"]["delta_tmax_mae"] for r in rows]),
+            "tools_summary": tools_summary,
+        }
+        if telemetries:
+            entry["agent_telemetry"] = telemetries[-1]
+        summary.append(entry)
     summary.sort(key=lambda x: x["composite_score"] or 0.0, reverse=True)
 
     lb_dir = out_root / "leaderboard"
@@ -497,6 +511,7 @@ def rebuild_leaderboard(out_root: Path) -> None:
         json.dumps(
             {
                 "updated_at_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                "task": "unified_multi_granularity_forecast",
                 "standings": summary,
             },
             indent=2,
@@ -511,13 +526,15 @@ def rebuild_leaderboard(out_root: Path) -> None:
         "",
         f"Updated (UTC): `{datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')}`",
         "",
-        "| Rank | Model / Agent | Track | Packs | Composite ↑ | Tmax MAE (°C) ↓ | Tmin MAE (°C) ↓ | Precip MAE (mm) ↓ | L2 Brier ↓ | L3 Grad MAE (°C) ↓ |",
-        "| :---: | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |",
+        "Unified task: all models and tool-enabled agents are evaluated on the exact same daily station packs (L1 station point, L2 extreme event probabilities, L3 cross-station thermal gradients) against real-world NOAA METAR & Open-Meteo observations.",
+        "",
+        "| Rank | Model / Agent | Category | Tool Usage | Packs | Composite ↑ | Tmax MAE (°C) ↓ | Tmin MAE (°C) ↓ | Precip MAE (mm) ↓ | L2 Brier ↓ | L3 Grad MAE (°C) ↓ |",
+        "| :---: | --- | :---: | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |",
     ]
     for rank, row in enumerate(summary, start=1):
         fmt = lambda v: f"{v:.3f}" if isinstance(v, (int, float)) else "-"
         lines.append(
-            f"| {rank} | `{row['model']}` | `{row['track']}` | {row['packs_evaluated']} | "
+            f"| {rank} | `{row['model']}` | `{row['category']}` | {row.get('tools_summary', '-')} | {row['packs_evaluated']} | "
             f"**{fmt(row['composite_score'])}** | {fmt(row['tmax_mae_c'])} | {fmt(row['tmin_mae_c'])} | "
             f"{fmt(row['precip_mae_mm'])} | {fmt(row['l2_brier'])} | {fmt(row['l3_grad_mae_c'])} |"
         )

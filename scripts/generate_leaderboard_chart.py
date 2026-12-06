@@ -21,11 +21,11 @@ import numpy as np
 
 
 DISPLAY_META: dict[str, dict[str, str]] = {
-    "claude-code-deepseek-track_b": {
-        "label": "Claude Code + DeepSeek",
-        "short": "CC + DeepSeek (B)",
-        "badge": "Track B · LLM Agent",
-        "category": "agent_b",
+    "claude-code-deepseek-agent": {
+        "label": "Claude Code + DeepSeek (Tools)",
+        "short": "CC + DeepSeek",
+        "badge": "LLM Agent · Tools",
+        "category": "llm_agent",
     },
     "ecmwf_ifs025": {
         "label": "ECMWF IFS 0.25°",
@@ -36,13 +36,13 @@ DISPLAY_META: dict[str, dict[str, str]] = {
     "ensemble_mean": {
         "label": "3-Model NWP Ensemble",
         "short": "NWP Ensemble (3)",
-        "badge": "Track B · NWP Ens",
+        "badge": "NWP Ensemble",
         "category": "nwp_ens",
     },
     "ukmo_seamless": {
         "label": "UKMO Unified Model",
         "short": "UKMO (UK)",
-        "badge": "Ext NWP · UK Met",
+        "badge": "NWP · UK Met",
         "category": "nwp",
     },
     "gfs_seamless": {
@@ -54,7 +54,7 @@ DISPLAY_META: dict[str, dict[str, str]] = {
     "ecmwf_aifs025_single": {
         "label": "ECMWF AIFS 0.25° (AI)",
         "short": "ECMWF AIFS (AI)",
-        "badge": "FINAL-Bench · AI",
+        "badge": "AI Weather · ECMWF",
         "category": "ai_weather",
     },
     "icon_seamless": {
@@ -66,60 +66,53 @@ DISPLAY_META: dict[str, dict[str, str]] = {
     "ecmwf_ifs": {
         "label": "ECMWF IFS 9km HRES",
         "short": "ECMWF IFS 9km",
-        "badge": "Ext NWP · ECMWF",
+        "badge": "NWP · ECMWF",
         "category": "nwp",
     },
     "jma_seamless": {
         "label": "JMA GSM Seamless",
         "short": "JMA GSM (JP)",
-        "badge": "FINAL-Bench · NWP",
+        "badge": "NWP · JMA",
         "category": "nwp",
     },
     "ncep_aigfs025": {
         "label": "NOAA AIGFS 0.25° (AI)",
         "short": "NOAA AIGFS (AI)",
-        "badge": "FINAL-Bench · AI",
+        "badge": "AI Weather · NOAA",
         "category": "ai_weather",
     },
     "meteofrance_seamless": {
         "label": "Météo-France ARPEGE",
         "short": "Météo-France",
-        "badge": "Ext NWP · France",
+        "badge": "NWP · Météo-France",
         "category": "nwp",
     },
     "cma_grapes_global": {
         "label": "CMA GRAPES Global",
         "short": "CMA GRAPES (CN)",
-        "badge": "Ext NWP · CMA",
+        "badge": "NWP · CMA",
         "category": "nwp",
     },
     "gem_seamless": {
         "label": "ECCC GEM Seamless",
         "short": "ECCC GEM (CA)",
-        "badge": "FINAL-Bench · NWP",
+        "badge": "NWP · ECCC",
         "category": "nwp",
     },
     "persistence": {
         "label": "Persistence Baseline",
-        "short": "Persistence (A)",
-        "badge": "Track A · Obs",
-        "category": "base_a",
-    },
-    "claude-code-deepseek-track_a": {
-        "label": "Claude Code + DeepSeek (Obs)",
-        "short": "CC + DeepSeek (A)",
-        "badge": "Track A · LLM Agent",
-        "category": "agent_a",
+        "short": "Persistence",
+        "badge": "Reference Floor",
+        "category": "ref_base",
     },
 }
 
 PALETTE = {
-    "agent_b": "#4F46E5",     # Indigo (Hero LLM Agent Track B)
+    "llm_agent": "#4F46E5",   # Indigo (Hero Tool-Enabled LLM Agent)
     "ai_weather": "#10B981",  # Emerald (Operational AI Weather Models)
     "nwp_ens": "#0284C7",     # Deep Sky (NWP Ensemble)
     "nwp": "#38BDF8",         # Sky Blue (Physics NWP Models)
-    "base_a": "#94A3B8",      # Slate (Persistence)
-    "agent_a": "#F97316",     # Orange (LLM Agent Track A)
+    "ref_base": "#94A3B8",    # Slate (Persistence Reference Floor)
 }
 
 BG_PAGE = "#F8FAFC"
@@ -216,12 +209,11 @@ def generate_chart(repo_root: Path, out_path: Path) -> None:
     )
 
     legend_items = [
-        ("Track B · LLM Agent", PALETTE["agent_b"]),
+        ("LLM Agent (Full Tools)", PALETTE["llm_agent"]),
         ("AI Weather (AIFS / AIGFS)", PALETTE["ai_weather"]),
-        ("Track B · NWP Ensemble", PALETTE["nwp_ens"]),
+        ("NWP Ensemble", PALETTE["nwp_ens"]),
         ("Global NWP (9 Agencies)", PALETTE["nwp"]),
-        ("Track A · Persistence", PALETTE["base_a"]),
-        ("Track A · Pure Obs Agent", PALETTE["agent_a"]),
+        ("Reference Baseline (Persistence)", PALETTE["ref_base"]),
     ]
     x_cursor = 0.032
     by = 0.892
@@ -618,8 +610,8 @@ def generate_external_comparison_chart(repo_root: Path, out_path: Path) -> None:
     labels_l = []
     for r in summary_5c:
         m = r["model"]
-        if m == "claude-code-deepseek-track_b":
-            cols_l.append(PALETTE["agent_b"])
+        if m in ("claude-code-deepseek-agent", "claude-code-deepseek-track_b"):
+            cols_l.append(PALETTE["llm_agent"])
             labels_l.append("CC + DeepSeek (NWB)")
         elif m in ("ecmwf_aifs025_single", "ncep_aigfs025"):
             cols_l.append(PALETTE["ai_weather"])
@@ -653,7 +645,7 @@ def generate_external_comparison_chart(repo_root: Path, out_path: Path) -> None:
             ha="left",
             fontsize=8.3,
             fontweight="bold" if i == 0 else "normal",
-            color="#312E81" if r["model"] == "claude-code-deepseek-track_b" else TEXT_DARK,
+            color="#312E81" if r["model"] in ("claude-code-deepseek-agent", "claude-code-deepseek-track_b") else TEXT_DARK,
         )
 
     # Right Panel: FINAL-Bench 2026 YTD Reference (24 Cities, 1-day Tmax RMSE vs ERA5)

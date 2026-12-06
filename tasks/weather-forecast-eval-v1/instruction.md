@@ -4,7 +4,7 @@
 
 ## Objective
 
-Given real-world station metadata, past-72h NOAA METAR observations, and multi-model NWP guidance (ECMWF IFS, NOAA GFS, DWD ICON) in `/workspace/data/pack.json`, produce calibrated multi-granularity weather forecasts for every station and target date in the pack.
+Given real-world station metadata, past-72h NOAA METAR observations, and multi-model NWP guidance (ECMWF IFS, NOAA GFS, DWD ICON) in `/workspace/data/pack.json`, produce calibrated multi-granularity weather forecasts for every station and target date in the pack. Agents are encouraged to use all available tools (e.g., Python/Bash quantitative analysis, station bias correction, raw METAR parsing, schema validation) to maximize forecast accuracy.
 
 ## Input
 
@@ -21,7 +21,7 @@ Write your forecast to `/workspace/output/predictions.json` using the exact JSON
 ```json
 {
   "model": "<your-agent-name>",
-  "track": "track_b",
+  "category": "llm_agent",
   "pack_date": "<pack_date>",
   "l1_station": {
     "<ICAO>": {

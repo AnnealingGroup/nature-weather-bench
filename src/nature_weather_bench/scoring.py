@@ -29,7 +29,7 @@ def score_submission(
     Expected prediction schema:
       {
         "model": "...",
-        "track": "track_a" | "track_b",
+        "category": "llm_agent" | "ai_weather" | "nwp_ensemble" | "nwp_physics" | "reference_baseline",
         "pack_date": "YYYY-MM-DD",
         "l1_station": {
           "<ICAO>": {
@@ -178,9 +178,26 @@ def score_submission(
     completeness = round(1.0 - (total_missing / total_expected), 4) if total_expected > 0 else 0.0
     final_score = round(composite * completeness, 4)
 
-    return {
+    category = prediction.get("category")
+    if not category:
+        ext_type = (prediction.get("external_source") or {}).get("model_type")
+        if ext_type == "ai_weather":
+            category = "ai_weather"
+        elif ext_type == "nwp":
+            category = "nwp_physics"
+        elif prediction.get("model") == "persistence":
+            category = "reference_baseline"
+        elif prediction.get("model") == "ensemble_mean":
+            category = "nwp_ensemble"
+        elif "claude" in str(prediction.get("model", "")).lower() or "agent" in str(prediction.get("model", "")).lower():
+            category = "llm_agent"
+        else:
+            category = "nwp_physics"
+
+    telemetry = prediction.get("agent_telemetry")
+    res: dict[str, Any] = {
         "model": prediction.get("model", "unknown"),
-        "track": prediction.get("track", "unknown"),
+        "category": category,
         "pack_date": prediction.get("pack_date", ground_truth.get("pack_date")),
         "composite_score": final_score,
         "raw_composite": composite,
@@ -190,3 +207,6 @@ def score_submission(
         "l3": l3_metrics,
         "missing": {"l1": missing_l1, "l2": missing_l2, "l3": missing_l3},
     }
+    if isinstance(telemetry, dict):
+        res["agent_telemetry"] = telemetry
+    return res

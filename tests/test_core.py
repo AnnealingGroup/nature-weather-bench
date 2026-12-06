@@ -67,7 +67,7 @@ class TestScoringAndBaselines(unittest.TestCase):
         }
         perfect = {
             "model": "oracle",
-            "track": "track_b",
+            "category": "llm_agent",
             "pack_date": "2026-12-05",
             "l1_station": {
                 "ZBAA": {"2026-12-06": {"tmax_c": 1.0, "tmin_c": -4.0, "precip_mm": 2.0, "max_wind_kt": 10.0}}

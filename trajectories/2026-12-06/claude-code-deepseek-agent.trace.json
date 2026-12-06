@@ -1,0 +1,126 @@
+{
+  "model": "claude-code-deepseek-agent",
+  "pack_date": "2026-12-06",
+  "target_dates": [
+    "2026-12-07",
+    "2026-12-09",
+    "2026-12-13"
+  ],
+  "mode": "live",
+  "recorded_at_utc": "2026-12-06T05:46:31Z",
+  "duration_sec": 119.73,
+  "turns": 49,
+  "tool_calls_total": 21,
+  "tool_calls_by_name": {
+    "Bash": 21
+  },
+  "network_api_calls": 4,
+  "tool_events": [
+    {
+      "turn": 3,
+      "tool": "Bash",
+      "input_summary": "List working dir and inspect pack.json structure: ls -la && python3 -I -c \" import json d=json.load(open('pack.json')) print(type(d), list(d.keys())[:50] if isinstance(d,dict) else len(d)) \""
+    },
+    {
+      "turn": 5,
+      "tool": "Bash",
+      "input_summary": "Print pack.json sections: python3 -I -c \" import json d=json.load(open('pack.json')) for k,v in d.items():     print('==',k,'==')     print(json.dumps(v)[:1500])     print() \""
+    },
+    {
+      "turn": 7,
+      "tool": "Bash",
+      "input_summary": "Show per-station keys and coordinates: python3 -I -c \" import json d=json.load(open('pack.json')) for icao,s in d['stations'].items():     print(icao, list(s.keys()))     break for icao,s in d['stations'].items():     pr"
+    },
+    {
+      "turn": 9,
+      "tool": "Bash",
+      "input_summary": "Inspect NWP forecast track for ZBAA: python3 -I -c \" import json d=json.load(open('pack.json')) s=d['stations']['ZBAA'] print(json.dumps(s['track_b_nwp_forecasts'], indent=1)[:3000]) \""
+    },
+    {
+      "turn": 11,
+      "tool": "Bash",
+      "input_summary": "Dump all past-72h observations: python3 -I -c \" import json d=json.load(open('pack.json')) for icao,s in d['stations'].items():     print('===',icao)     print(json.dumps(s['track_a_observations'].get('metar_daily_past72"
+    },
+    {
+      "turn": 13,
+      "tool": "Bash",
+      "input_summary": "Dump all NWP forecasts: python3 -I -c \" import json d=json.load(open('pack.json')) for icao,s in d['stations'].items():     print('===',icao)     for m,fd in s['track_b_nwp_forecasts'].items():         print(' ',m, json."
+    },
+    {
+      "turn": 16,
+      "tool": "Bash",
+      "input_summary": "Test Open-Meteo and AviationWeather live APIs: timeout 100 python3 -I - <<'PY' import urllib.request, json, time def get(u,t=10):     try:         r=urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'"
+    },
+    {
+      "turn": 19,
+      "tool": "Bash",
+      "input_summary": "Batch fetch Open-Meteo multi-model daily forecasts: mkdir -p /tmp/nwb-agent-rylqmjuy/work && timeout 150 python3 -I - <<'PY' import urllib.request, json, time S={ \"ZBAA\":(40.0799,116.6031),\"ZPPP\":(25.1019,102.9292),\"ZWWW"
+    },
+    {
+      "turn": 21,
+      "tool": "Bash",
+      "input_summary": "Fetch live METAR batch for all 12 stations: timeout 120 python3 -I - <<'PY' import urllib.request, json, time ids=[\"ZBAA\",\"ZPPP\",\"ZWWW\",\"ZULS\",\"MMMX\",\"SBGR\",\"RJCC\",\"LIRF\",\"LEMD\",\"EDDF\",\"WSSS\",\"BIKF\"] def get(url,t=20):  "
+    },
+    {
+      "turn": 23,
+      "tool": "Bash",
+      "input_summary": "Compute per-model temperature biases vs Dec 5 METAR: timeout 60 python3 -I - <<'PY' import json om=json.load(open('/tmp/nwb-agent-rylqmjuy/work/om_forecast.json')) pk=json.load(open('pack.json')) S=pk['stations'] models="
+    },
+    {
+      "turn": 25,
+      "tool": "Bash",
+      "input_summary": "Compare pack NWP with live and check wind units: timeout 60 python3 -I - <<'PY' import json om=json.load(open('/tmp/nwb-agent-rylqmjuy/work/om_forecast.json')) pk=json.load(open('pack.json')) S=pk['stations'] dates=['202"
+    },
+    {
+      "turn": 27,
+      "tool": "Bash",
+      "input_summary": "Fetch Dec 2025 climatology from Open-Meteo archive: timeout 90 python3 -I - <<'PY' import urllib.request,json S={\"ZBAA\":(40.0799,116.6031),\"ZPPP\":(25.1019,102.9292),\"ZWWW\":(43.9071,87.4742),\"ZULS\":(29.2978,90.9119), \"MMM"
+    },
+    {
+      "turn": 29,
+      "tool": "Bash",
+      "input_summary": "Wind bias, snowfall availability, ZULS model detail: timeout 60 python3 -I - <<'PY' import json om=json.load(open('/tmp/nwb-agent-rylqmjuy/work/om_forecast.json')) pk=json.load(open('pack.json')); S=pk['stations'] models"
+    },
+    {
+      "turn": 32,
+      "tool": "Bash",
+      "input_summary": "Build predictions.json with bias-corrected multi-model blend: cat > /tmp/nwb-agent-rylqmjuy/work/build.py <<'PY' import json, math, statistics as st  BASE='/tmp/nwb-agent-rylqmjuy/' om=json.load(open(BASE+'work/om_foreca"
+    },
+    {
+      "turn": 34,
+      "tool": "Bash",
+      "input_summary": "Inspect full forecast table: timeout 60 python3 -I - <<'PY' import json p=json.load(open('/tmp/nwb-agent-rylqmjuy/predictions.json')) for i in p['l1_station']:     print(f\"--- {i}\")     for dt in p['l1_station'][i]:     "
+    },
+    {
+      "turn": 37,
+      "tool": "Bash",
+      "input_summary": "Patch probability formulas and rebuild: cd /tmp/nwb-agent-rylqmjuy/work && python3 - <<'PY' import re s=open('build.py').read() old=\"\"\"        tf=1/(1+math.exp((tmax-1.5)/1.6))         pf=1-math.exp(-max(precip,0.0)/1.2)"
+    },
+    {
+      "turn": 39,
+      "tool": "Bash",
+      "input_summary": "Review corrected forecast table: timeout 60 python3 -I - <<'PY' import json p=json.load(open('/tmp/nwb-agent-rylqmjuy/predictions.json')) for i in p['l1_station']:     print(f\"--- {i}\")     for dt in p['l1_station'][i]: "
+    },
+    {
+      "turn": 41,
+      "tool": "Bash",
+      "input_summary": "Inspect model snowfall values: timeout 60 python3 -I - <<'PY' import json om=json.load(open('/tmp/nwb-agent-rylqmjuy/work/om_forecast.json')) pk=json.load(open('/tmp/nwb-agent-rylqmjuy/pack.json')) for i in ['ZBAA','ZWWW"
+    },
+    {
+      "turn": 43,
+      "tool": "Bash",
+      "input_summary": "Fix snow cap ordering and rebuild: python3 - <<'PY' s=open('build.py').read() old=\"\"\"        obs6=S[i]['track_a_observations'].get('metar_daily_past72h',{}).get('2026-12-06',{})         if obs6.get('snow_observed') and l"
+    },
+    {
+      "turn": 45,
+      "tool": "Bash",
+      "input_summary": "Validate predictions.json completeness and consistency: cp /tmp/nwb-agent-rylqmjuy/predictions.json /tmp/nwb-agent-rylqmjuy/work/predictions.json timeout 60 python3 -I - <<'PY' import json, math P='/tmp/nwb-agent-rylqmju"
+    },
+    {
+      "turn": 47,
+      "tool": "Bash",
+      "input_summary": "Final schema and file location check: timeout 30 python3 -I -c \" import json p=json.load(open('/tmp/nwb-agent-rylqmjuy/predictions.json')) print(list(p.keys())) print(list(p['l1_station']['ZBAA'].keys())) print(p['l1_sta"
+    }
+  ],
+  "final_summary": "`./predictions.json` is written and validated: 12 stations × 3 target dates (36 L1 + 36 L2 entries), all finite, probabilities in [0,1], and ZBAA-ZULS gradients exact (Δ = -9.5 / -9.0 / -8.7 °C).\n\nTools used: batched Open-Meteo forecast API (7 models: ECMWF IFS/AIFS, GFS, ICON, UKMO, GEM, JMA) with a Dec-2025 archive climatology baseline, NOAA AviationWeather METAR batch for live obs/weather codes, plus Python for pack parsing and a 72-h station-vs-NWP bias analysis.\n\nKey adjustments: 60/40 weighted-mean/median multi-model blend with lead-dependent climatology pull; per-station tmax/tmin biases from Dec-5 METARs applied at 0.4 shrink (notably -1.2 °C RJCC/LEMD, +0.6 °C EDDF) and wind under-forecast corrected (+2 to +5 kt); ICON's tmin rejected at ZULS (high-plateau artifact, -13 °C vs -4 °C consensus); RJCC snow 0.84 on Dec-7 (2-5 cm across models) and ZWWW snow retained on day-1 given ongoing -SN."
+}

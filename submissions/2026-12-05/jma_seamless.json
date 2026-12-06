@@ -1,6 +1,5 @@
 {
   "model": "jma_seamless",
-  "track": "track_b",
   "pack_date": "2026-12-05",
   "external_source": {
     "api": "open-meteo-previous-runs-api (previous_day1)",
@@ -199,5 +198,6 @@
         "delta_tmax_c": -14.6
       }
     }
-  }
+  },
+  "category": "nwp_physics"
 }

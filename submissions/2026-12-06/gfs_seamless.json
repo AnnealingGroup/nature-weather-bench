@@ -1,6 +1,5 @@
 {
   "model": "gfs_seamless",
-  "track": "track_b",
   "pack_date": "2026-12-06",
   "l1_station": {
     "ZBAA": {
@@ -462,5 +461,6 @@
         "delta_tmax_c": -9.2
       }
     }
-  }
+  },
+  "category": "nwp_physics"
 }

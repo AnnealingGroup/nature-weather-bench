@@ -215,7 +215,7 @@ def sync_open_meteo_previous_runs(pack_date: str = "2026-12-05", target_date: st
 
         sub = {
             "model": m,
-            "track": "track_b",
+            "category": "ai_weather" if meta_by_id[m]["model_type"] == "ai_weather" else "nwp_physics",
             "pack_date": pack_date,
             "external_source": {
                 "api": "open-meteo-previous-runs-api (previous_day1)",
@@ -261,7 +261,8 @@ def sync_final_bench_snapshot(pack_date: str = "2026-12-05", target_date: str = 
         raise RuntimeError("Could not fetch FINAL-Bench outlook.json from HF or hf-mirror")
 
     gt = json.loads((REPO_ROOT / "settlements" / pack_date / "ground_truth.json").read_text(encoding="utf-8"))
-    cc = json.loads((REPO_ROOT / "submissions" / pack_date / "claude-code-deepseek-track_b.json").read_text(encoding="utf-8"))
+    cc_path = REPO_ROOT / "submissions" / pack_date / "claude-code-deepseek-agent.json"
+    cc = json.loads(cc_path.read_text(encoding="utf-8"))
 
     fb_models = list(outlook["recent"]["F"].keys())
     city_rows: list[dict[str, Any]] = []
@@ -297,7 +298,7 @@ def sync_final_bench_snapshot(pack_date: str = "2026-12-05", target_date: str = 
                 "target_date": target_date,
                 "nwb_metar_tmax_c": gt_tmax,
                 "final_bench_obs_tmax_c": fb_obs_val,
-                "claude_code_deepseek_track_b_tmax_c": cc_tmax,
+                "claude_code_deepseek_agent_tmax_c": cc_tmax,
                 "final_bench_source_bucket": source_bucket,
                 "final_bench_model_tmax_c": preds,
             }
@@ -305,10 +306,10 @@ def sync_final_bench_snapshot(pack_date: str = "2026-12-05", target_date: str = 
 
     # Compute 5-city Tmax MAE/RMSE vs NWB METAR ground truth
     model_5city_metrics: list[dict[str, Any]] = []
-    cc_errs = [r["claude_code_deepseek_track_b_tmax_c"] - r["nwb_metar_tmax_c"] for r in city_rows]
+    cc_errs = [r["claude_code_deepseek_agent_tmax_c"] - r["nwb_metar_tmax_c"] for r in city_rows]
     model_5city_metrics.append(
         {
-            "model": "claude-code-deepseek-track_b",
+            "model": "claude-code-deepseek-agent",
             "source": "Nature Weather Bench (UTC METAR)",
             "n_cities": len(cc_errs),
             "tmax_mae_c": round(sum(abs(e) for e in cc_errs) / len(cc_errs), 3),

@@ -106,7 +106,7 @@ for pair in pairs:
 
 out = {
     "model": "oracle-bias-corrected-nwp-fusion",
-    "track": "track_b",
+    "category": "llm_agent",
     "pack_date": pack_date,
     "l1_station": l1_out,
     "l2_events": l2_out,
