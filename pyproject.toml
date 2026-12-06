@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nature-weather-bench"
+version = "0.1.0"
+description = "Daily dynamically updated, multi-granularity, station-verified Nature-as-Verifier weather benchmark for LLM Agents"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+nwb = "nature_weather_bench.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,51 @@
+name: Daily Weather Pack & Nature-as-Verifier Settlement
+
+on:
+  schedule:
+    # Run daily at 00:15 UTC to lock the new daily pack and settle matured horizons (T+1/T+3/T+7)
+    - cron: "15 0 * * *"
+  workflow_dispatch:
+    inputs:
+      pack_date:
+        description: "Optional UTC date (YYYY-MM-DD), defaults to today UTC"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  daily-update:
+    name: Generate Daily Pack & Settle Matured Packs
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Generate today's timestamp-locked pack & NWP baselines
+        env:
+          INPUT_DATE: ${{ inputs.pack_date }}
+        run: |
+          DATE_STR="${INPUT_DATE:-$(date -u +%Y-%m-%d)}"
+          PYTHONPATH=src python3 -m nature_weather_bench.cli generate --date "${DATE_STR}" --root .
+
+      - name: Settle matured packs against live NOAA METAR + Open-Meteo actuals
+        run: |
+          PYTHONPATH=src python3 -m nature_weather_bench.cli settle --root .
+
+      - name: Commit daily pack, settlements & updated leaderboard
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add packs/ submissions/ settlements/ leaderboard/
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore(daily): lock pack & settle observations $(date -u +%Y-%m-%d) [skip ci]"
+            git push
+          fi

@@ -1,0 +1,5 @@
+# Configuration for AnnealingGroup/meta-validator
+tasks_root: tasks
+oracle_min_reward: 1.0
+nop_max_reward: 0.0
+require_canary: true

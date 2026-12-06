@@ -1,0 +1,42 @@
+name: CI & Meta-Validator
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    paths:
+      - "tasks/**"
+      - "src/**"
+      - "tests/**"
+      - "harbor.yaml"
+      - ".github/workflows/ci.yml"
+  workflow_dispatch:
+    inputs:
+      task_path:
+        description: "Optional single Harbor task directory (e.g. tasks/weather-forecast-eval-v1)"
+        required: false
+        default: ""
+
+jobs:
+  unit-tests:
+    name: Python Unit Tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run unit tests
+        run: PYTHONPATH=src python3 -m unittest discover -s tests -v
+
+  validate:
+    name: Harbor Task Meta-Validator
+    uses: AnnealingGroup/meta-validator/.github/workflows/validate-task.yml@v1
+    with:
+      task_path: ${{ inputs.task_path || '' }}
+      tasks_root: tasks
+      require_canary: true
