@@ -41,6 +41,15 @@ class TestMetarSummary(unittest.TestCase):
         self.assertTrue(daily["2026-12-06"]["snow_observed"])
         self.assertFalse(daily["2026-12-06"]["rain_observed"])
 
+    def test_summarize_metar_no_false_positive_from_icao_raw(self) -> None:
+        # ZGSZ contains "GS" in its ICAO code; must NOT trigger snow_observed when wx is empty.
+        rows = [
+            {"time_utc": "2026-12-06T04:00:00Z", "temp_c": 28.0, "wspd_kt": 10, "wx": "", "raw": "METAR ZGSZ 060400Z 11010KT CAVOK 28/18 Q1016 NOSIG"},
+        ]
+        daily = summarize_metar_daily(rows)
+        self.assertFalse(daily["2026-12-06"]["snow_observed"])
+        self.assertFalse(daily["2026-12-06"]["rain_observed"])
+
 
 class TestScoringAndBaselines(unittest.TestCase):
     def test_perfect_vs_noisy_score(self) -> None:

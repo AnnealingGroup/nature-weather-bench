@@ -101,9 +101,10 @@ def summarize_metar_daily(metars: list[dict[str, Any]]) -> dict[str, dict[str, A
     for day, rows in sorted(by_day.items()):
         temps = [float(r["temp_c"]) for r in rows if r.get("temp_c") is not None]
         winds = [float(r["wspd_kt"]) for r in rows if r.get("wspd_kt") is not None]
-        wx_all = " ".join((r.get("wx") or "") + " " + (r.get("raw") or "") for r in rows)
-        has_snow = any(tok in wx_all for tok in SNOW_TOKENS)
-        has_rain = any(tok in wx_all for tok in RAIN_TOKENS)
+        # Only inspect NOAA's structured wxString field (never rawOb, where ICAO codes like ZGSZ contain "GS")
+        wx_tokens = [tok for r in rows for tok in (r.get("wx") or "").split() if tok]
+        has_snow = any(any(st in tok for st in SNOW_TOKENS) for tok in wx_tokens)
+        has_rain = any(any(rt in tok for rt in RAIN_TOKENS) for tok in wx_tokens)
         summary[day] = {
             "n_obs": len(rows),
             "tmax_c": round(max(temps), 2) if temps else None,

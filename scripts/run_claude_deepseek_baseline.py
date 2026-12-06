@@ -116,6 +116,9 @@ def run_claude_deepseek(
     prompt = _build_prompt(pack, track=track, target_dates=dates)
 
     env = os.environ.copy()
+    for proxy_var in ("HTTP_PROXY", "HTTPS_PROXY", "ALL_PROXY", "http_proxy", "https_proxy", "all_proxy"):
+        env.pop(proxy_var, None)
+    env.setdefault("IS_SANDBOX", "1")
     env.setdefault("CLAUDE_CONFIG_DIR", "/root/.claude-deepseek")
 
     cmd = [

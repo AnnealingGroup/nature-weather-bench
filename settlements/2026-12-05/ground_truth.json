@@ -1,6 +1,6 @@
 {
   "pack_date": "2026-12-05",
-  "settled_at_utc": "2026-12-06T05:14:01Z",
+  "settled_at_utc": "2026-12-06T05:19:31Z",
   "matured_dates": [
     "2026-12-06"
   ],
@@ -163,7 +163,7 @@
     },
     "ZGSZ": {
       "2026-12-06": {
-        "snow": true,
+        "snow": false,
         "heavy_rain": false,
         "cold_snap": false
       }
