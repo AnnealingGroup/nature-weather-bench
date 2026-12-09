@@ -1,0 +1,477 @@
+{
+  "model": "ecmwf_ifs025",
+  "category": "nwp_physics",
+  "pack_date": "2026-12-09",
+  "l1_station": {
+    "ZBAA": {
+      "2026-12-10": {
+        "tmax_c": -0.8,
+        "tmin_c": -11.4,
+        "precip_mm": 0.3,
+        "max_wind_kt": 7.7
+      },
+      "2026-12-12": {
+        "tmax_c": -1.0,
+        "tmin_c": -10.2,
+        "precip_mm": 0.0,
+        "max_wind_kt": 3.1
+      },
+      "2026-12-16": {
+        "tmax_c": -0.7,
+        "tmin_c": -9.8,
+        "precip_mm": 0.0,
+        "max_wind_kt": 3.0
+      }
+    },
+    "ZSPD": {
+      "2026-12-10": {
+        "tmax_c": 8.7,
+        "tmin_c": 6.2,
+        "precip_mm": 0.0,
+        "max_wind_kt": 10.6
+      },
+      "2026-12-12": {
+        "tmax_c": 12.9,
+        "tmin_c": 10.9,
+        "precip_mm": 2.2,
+        "max_wind_kt": 11.8
+      },
+      "2026-12-16": {
+        "tmax_c": 10.7,
+        "tmin_c": 3.5,
+        "precip_mm": 16.6,
+        "max_wind_kt": 10.5
+      }
+    },
+    "ZULS": {
+      "2026-12-10": {
+        "tmax_c": 9.6,
+        "tmin_c": -1.9,
+        "precip_mm": 0.0,
+        "max_wind_kt": 8.9
+      },
+      "2026-12-12": {
+        "tmax_c": 10.6,
+        "tmin_c": -1.0,
+        "precip_mm": 0.0,
+        "max_wind_kt": 4.3
+      },
+      "2026-12-16": {
+        "tmax_c": 5.5,
+        "tmin_c": -5.3,
+        "precip_mm": 0.8,
+        "max_wind_kt": 3.3
+      }
+    },
+    "ZGGG": {
+      "2026-12-10": {
+        "tmax_c": 20.8,
+        "tmin_c": 12.0,
+        "precip_mm": 6.0,
+        "max_wind_kt": 9.3
+      },
+      "2026-12-12": {
+        "tmax_c": 17.8,
+        "tmin_c": 13.5,
+        "precip_mm": 10.7,
+        "max_wind_kt": 7.8
+      },
+      "2026-12-16": {
+        "tmax_c": 18.6,
+        "tmin_c": 11.4,
+        "precip_mm": 31.6,
+        "max_wind_kt": 12.3
+      }
+    },
+    "RJCC": {
+      "2026-12-10": {
+        "tmax_c": -3.5,
+        "tmin_c": -10.6,
+        "precip_mm": 0.2,
+        "max_wind_kt": 6.7
+      },
+      "2026-12-12": {
+        "tmax_c": -1.6,
+        "tmin_c": -11.4,
+        "precip_mm": 0.2,
+        "max_wind_kt": 10.5
+      },
+      "2026-12-16": {
+        "tmax_c": 1.9,
+        "tmin_c": -9.5,
+        "precip_mm": 0.0,
+        "max_wind_kt": 3.5
+      }
+    },
+    "KLAX": {
+      "2026-12-10": {
+        "tmax_c": 23.6,
+        "tmin_c": 6.7,
+        "precip_mm": 0.0,
+        "max_wind_kt": 3.3
+      },
+      "2026-12-12": {
+        "tmax_c": 18.6,
+        "tmin_c": 8.8,
+        "precip_mm": 0.0,
+        "max_wind_kt": 5.7
+      },
+      "2026-12-16": {
+        "tmax_c": 21.3,
+        "tmin_c": 7.8,
+        "precip_mm": 0.0,
+        "max_wind_kt": 2.4
+      }
+    },
+    "CYYZ": {
+      "2026-12-10": {
+        "tmax_c": 7.7,
+        "tmin_c": 0.3,
+        "precip_mm": 0.0,
+        "max_wind_kt": 4.1
+      },
+      "2026-12-12": {
+        "tmax_c": 5.5,
+        "tmin_c": -1.6,
+        "precip_mm": 0.0,
+        "max_wind_kt": 6.7
+      },
+      "2026-12-16": {
+        "tmax_c": 2.1,
+        "tmin_c": -1.3,
+        "precip_mm": 0.3,
+        "max_wind_kt": 7.6
+      }
+    },
+    "LEMD": {
+      "2026-12-10": {
+        "tmax_c": 11.8,
+        "tmin_c": 0.1,
+        "precip_mm": 0.0,
+        "max_wind_kt": 4.0
+      },
+      "2026-12-12": {
+        "tmax_c": 12.3,
+        "tmin_c": 0.6,
+        "precip_mm": 0.0,
+        "max_wind_kt": 3.7
+      },
+      "2026-12-16": {
+        "tmax_c": 8.2,
+        "tmin_c": 1.6,
+        "precip_mm": 0.0,
+        "max_wind_kt": 2.8
+      }
+    },
+    "KDEN": {
+      "2026-12-10": {
+        "tmax_c": 10.6,
+        "tmin_c": -0.3,
+        "precip_mm": 0.0,
+        "max_wind_kt": 9.2
+      },
+      "2026-12-12": {
+        "tmax_c": 6.1,
+        "tmin_c": -3.5,
+        "precip_mm": 0.9,
+        "max_wind_kt": 10.8
+      },
+      "2026-12-16": {
+        "tmax_c": 3.1,
+        "tmin_c": -3.2,
+        "precip_mm": 0.0,
+        "max_wind_kt": 5.3
+      }
+    },
+    "SBGR": {
+      "2026-12-10": {
+        "tmax_c": 28.0,
+        "tmin_c": 20.5,
+        "precip_mm": 3.1,
+        "max_wind_kt": 8.8
+      },
+      "2026-12-12": {
+        "tmax_c": 29.5,
+        "tmin_c": 21.2,
+        "precip_mm": 23.1,
+        "max_wind_kt": 7.0
+      },
+      "2026-12-16": {
+        "tmax_c": 24.4,
+        "tmin_c": 17.5,
+        "precip_mm": 16.1,
+        "max_wind_kt": 7.4
+      }
+    },
+    "EDDF": {
+      "2026-12-10": {
+        "tmax_c": 8.7,
+        "tmin_c": 3.7,
+        "precip_mm": 7.5,
+        "max_wind_kt": 11.1
+      },
+      "2026-12-12": {
+        "tmax_c": 6.3,
+        "tmin_c": 0.7,
+        "precip_mm": 2.4,
+        "max_wind_kt": 5.6
+      },
+      "2026-12-16": {
+        "tmax_c": 10.5,
+        "tmin_c": 6.4,
+        "precip_mm": 0.6,
+        "max_wind_kt": 7.8
+      }
+    },
+    "OMDB": {
+      "2026-12-10": {
+        "tmax_c": 24.2,
+        "tmin_c": 19.9,
+        "precip_mm": 0.0,
+        "max_wind_kt": 15.0
+      },
+      "2026-12-12": {
+        "tmax_c": 24.9,
+        "tmin_c": 14.3,
+        "precip_mm": 0.0,
+        "max_wind_kt": 8.9
+      },
+      "2026-12-16": {
+        "tmax_c": 27.8,
+        "tmin_c": 16.8,
+        "precip_mm": 0.0,
+        "max_wind_kt": 6.3
+      }
+    }
+  },
+  "l2_events": {
+    "ZBAA": {
+      "2026-12-10": {
+        "snow_prob": 0.5548,
+        "heavy_rain_prob": 0.0325,
+        "cold_snap_prob": 0.0237
+      },
+      "2026-12-12": {
+        "snow_prob": 0.03,
+        "heavy_rain_prob": 0.0293,
+        "cold_snap_prob": 0.0299
+      },
+      "2026-12-16": {
+        "snow_prob": 0.03,
+        "heavy_rain_prob": 0.0293,
+        "cold_snap_prob": 0.0223
+      }
+    },
+    "ZSPD": {
+      "2026-12-10": {
+        "snow_prob": 0.03,
+        "heavy_rain_prob": 0.0293,
+        "cold_snap_prob": 0.098
+      },
+      "2026-12-12": {
+        "snow_prob": 0.03,
+        "heavy_rain_prob": 0.0612,
+        "cold_snap_prob": 0.01
+      },
+      "2026-12-16": {
+        "snow_prob": 0.03,
+        "heavy_rain_prob": 0.9097,
+        "cold_snap_prob": 0.0928
+      }
+    },
+    "ZULS": {
+      "2026-12-10": {
+        "snow_prob": 0.03,
+        "heavy_rain_prob": 0.0293,
+        "cold_snap_prob": 0.0251
+      },
+      "2026-12-12": {
+        "snow_prob": 0.03,
+        "heavy_rain_prob": 0.0293,
+        "cold_snap_prob": 0.0148
+      },
+      "2026-12-16": {
+        "snow_prob": 0.6548,
+        "heavy_rain_prob": 0.0384,
+        "cold_snap_prob": 0.3682
+      }
+    },
+    "ZGGG": {
+      "2026-12-10": {
+        "snow_prob": 0.03,
+        "heavy_rain_prob": 0.1978,
+        "cold_snap_prob": 0.01
+      },
+      "2026-12-12": {
+        "snow_prob": 0.03,
+        "heavy_rain_prob": 0.5609,
+        "cold_snap_prob": 0.1419
+      },
+      "2026-12-16": {
+        "snow_prob": 0.03,
+        "heavy_rain_prob": 0.99,
+        "cold_snap_prob": 0.0166
+      }
+    },
+    "RJCC": {
+      "2026-12-10": {
+        "snow_prob": 0.5025,
+        "heavy_rain_prob": 0.0314,
+        "cold_snap_prob": 0.1824
+      },
+      "2026-12-12": {
+        "snow_prob": 0.03,
+        "heavy_rain_prob": 0.0314,
+        "cold_snap_prob": 0.01
+      },
+      "2026-12-16": {
+        "snow_prob": 0.03,
+        "heavy_rain_prob": 0.0293,
+        "cold_snap_prob": 0.01
+      }
+    },
+    "KLAX": {
+      "2026-12-10": {
+        "snow_prob": 0.03,
+        "heavy_rain_prob": 0.0293,
+        "cold_snap_prob": 0.01
+      },
+      "2026-12-12": {
+        "snow_prob": 0.03,
+        "heavy_rain_prob": 0.0293,
+        "cold_snap_prob": 0.3543
+      },
+      "2026-12-16": {
+        "snow_prob": 0.03,
+        "heavy_rain_prob": 0.0293,
+        "cold_snap_prob": 0.01
+      }
+    },
+    "CYYZ": {
+      "2026-12-10": {
+        "snow_prob": 0.03,
+        "heavy_rain_prob": 0.0293,
+        "cold_snap_prob": 0.01
+      },
+      "2026-12-12": {
+        "snow_prob": 0.03,
+        "heavy_rain_prob": 0.0293,
+        "cold_snap_prob": 0.0928
+      },
+      "2026-12-16": {
+        "snow_prob": 0.5548,
+        "heavy_rain_prob": 0.0325,
+        "cold_snap_prob": 0.1736
+      }
+    },
+    "LEMD": {
+      "2026-12-10": {
+        "snow_prob": 0.03,
+        "heavy_rain_prob": 0.0293,
+        "cold_snap_prob": 0.01
+      },
+      "2026-12-12": {
+        "snow_prob": 0.03,
+        "heavy_rain_prob": 0.0293,
+        "cold_snap_prob": 0.0198
+      },
+      "2026-12-16": {
+        "snow_prob": 0.03,
+        "heavy_rain_prob": 0.0293,
+        "cold_snap_prob": 0.2423
+      }
+    },
+    "KDEN": {
+      "2026-12-10": {
+        "snow_prob": 0.03,
+        "heavy_rain_prob": 0.0293,
+        "cold_snap_prob": 0.01
+      },
+      "2026-12-12": {
+        "snow_prob": 0.7006,
+        "heavy_rain_prob": 0.0397,
+        "cold_snap_prob": 0.2891
+      },
+      "2026-12-16": {
+        "snow_prob": 0.03,
+        "heavy_rain_prob": 0.0293,
+        "cold_snap_prob": 0.1419
+      }
+    },
+    "SBGR": {
+      "2026-12-10": {
+        "snow_prob": 0.03,
+        "heavy_rain_prob": 0.082,
+        "cold_snap_prob": 0.01
+      },
+      "2026-12-12": {
+        "snow_prob": 0.03,
+        "heavy_rain_prob": 0.9899,
+        "cold_snap_prob": 0.011
+      },
+      "2026-12-16": {
+        "snow_prob": 0.03,
+        "heavy_rain_prob": 0.8943,
+        "cold_snap_prob": 0.3682
+      }
+    },
+    "EDDF": {
+      "2026-12-10": {
+        "snow_prob": 0.03,
+        "heavy_rain_prob": 0.2942,
+        "cold_snap_prob": 0.01
+      },
+      "2026-12-12": {
+        "snow_prob": 0.35,
+        "heavy_rain_prob": 0.0654,
+        "cold_snap_prob": 0.1034
+      },
+      "2026-12-16": {
+        "snow_prob": 0.03,
+        "heavy_rain_prob": 0.0359,
+        "cold_snap_prob": 0.01
+      }
+    },
+    "OMDB": {
+      "2026-12-10": {
+        "snow_prob": 0.03,
+        "heavy_rain_prob": 0.0293,
+        "cold_snap_prob": 0.6177
+      },
+      "2026-12-12": {
+        "snow_prob": 0.03,
+        "heavy_rain_prob": 0.0293,
+        "cold_snap_prob": 0.0176
+      },
+      "2026-12-16": {
+        "snow_prob": 0.03,
+        "heavy_rain_prob": 0.0293,
+        "cold_snap_prob": 0.01
+      }
+    }
+  },
+  "l3_gradients": {
+    "ZBAA-ZSPD": {
+      "2026-12-10": {
+        "delta_tmax_c": -9.5
+      },
+      "2026-12-12": {
+        "delta_tmax_c": -13.9
+      },
+      "2026-12-16": {
+        "delta_tmax_c": -11.4
+      }
+    },
+    "ZBAA-ZULS": {
+      "2026-12-10": {
+        "delta_tmax_c": -10.4
+      },
+      "2026-12-12": {
+        "delta_tmax_c": -11.6
+      },
+      "2026-12-16": {
+        "delta_tmax_c": -6.2
+      }
+    }
+  }
+}
