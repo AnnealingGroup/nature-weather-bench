@@ -1,17 +1,17 @@
 # Nature Weather Bench Leaderboard
 
-Updated (UTC): `2026-12-09T11:11:33Z`
+Updated (UTC): `2026-12-10T14:22:57Z`
 
 Unified task: all models and tool-enabled agents are evaluated on the exact same daily station packs (L1 station point, L2 extreme event probabilities, L3 cross-station thermal gradients) against real-world NOAA METAR & Open-Meteo observations.
 
 | Rank | Model / Agent | Category | Tool Usage | Packs | Composite ↑ | Tmax MAE (°C) ↓ | Tmin MAE (°C) ↓ | Precip MAE (mm) ↓ | L2 Brier ↓ | L3 Grad MAE (°C) ↓ |
 | :---: | --- | :---: | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 1 | `ecmwf_ifs025` | `nwp_physics` | - | 4 | **0.690** | 1.950 | 1.488 | 1.288 | 0.068 | 1.725 |
-| 2 | `ensemble_mean` | `nwp_ensemble` | - | 4 | **0.672** | 1.953 | 1.700 | 1.596 | 0.068 | 1.867 |
-| 3 | `icon_seamless` | `nwp_physics` | - | 4 | **0.619** | 1.927 | 2.442 | 2.129 | 0.078 | 2.138 |
-| 4 | `gfs_seamless` | `nwp_physics` | - | 4 | **0.616** | 2.279 | 2.152 | 2.317 | 0.082 | 1.738 |
-| 5 | `claude-code-deepseek-agent` | `llm_agent` | 21 calls (Bash:21) | 2 | **0.528** | 1.531 | 1.152 | 0.981 | 0.069 | 2.025 |
-| 6 | `persistence` | `reference_baseline` | - | 4 | **0.500** | 3.422 | 2.931 | 4.315 | 0.105 | 3.413 |
+| 1 | `ecmwf_ifs025` | `nwp_physics` | - | 5 | **0.697** | 1.749 | 1.728 | 1.599 | 0.074 | 1.180 |
+| 2 | `ensemble_mean` | `nwp_ensemble` | - | 5 | **0.689** | 1.714 | 1.715 | 1.513 | 0.077 | 1.245 |
+| 3 | `icon_seamless` | `nwp_physics` | - | 5 | **0.628** | 1.806 | 2.528 | 1.810 | 0.090 | 1.580 |
+| 4 | `gfs_seamless` | `nwp_physics` | - | 5 | **0.626** | 2.048 | 2.312 | 2.149 | 0.092 | 1.175 |
+| 5 | `claude-code-deepseek-agent` | `llm_agent` | 21 calls (Bash:21) | 2 | **0.515** | 1.758 | 1.181 | 0.958 | 0.064 | 2.600 |
+| 6 | `persistence` | `reference_baseline` | - | 5 | **0.469** | 4.286 | 3.694 | 4.008 | 0.103 | 3.320 |
 | 7 | `ecmwf_ifs` | `nwp_physics` | - | 1 | **0.414** | 0.708 | 0.783 | 2.658 | 0.029 | 0.100 |
 | 8 | `ecmwf_aifs025_single` | `ai_weather` | - | 1 | **0.411** | 1.133 | 0.958 | 1.261 | 0.035 | 0.200 |
 | 9 | `ukmo_seamless` | `nwp_physics` | - | 1 | **0.390** | 1.208 | 1.500 | 2.017 | 0.032 | 0.400 |
