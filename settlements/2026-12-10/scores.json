@@ -1,46 +1,46 @@
 [
   {
-    "model": "icon_seamless",
-    "category": "nwp_physics",
+    "model": "ensemble_mean",
+    "category": "nwp_ensemble",
     "pack_date": "2026-12-10",
-    "composite_score": 0.6567,
-    "raw_composite": 0.6567,
+    "composite_score": 0.7131,
+    "raw_composite": 0.7131,
     "completeness": 1.0,
     "l1": {
       "tmax_c": {
-        "mae": 2.2667,
-        "rmse": 2.8009,
-        "n": 12
+        "mae": 1.4229,
+        "rmse": 1.9921,
+        "n": 24
       },
       "tmin_c": {
-        "mae": 1.2167,
-        "rmse": 1.6411,
-        "n": 12
+        "mae": 1.4846,
+        "rmse": 1.9627,
+        "n": 24
       },
       "precip_mm": {
-        "mae": 3.3583,
-        "rmse": 6.5421,
-        "n": 12
+        "mae": 1.5317,
+        "rmse": 3.1161,
+        "n": 24
       },
       "max_wind_kt": {
-        "mae": 1.1083,
-        "rmse": 1.4597,
-        "n": 12
+        "mae": 3.1025,
+        "rmse": 4.8089,
+        "n": 24
       }
     },
     "l2": {
-      "brier_overall": 0.0615,
+      "brier_overall": 0.0364,
       "by_event": {
-        "snow_prob": 0.0792,
-        "heavy_rain_prob": 0.0992,
-        "cold_snap_prob": 0.0061
+        "snow_prob": 0.0371,
+        "heavy_rain_prob": 0.0476,
+        "cold_snap_prob": 0.0244
       },
-      "n": 36
+      "n": 72
     },
     "l3": {
-      "delta_tmax_mae": 2.8,
-      "delta_tmax_rmse": 2.8,
-      "n": 1
+      "delta_tmax_mae": 2.665,
+      "delta_tmax_rmse": 3.6302,
+      "n": 2
     },
     "missing": {
       "l1": 0,
@@ -49,47 +49,47 @@
     }
   },
   {
-    "model": "ensemble_mean",
-    "category": "nwp_ensemble",
+    "model": "icon_seamless",
+    "category": "nwp_physics",
     "pack_date": "2026-12-10",
-    "composite_score": 0.654,
-    "raw_composite": 0.654,
+    "composite_score": 0.6931,
+    "raw_composite": 0.6931,
     "completeness": 1.0,
     "l1": {
       "tmax_c": {
-        "mae": 2.155,
-        "rmse": 2.7405,
-        "n": 12
+        "mae": 1.275,
+        "rmse": 1.7581,
+        "n": 24
       },
       "tmin_c": {
-        "mae": 1.4642,
-        "rmse": 1.8994,
-        "n": 12
+        "mae": 1.425,
+        "rmse": 1.8579,
+        "n": 24
       },
       "precip_mm": {
-        "mae": 2.3833,
-        "rmse": 4.2927,
-        "n": 12
+        "mae": 2.3583,
+        "rmse": 4.8883,
+        "n": 24
       },
       "max_wind_kt": {
-        "mae": 1.3042,
-        "rmse": 1.4931,
-        "n": 12
+        "mae": 3.4333,
+        "rmse": 5.4631,
+        "n": 24
       }
     },
     "l2": {
-      "brier_overall": 0.0506,
+      "brier_overall": 0.0433,
       "by_event": {
-        "snow_prob": 0.0792,
-        "heavy_rain_prob": 0.0693,
-        "cold_snap_prob": 0.0033
+        "snow_prob": 0.0401,
+        "heavy_rain_prob": 0.0544,
+        "cold_snap_prob": 0.0356
       },
-      "n": 36
+      "n": 72
     },
     "l3": {
-      "delta_tmax_mae": 5.3,
-      "delta_tmax_rmse": 5.3,
-      "n": 1
+      "delta_tmax_mae": 2.7,
+      "delta_tmax_rmse": 2.7295,
+      "n": 2
     },
     "missing": {
       "l1": 0,
@@ -101,44 +101,44 @@
     "model": "ecmwf_ifs025",
     "category": "nwp_physics",
     "pack_date": "2026-12-10",
-    "composite_score": 0.5906,
-    "raw_composite": 0.5906,
+    "composite_score": 0.6713,
+    "raw_composite": 0.6713,
     "completeness": 1.0,
     "l1": {
       "tmax_c": {
-        "mae": 2.0333,
-        "rmse": 2.6353,
-        "n": 12
+        "mae": 1.5083,
+        "rmse": 1.9551,
+        "n": 24
       },
       "tmin_c": {
-        "mae": 1.775,
-        "rmse": 2.5444,
-        "n": 12
+        "mae": 1.4083,
+        "rmse": 2.1983,
+        "n": 24
       },
       "precip_mm": {
-        "mae": 4.05,
-        "rmse": 7.8346,
-        "n": 12
+        "mae": 2.8542,
+        "rmse": 5.8636,
+        "n": 24
       },
       "max_wind_kt": {
-        "mae": 1.7083,
-        "rmse": 2.1735,
-        "n": 12
+        "mae": 2.8208,
+        "rmse": 4.8947,
+        "n": 24
       }
     },
     "l2": {
-      "brier_overall": 0.0677,
+      "brier_overall": 0.0434,
       "by_event": {
-        "snow_prob": 0.0792,
-        "heavy_rain_prob": 0.1192,
-        "cold_snap_prob": 0.0047
+        "snow_prob": 0.0122,
+        "heavy_rain_prob": 0.0992,
+        "cold_snap_prob": 0.0187
       },
-      "n": 36
+      "n": 72
     },
     "l3": {
-      "delta_tmax_mae": 6.9,
-      "delta_tmax_rmse": 6.9,
-      "n": 1
+      "delta_tmax_mae": 3.7,
+      "delta_tmax_rmse": 4.1593,
+      "n": 2
     },
     "missing": {
       "l1": 0,
@@ -150,44 +150,44 @@
     "model": "gfs_seamless",
     "category": "nwp_physics",
     "pack_date": "2026-12-10",
-    "composite_score": 0.5857,
-    "raw_composite": 0.5857,
+    "composite_score": 0.5997,
+    "raw_composite": 0.5997,
     "completeness": 1.0,
     "l1": {
       "tmax_c": {
-        "mae": 2.5833,
-        "rmse": 3.2344,
-        "n": 12
+        "mae": 2.15,
+        "rmse": 2.883,
+        "n": 24
       },
       "tmin_c": {
-        "mae": 1.7333,
-        "rmse": 2.609,
-        "n": 12
+        "mae": 2.1208,
+        "rmse": 2.9245,
+        "n": 24
       },
       "precip_mm": {
-        "mae": 3.925,
-        "rmse": 10.2814,
-        "n": 12
+        "mae": 2.6917,
+        "rmse": 7.4135,
+        "n": 24
       },
       "max_wind_kt": {
-        "mae": 1.925,
-        "rmse": 2.395,
-        "n": 12
+        "mae": 3.5375,
+        "rmse": 4.7038,
+        "n": 24
       }
     },
     "l2": {
-      "brier_overall": 0.0597,
+      "brier_overall": 0.0656,
       "by_event": {
-        "snow_prob": 0.0792,
-        "heavy_rain_prob": 0.0975,
-        "cold_snap_prob": 0.0023
+        "snow_prob": 0.1052,
+        "heavy_rain_prob": 0.0621,
+        "cold_snap_prob": 0.0296
       },
-      "n": 36
+      "n": 72
     },
     "l3": {
-      "delta_tmax_mae": 6.2,
-      "delta_tmax_rmse": 6.2,
-      "n": 1
+      "delta_tmax_mae": 3.9,
+      "delta_tmax_rmse": 4.801,
+      "n": 2
     },
     "missing": {
       "l1": 0,
@@ -199,44 +199,44 @@
     "model": "persistence",
     "category": "reference_baseline",
     "pack_date": "2026-12-10",
-    "composite_score": 0.556,
-    "raw_composite": 0.556,
+    "composite_score": 0.5534,
+    "raw_composite": 0.5534,
     "completeness": 1.0,
     "l1": {
       "tmax_c": {
-        "mae": 2.725,
-        "rmse": 3.056,
-        "n": 12
+        "mae": 2.6875,
+        "rmse": 3.5042,
+        "n": 24
       },
       "tmin_c": {
-        "mae": 2.075,
-        "rmse": 2.5834,
-        "n": 12
+        "mae": 1.9042,
+        "rmse": 2.6631,
+        "n": 24
       },
       "precip_mm": {
-        "mae": 6.3667,
-        "rmse": 12.2459,
-        "n": 12
+        "mae": 4.2667,
+        "rmse": 8.9209,
+        "n": 24
       },
       "max_wind_kt": {
-        "mae": 3.1583,
-        "rmse": 3.8943,
-        "n": 12
+        "mae": 4.2167,
+        "rmse": 5.9838,
+        "n": 24
       }
     },
     "l2": {
-      "brier_overall": 0.0925,
+      "brier_overall": 0.0717,
       "by_event": {
-        "snow_prob": 0.1225,
-        "heavy_rain_prob": 0.1525,
+        "snow_prob": 0.135,
+        "heavy_rain_prob": 0.0775,
         "cold_snap_prob": 0.0025
       },
-      "n": 36
+      "n": 72
     },
     "l3": {
-      "delta_tmax_mae": 1.0,
-      "delta_tmax_rmse": 1.0,
-      "n": 1
+      "delta_tmax_mae": 4.05,
+      "delta_tmax_rmse": 4.5393,
+      "n": 2
     },
     "missing": {
       "l1": 0,
