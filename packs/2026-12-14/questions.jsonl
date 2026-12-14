@@ -1,0 +1,75 @@
+{"qid": "2026-12-14:ZBAA:T+1:L1", "level": "L1", "icao": "ZBAA", "horizon_days": 1, "target_date": "2026-12-15", "targets": ["tmax_c", "tmin_c", "precip_mm", "max_wind_kt"]}
+{"qid": "2026-12-14:ZBAA:T+1:L2", "level": "L2", "icao": "ZBAA", "horizon_days": 1, "target_date": "2026-12-15", "targets": ["snow_prob", "heavy_rain_prob", "cold_snap_prob"]}
+{"qid": "2026-12-14:ZBAA:T+3:L1", "level": "L1", "icao": "ZBAA", "horizon_days": 3, "target_date": "2026-12-17", "targets": ["tmax_c", "tmin_c", "precip_mm", "max_wind_kt"]}
+{"qid": "2026-12-14:ZBAA:T+3:L2", "level": "L2", "icao": "ZBAA", "horizon_days": 3, "target_date": "2026-12-17", "targets": ["snow_prob", "heavy_rain_prob", "cold_snap_prob"]}
+{"qid": "2026-12-14:ZBAA:T+7:L1", "level": "L1", "icao": "ZBAA", "horizon_days": 7, "target_date": "2026-12-21", "targets": ["tmax_c", "tmin_c", "precip_mm", "max_wind_kt"]}
+{"qid": "2026-12-14:ZBAA:T+7:L2", "level": "L2", "icao": "ZBAA", "horizon_days": 7, "target_date": "2026-12-21", "targets": ["snow_prob", "heavy_rain_prob", "cold_snap_prob"]}
+{"qid": "2026-12-14:ZUUU:T+1:L1", "level": "L1", "icao": "ZUUU", "horizon_days": 1, "target_date": "2026-12-15", "targets": ["tmax_c", "tmin_c", "precip_mm", "max_wind_kt"]}
+{"qid": "2026-12-14:ZUUU:T+1:L2", "level": "L2", "icao": "ZUUU", "horizon_days": 1, "target_date": "2026-12-15", "targets": ["snow_prob", "heavy_rain_prob", "cold_snap_prob"]}
+{"qid": "2026-12-14:ZUUU:T+3:L1", "level": "L1", "icao": "ZUUU", "horizon_days": 3, "target_date": "2026-12-17", "targets": ["tmax_c", "tmin_c", "precip_mm", "max_wind_kt"]}
+{"qid": "2026-12-14:ZUUU:T+3:L2", "level": "L2", "icao": "ZUUU", "horizon_days": 3, "target_date": "2026-12-17", "targets": ["snow_prob", "heavy_rain_prob", "cold_snap_prob"]}
+{"qid": "2026-12-14:ZUUU:T+7:L1", "level": "L1", "icao": "ZUUU", "horizon_days": 7, "target_date": "2026-12-21", "targets": ["tmax_c", "tmin_c", "precip_mm", "max_wind_kt"]}
+{"qid": "2026-12-14:ZUUU:T+7:L2", "level": "L2", "icao": "ZUUU", "horizon_days": 7, "target_date": "2026-12-21", "targets": ["snow_prob", "heavy_rain_prob", "cold_snap_prob"]}
+{"qid": "2026-12-14:ZWWW:T+1:L1", "level": "L1", "icao": "ZWWW", "horizon_days": 1, "target_date": "2026-12-15", "targets": ["tmax_c", "tmin_c", "precip_mm", "max_wind_kt"]}
+{"qid": "2026-12-14:ZWWW:T+1:L2", "level": "L2", "icao": "ZWWW", "horizon_days": 1, "target_date": "2026-12-15", "targets": ["snow_prob", "heavy_rain_prob", "cold_snap_prob"]}
+{"qid": "2026-12-14:ZWWW:T+3:L1", "level": "L1", "icao": "ZWWW", "horizon_days": 3, "target_date": "2026-12-17", "targets": ["tmax_c", "tmin_c", "precip_mm", "max_wind_kt"]}
+{"qid": "2026-12-14:ZWWW:T+3:L2", "level": "L2", "icao": "ZWWW", "horizon_days": 3, "target_date": "2026-12-17", "targets": ["snow_prob", "heavy_rain_prob", "cold_snap_prob"]}
+{"qid": "2026-12-14:ZWWW:T+7:L1", "level": "L1", "icao": "ZWWW", "horizon_days": 7, "target_date": "2026-12-21", "targets": ["tmax_c", "tmin_c", "precip_mm", "max_wind_kt"]}
+{"qid": "2026-12-14:ZWWW:T+7:L2", "level": "L2", "icao": "ZWWW", "horizon_days": 7, "target_date": "2026-12-21", "targets": ["snow_prob", "heavy_rain_prob", "cold_snap_prob"]}
+{"qid": "2026-12-14:ZGSZ:T+1:L1", "level": "L1", "icao": "ZGSZ", "horizon_days": 1, "target_date": "2026-12-15", "targets": ["tmax_c", "tmin_c", "precip_mm", "max_wind_kt"]}
+{"qid": "2026-12-14:ZGSZ:T+1:L2", "level": "L2", "icao": "ZGSZ", "horizon_days": 1, "target_date": "2026-12-15", "targets": ["snow_prob", "heavy_rain_prob", "cold_snap_prob"]}
+{"qid": "2026-12-14:ZGSZ:T+3:L1", "level": "L1", "icao": "ZGSZ", "horizon_days": 3, "target_date": "2026-12-17", "targets": ["tmax_c", "tmin_c", "precip_mm", "max_wind_kt"]}
+{"qid": "2026-12-14:ZGSZ:T+3:L2", "level": "L2", "icao": "ZGSZ", "horizon_days": 3, "target_date": "2026-12-17", "targets": ["snow_prob", "heavy_rain_prob", "cold_snap_prob"]}
+{"qid": "2026-12-14:ZGSZ:T+7:L1", "level": "L1", "icao": "ZGSZ", "horizon_days": 7, "target_date": "2026-12-21", "targets": ["tmax_c", "tmin_c", "precip_mm", "max_wind_kt"]}
+{"qid": "2026-12-14:ZGSZ:T+7:L2", "level": "L2", "icao": "ZGSZ", "horizon_days": 7, "target_date": "2026-12-21", "targets": ["snow_prob", "heavy_rain_prob", "cold_snap_prob"]}
+{"qid": "2026-12-14:EDDF:T+1:L1", "level": "L1", "icao": "EDDF", "horizon_days": 1, "target_date": "2026-12-15", "targets": ["tmax_c", "tmin_c", "precip_mm", "max_wind_kt"]}
+{"qid": "2026-12-14:EDDF:T+1:L2", "level": "L2", "icao": "EDDF", "horizon_days": 1, "target_date": "2026-12-15", "targets": ["snow_prob", "heavy_rain_prob", "cold_snap_prob"]}
+{"qid": "2026-12-14:EDDF:T+3:L1", "level": "L1", "icao": "EDDF", "horizon_days": 3, "target_date": "2026-12-17", "targets": ["tmax_c", "tmin_c", "precip_mm", "max_wind_kt"]}
+{"qid": "2026-12-14:EDDF:T+3:L2", "level": "L2", "icao": "EDDF", "horizon_days": 3, "target_date": "2026-12-17", "targets": ["snow_prob", "heavy_rain_prob", "cold_snap_prob"]}
+{"qid": "2026-12-14:EDDF:T+7:L1", "level": "L1", "icao": "EDDF", "horizon_days": 7, "target_date": "2026-12-21", "targets": ["tmax_c", "tmin_c", "precip_mm", "max_wind_kt"]}
+{"qid": "2026-12-14:EDDF:T+7:L2", "level": "L2", "icao": "EDDF", "horizon_days": 7, "target_date": "2026-12-21", "targets": ["snow_prob", "heavy_rain_prob", "cold_snap_prob"]}
+{"qid": "2026-12-14:MMMX:T+1:L1", "level": "L1", "icao": "MMMX", "horizon_days": 1, "target_date": "2026-12-15", "targets": ["tmax_c", "tmin_c", "precip_mm", "max_wind_kt"]}
+{"qid": "2026-12-14:MMMX:T+1:L2", "level": "L2", "icao": "MMMX", "horizon_days": 1, "target_date": "2026-12-15", "targets": ["snow_prob", "heavy_rain_prob", "cold_snap_prob"]}
+{"qid": "2026-12-14:MMMX:T+3:L1", "level": "L1", "icao": "MMMX", "horizon_days": 3, "target_date": "2026-12-17", "targets": ["tmax_c", "tmin_c", "precip_mm", "max_wind_kt"]}
+{"qid": "2026-12-14:MMMX:T+3:L2", "level": "L2", "icao": "MMMX", "horizon_days": 3, "target_date": "2026-12-17", "targets": ["snow_prob", "heavy_rain_prob", "cold_snap_prob"]}
+{"qid": "2026-12-14:MMMX:T+7:L1", "level": "L1", "icao": "MMMX", "horizon_days": 7, "target_date": "2026-12-21", "targets": ["tmax_c", "tmin_c", "precip_mm", "max_wind_kt"]}
+{"qid": "2026-12-14:MMMX:T+7:L2", "level": "L2", "icao": "MMMX", "horizon_days": 7, "target_date": "2026-12-21", "targets": ["snow_prob", "heavy_rain_prob", "cold_snap_prob"]}
+{"qid": "2026-12-14:KMIA:T+1:L1", "level": "L1", "icao": "KMIA", "horizon_days": 1, "target_date": "2026-12-15", "targets": ["tmax_c", "tmin_c", "precip_mm", "max_wind_kt"]}
+{"qid": "2026-12-14:KMIA:T+1:L2", "level": "L2", "icao": "KMIA", "horizon_days": 1, "target_date": "2026-12-15", "targets": ["snow_prob", "heavy_rain_prob", "cold_snap_prob"]}
+{"qid": "2026-12-14:KMIA:T+3:L1", "level": "L1", "icao": "KMIA", "horizon_days": 3, "target_date": "2026-12-17", "targets": ["tmax_c", "tmin_c", "precip_mm", "max_wind_kt"]}
+{"qid": "2026-12-14:KMIA:T+3:L2", "level": "L2", "icao": "KMIA", "horizon_days": 3, "target_date": "2026-12-17", "targets": ["snow_prob", "heavy_rain_prob", "cold_snap_prob"]}
+{"qid": "2026-12-14:KMIA:T+7:L1", "level": "L1", "icao": "KMIA", "horizon_days": 7, "target_date": "2026-12-21", "targets": ["tmax_c", "tmin_c", "precip_mm", "max_wind_kt"]}
+{"qid": "2026-12-14:KMIA:T+7:L2", "level": "L2", "icao": "KMIA", "horizon_days": 7, "target_date": "2026-12-21", "targets": ["snow_prob", "heavy_rain_prob", "cold_snap_prob"]}
+{"qid": "2026-12-14:VHHH:T+1:L1", "level": "L1", "icao": "VHHH", "horizon_days": 1, "target_date": "2026-12-15", "targets": ["tmax_c", "tmin_c", "precip_mm", "max_wind_kt"]}
+{"qid": "2026-12-14:VHHH:T+1:L2", "level": "L2", "icao": "VHHH", "horizon_days": 1, "target_date": "2026-12-15", "targets": ["snow_prob", "heavy_rain_prob", "cold_snap_prob"]}
+{"qid": "2026-12-14:VHHH:T+3:L1", "level": "L1", "icao": "VHHH", "horizon_days": 3, "target_date": "2026-12-17", "targets": ["tmax_c", "tmin_c", "precip_mm", "max_wind_kt"]}
+{"qid": "2026-12-14:VHHH:T+3:L2", "level": "L2", "icao": "VHHH", "horizon_days": 3, "target_date": "2026-12-17", "targets": ["snow_prob", "heavy_rain_prob", "cold_snap_prob"]}
+{"qid": "2026-12-14:VHHH:T+7:L1", "level": "L1", "icao": "VHHH", "horizon_days": 7, "target_date": "2026-12-21", "targets": ["tmax_c", "tmin_c", "precip_mm", "max_wind_kt"]}
+{"qid": "2026-12-14:VHHH:T+7:L2", "level": "L2", "icao": "VHHH", "horizon_days": 7, "target_date": "2026-12-21", "targets": ["snow_prob", "heavy_rain_prob", "cold_snap_prob"]}
+{"qid": "2026-12-14:HECA:T+1:L1", "level": "L1", "icao": "HECA", "horizon_days": 1, "target_date": "2026-12-15", "targets": ["tmax_c", "tmin_c", "precip_mm", "max_wind_kt"]}
+{"qid": "2026-12-14:HECA:T+1:L2", "level": "L2", "icao": "HECA", "horizon_days": 1, "target_date": "2026-12-15", "targets": ["snow_prob", "heavy_rain_prob", "cold_snap_prob"]}
+{"qid": "2026-12-14:HECA:T+3:L1", "level": "L1", "icao": "HECA", "horizon_days": 3, "target_date": "2026-12-17", "targets": ["tmax_c", "tmin_c", "precip_mm", "max_wind_kt"]}
+{"qid": "2026-12-14:HECA:T+3:L2", "level": "L2", "icao": "HECA", "horizon_days": 3, "target_date": "2026-12-17", "targets": ["snow_prob", "heavy_rain_prob", "cold_snap_prob"]}
+{"qid": "2026-12-14:HECA:T+7:L1", "level": "L1", "icao": "HECA", "horizon_days": 7, "target_date": "2026-12-21", "targets": ["tmax_c", "tmin_c", "precip_mm", "max_wind_kt"]}
+{"qid": "2026-12-14:HECA:T+7:L2", "level": "L2", "icao": "HECA", "horizon_days": 7, "target_date": "2026-12-21", "targets": ["snow_prob", "heavy_rain_prob", "cold_snap_prob"]}
+{"qid": "2026-12-14:ENGM:T+1:L1", "level": "L1", "icao": "ENGM", "horizon_days": 1, "target_date": "2026-12-15", "targets": ["tmax_c", "tmin_c", "precip_mm", "max_wind_kt"]}
+{"qid": "2026-12-14:ENGM:T+1:L2", "level": "L2", "icao": "ENGM", "horizon_days": 1, "target_date": "2026-12-15", "targets": ["snow_prob", "heavy_rain_prob", "cold_snap_prob"]}
+{"qid": "2026-12-14:ENGM:T+3:L1", "level": "L1", "icao": "ENGM", "horizon_days": 3, "target_date": "2026-12-17", "targets": ["tmax_c", "tmin_c", "precip_mm", "max_wind_kt"]}
+{"qid": "2026-12-14:ENGM:T+3:L2", "level": "L2", "icao": "ENGM", "horizon_days": 3, "target_date": "2026-12-17", "targets": ["snow_prob", "heavy_rain_prob", "cold_snap_prob"]}
+{"qid": "2026-12-14:ENGM:T+7:L1", "level": "L1", "icao": "ENGM", "horizon_days": 7, "target_date": "2026-12-21", "targets": ["tmax_c", "tmin_c", "precip_mm", "max_wind_kt"]}
+{"qid": "2026-12-14:ENGM:T+7:L2", "level": "L2", "icao": "ENGM", "horizon_days": 7, "target_date": "2026-12-21", "targets": ["snow_prob", "heavy_rain_prob", "cold_snap_prob"]}
+{"qid": "2026-12-14:LEMD:T+1:L1", "level": "L1", "icao": "LEMD", "horizon_days": 1, "target_date": "2026-12-15", "targets": ["tmax_c", "tmin_c", "precip_mm", "max_wind_kt"]}
+{"qid": "2026-12-14:LEMD:T+1:L2", "level": "L2", "icao": "LEMD", "horizon_days": 1, "target_date": "2026-12-15", "targets": ["snow_prob", "heavy_rain_prob", "cold_snap_prob"]}
+{"qid": "2026-12-14:LEMD:T+3:L1", "level": "L1", "icao": "LEMD", "horizon_days": 3, "target_date": "2026-12-17", "targets": ["tmax_c", "tmin_c", "precip_mm", "max_wind_kt"]}
+{"qid": "2026-12-14:LEMD:T+3:L2", "level": "L2", "icao": "LEMD", "horizon_days": 3, "target_date": "2026-12-17", "targets": ["snow_prob", "heavy_rain_prob", "cold_snap_prob"]}
+{"qid": "2026-12-14:LEMD:T+7:L1", "level": "L1", "icao": "LEMD", "horizon_days": 7, "target_date": "2026-12-21", "targets": ["tmax_c", "tmin_c", "precip_mm", "max_wind_kt"]}
+{"qid": "2026-12-14:LEMD:T+7:L2", "level": "L2", "icao": "LEMD", "horizon_days": 7, "target_date": "2026-12-21", "targets": ["snow_prob", "heavy_rain_prob", "cold_snap_prob"]}
+{"qid": "2026-12-14:PAFA:T+1:L1", "level": "L1", "icao": "PAFA", "horizon_days": 1, "target_date": "2026-12-15", "targets": ["tmax_c", "tmin_c", "precip_mm", "max_wind_kt"]}
+{"qid": "2026-12-14:PAFA:T+1:L2", "level": "L2", "icao": "PAFA", "horizon_days": 1, "target_date": "2026-12-15", "targets": ["snow_prob", "heavy_rain_prob", "cold_snap_prob"]}
+{"qid": "2026-12-14:PAFA:T+3:L1", "level": "L1", "icao": "PAFA", "horizon_days": 3, "target_date": "2026-12-17", "targets": ["tmax_c", "tmin_c", "precip_mm", "max_wind_kt"]}
+{"qid": "2026-12-14:PAFA:T+3:L2", "level": "L2", "icao": "PAFA", "horizon_days": 3, "target_date": "2026-12-17", "targets": ["snow_prob", "heavy_rain_prob", "cold_snap_prob"]}
+{"qid": "2026-12-14:PAFA:T+7:L1", "level": "L1", "icao": "PAFA", "horizon_days": 7, "target_date": "2026-12-21", "targets": ["tmax_c", "tmin_c", "precip_mm", "max_wind_kt"]}
+{"qid": "2026-12-14:PAFA:T+7:L2", "level": "L2", "icao": "PAFA", "horizon_days": 7, "target_date": "2026-12-21", "targets": ["snow_prob", "heavy_rain_prob", "cold_snap_prob"]}
+{"qid": "2026-12-14:ENGM-LEMD:T+1:L3", "level": "L3", "pair": "ENGM-LEMD", "horizon_days": 1, "target_date": "2026-12-15", "targets": ["delta_tmax_c"]}
+{"qid": "2026-12-14:ENGM-LEMD:T+3:L3", "level": "L3", "pair": "ENGM-LEMD", "horizon_days": 3, "target_date": "2026-12-17", "targets": ["delta_tmax_c"]}
+{"qid": "2026-12-14:ENGM-LEMD:T+7:L3", "level": "L3", "pair": "ENGM-LEMD", "horizon_days": 7, "target_date": "2026-12-21", "targets": ["delta_tmax_c"]}
