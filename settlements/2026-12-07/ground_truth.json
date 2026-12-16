@@ -1,6 +1,6 @@
 {
   "pack_date": "2026-12-07",
-  "settled_at_utc": "2026-12-15T19:29:37Z",
+  "settled_at_utc": "2026-12-16T11:43:38Z",
   "matured_dates": [
     "2026-12-08",
     "2026-12-10",
@@ -32,7 +32,7 @@
         "precip_mm": 0.0,
         "max_wind_kt": 6.4,
         "source": "open_meteo_actuals",
-        "metar_n_obs": 2,
+        "metar_n_obs": 0,
         "metar_wx": []
       }
     },
@@ -61,7 +61,7 @@
         "precip_mm": 0.0,
         "max_wind_kt": 8.9,
         "source": "open_meteo_actuals",
-        "metar_n_obs": 2,
+        "metar_n_obs": 0,
         "metar_wx": []
       }
     },
@@ -90,7 +90,7 @@
         "precip_mm": 0.0,
         "max_wind_kt": 10.6,
         "source": "open_meteo_actuals",
-        "metar_n_obs": 2,
+        "metar_n_obs": 0,
         "metar_wx": []
       }
     },
@@ -148,10 +148,8 @@
         "precip_mm": 3.1,
         "max_wind_kt": 8.8,
         "source": "open_meteo_actuals",
-        "metar_n_obs": 2,
-        "metar_wx": [
-          "-SN BR"
-        ]
+        "metar_n_obs": 0,
+        "metar_wx": []
       }
     },
     "SBGR": {
@@ -208,7 +206,7 @@
         "precip_mm": 0.4,
         "max_wind_kt": 6.6,
         "source": "open_meteo_actuals",
-        "metar_n_obs": 1,
+        "metar_n_obs": 0,
         "metar_wx": []
       }
     },
@@ -237,7 +235,7 @@
         "precip_mm": 0.0,
         "max_wind_kt": 9.7,
         "source": "open_meteo_actuals",
-        "metar_n_obs": 2,
+        "metar_n_obs": 0,
         "metar_wx": []
       }
     },
@@ -266,7 +264,7 @@
         "precip_mm": 0.9,
         "max_wind_kt": 8.9,
         "source": "open_meteo_actuals",
-        "metar_n_obs": 2,
+        "metar_n_obs": 0,
         "metar_wx": []
       }
     },
@@ -295,7 +293,7 @@
         "precip_mm": 0.0,
         "max_wind_kt": 6.8,
         "source": "open_meteo_actuals",
-        "metar_n_obs": 2,
+        "metar_n_obs": 0,
         "metar_wx": []
       }
     },
@@ -324,7 +322,7 @@
         "precip_mm": 11.0,
         "max_wind_kt": 7.2,
         "source": "open_meteo_actuals",
-        "metar_n_obs": 2,
+        "metar_n_obs": 0,
         "metar_wx": []
       }
     },
@@ -353,10 +351,8 @@
         "precip_mm": 1.0,
         "max_wind_kt": 7.0,
         "source": "open_meteo_actuals",
-        "metar_n_obs": 2,
-        "metar_wx": [
-          "-SHSN"
-        ]
+        "metar_n_obs": 0,
+        "metar_wx": []
       }
     }
   },
