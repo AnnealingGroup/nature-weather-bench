@@ -1,6 +1,6 @@
 {
   "pack_date": "2026-12-11",
-  "settled_at_utc": "2026-12-18T05:12:16Z",
+  "settled_at_utc": "2026-12-19T05:01:41Z",
   "matured_dates": [
     "2026-12-12",
     "2026-12-14",
@@ -27,12 +27,12 @@
         "metar_wx": []
       },
       "2026-12-18": {
-        "tmax_c": 1.0,
-        "tmin_c": -5.0,
+        "tmax_c": 0.0,
+        "tmin_c": -8.0,
         "precip_mm": 0.0,
-        "max_wind_kt": 17.0,
+        "max_wind_kt": 12.0,
         "source": "noaa_metar+open_meteo",
-        "metar_n_obs": 12,
+        "metar_n_obs": 26,
         "metar_wx": []
       }
     },
@@ -57,13 +57,15 @@
       },
       "2026-12-18": {
         "tmax_c": 3.0,
-        "tmin_c": 2.0,
-        "precip_mm": 2.8,
-        "max_wind_kt": 6.0,
+        "tmin_c": 0.0,
+        "precip_mm": 3.5,
+        "max_wind_kt": 10.0,
         "source": "noaa_metar+open_meteo",
-        "metar_n_obs": 6,
+        "metar_n_obs": 13,
         "metar_wx": [
+          "-RA -SN BR",
           "-RA BR",
+          "-SN BR",
           "BR"
         ]
       }
@@ -88,15 +90,17 @@
         "metar_wx": []
       },
       "2026-12-18": {
-        "tmax_c": 15.0,
-        "tmin_c": 12.0,
-        "precip_mm": 16.4,
-        "max_wind_kt": 6.0,
+        "tmax_c": 14.0,
+        "tmin_c": 10.0,
+        "precip_mm": 4.4,
+        "max_wind_kt": 12.0,
         "source": "noaa_metar+open_meteo",
-        "metar_n_obs": 11,
+        "metar_n_obs": 27,
         "metar_wx": [
-          "-DZ",
-          "-DZ BR"
+          "+SHRA",
+          "-RA",
+          "-SHRA",
+          "-SHRA BR"
         ]
       }
     },
@@ -122,10 +126,10 @@
       "2026-12-18": {
         "tmax_c": 9.0,
         "tmin_c": 8.0,
-        "precip_mm": 11.4,
-        "max_wind_kt": 14.0,
+        "precip_mm": 14.0,
+        "max_wind_kt": 19.0,
         "source": "noaa_metar+open_meteo",
-        "metar_n_obs": 11,
+        "metar_n_obs": 26,
         "metar_wx": [
           "-RA",
           "-RA BR"
@@ -152,12 +156,12 @@
         "metar_wx": []
       },
       "2026-12-18": {
-        "tmax_c": 6.7,
-        "tmin_c": -0.2,
+        "tmax_c": 8.3,
+        "tmin_c": 1.1,
         "precip_mm": 0.0,
-        "max_wind_kt": 4.4,
-        "source": "open_meteo_actuals",
-        "metar_n_obs": 5,
+        "max_wind_kt": 14.0,
+        "source": "noaa_metar+open_meteo",
+        "metar_n_obs": 14,
         "metar_wx": []
       }
     },
@@ -181,12 +185,12 @@
         "metar_wx": []
       },
       "2026-12-18": {
-        "tmax_c": 6.0,
-        "tmin_c": 5.0,
-        "precip_mm": 0.1,
-        "max_wind_kt": 6.0,
+        "tmax_c": 8.0,
+        "tmin_c": 3.0,
+        "precip_mm": 0.4,
+        "max_wind_kt": 17.0,
         "source": "noaa_metar+open_meteo",
-        "metar_n_obs": 10,
+        "metar_n_obs": 27,
         "metar_wx": []
       }
     },
@@ -211,12 +215,20 @@
       },
       "2026-12-18": {
         "tmax_c": 1.0,
-        "tmin_c": 1.0,
-        "precip_mm": 2.1,
-        "max_wind_kt": 17.0,
+        "tmin_c": 0.0,
+        "precip_mm": 2.2,
+        "max_wind_kt": 12.0,
         "source": "noaa_metar+open_meteo",
-        "metar_n_obs": 11,
-        "metar_wx": []
+        "metar_n_obs": 36,
+        "metar_wx": [
+          "-DZ",
+          "-DZ BR",
+          "-SHSN",
+          "-SN",
+          "BR",
+          "SHSN",
+          "SN"
+        ]
       }
     },
     "OMDB": {
@@ -239,12 +251,12 @@
         "metar_wx": []
       },
       "2026-12-18": {
-        "tmax_c": 25.0,
-        "tmin_c": 23.0,
+        "tmax_c": 26.0,
+        "tmin_c": 24.0,
         "precip_mm": 0.0,
-        "max_wind_kt": 12.0,
+        "max_wind_kt": 14.0,
         "source": "noaa_metar+open_meteo",
-        "metar_n_obs": 11,
+        "metar_n_obs": 25,
         "metar_wx": []
       }
     },
@@ -268,13 +280,18 @@
         "metar_wx": []
       },
       "2026-12-18": {
-        "tmax_c": 20.0,
-        "tmin_c": 18.0,
-        "precip_mm": 8.5,
-        "max_wind_kt": 6.0,
+        "tmax_c": 31.0,
+        "tmin_c": 21.0,
+        "precip_mm": 4.5,
+        "max_wind_kt": 14.0,
         "source": "noaa_metar+open_meteo",
-        "metar_n_obs": 6,
-        "metar_wx": []
+        "metar_n_obs": 17,
+        "metar_wx": [
+          "-RA",
+          "-TSRA",
+          "SHRA",
+          "TSRA"
+        ]
       }
     },
     "FAOR": {
@@ -297,12 +314,12 @@
         "metar_wx": []
       },
       "2026-12-18": {
-        "tmax_c": 19.0,
-        "tmin_c": 17.0,
-        "precip_mm": 1.0,
-        "max_wind_kt": 11.0,
+        "tmax_c": 30.0,
+        "tmin_c": 19.0,
+        "precip_mm": 3.6,
+        "max_wind_kt": 12.0,
         "source": "noaa_metar+open_meteo",
-        "metar_n_obs": 7,
+        "metar_n_obs": 23,
         "metar_wx": []
       }
     },
@@ -326,13 +343,18 @@
         "metar_wx": []
       },
       "2026-12-18": {
-        "tmax_c": 29.0,
-        "tmin_c": 24.0,
-        "precip_mm": 1.9,
-        "max_wind_kt": 14.0,
+        "tmax_c": 20.0,
+        "tmin_c": 19.0,
+        "precip_mm": 2.5,
+        "max_wind_kt": 16.0,
         "source": "noaa_metar+open_meteo",
-        "metar_n_obs": 12,
-        "metar_wx": []
+        "metar_n_obs": 32,
+        "metar_wx": [
+          "-DZ",
+          "-RA",
+          "-RA BR",
+          "VCSH"
+        ]
       }
     },
     "EGLL": {
@@ -356,11 +378,11 @@
       },
       "2026-12-18": {
         "tmax_c": 10.0,
-        "tmin_c": 10.0,
-        "precip_mm": 4.5,
+        "tmin_c": 8.0,
+        "precip_mm": 3.7,
         "max_wind_kt": 16.0,
         "source": "noaa_metar+open_meteo",
-        "metar_n_obs": 10,
+        "metar_n_obs": 27,
         "metar_wx": [
           "-RA"
         ]
@@ -415,7 +437,7 @@
       },
       "2026-12-18": {
         "snow": false,
-        "heavy_rain": true,
+        "heavy_rain": false,
         "cold_snap": false
       }
     },
@@ -501,7 +523,7 @@
       "2026-12-18": {
         "snow": false,
         "heavy_rain": false,
-        "cold_snap": true
+        "cold_snap": false
       }
     },
     "SBGR": {
@@ -535,7 +557,7 @@
       "2026-12-18": {
         "snow": false,
         "heavy_rain": false,
-        "cold_snap": true
+        "cold_snap": false
       }
     },
     "RCTP": {
@@ -582,7 +604,7 @@
         "delta_tmax_c": -12.7
       },
       "2026-12-18": {
-        "delta_tmax_c": -8.0
+        "delta_tmax_c": -9.0
       }
     },
     "UUEE-OMDB": {
@@ -593,7 +615,7 @@
         "delta_tmax_c": -30.8
       },
       "2026-12-18": {
-        "delta_tmax_c": -24.0
+        "delta_tmax_c": -25.0
       }
     }
   }
