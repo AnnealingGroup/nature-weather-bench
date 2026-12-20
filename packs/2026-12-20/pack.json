@@ -1,0 +1,3063 @@
+{
+  "schema_version": "1.0",
+  "pack_date": "2026-12-20",
+  "generated_at_utc": "2026-12-20T04:51:28Z",
+  "horizons_days": [
+    1,
+    3,
+    7
+  ],
+  "target_dates": [
+    "2026-12-21",
+    "2026-12-23",
+    "2026-12-27"
+  ],
+  "stations": {
+    "ZBAA": {
+      "meta": {
+        "icao": "ZBAA",
+        "name": "Beijing Capital",
+        "country": "CN",
+        "region": "china",
+        "climate_zone": "continental",
+        "lat": 40.0799,
+        "lon": 116.6031,
+        "elevation_m": 35
+      },
+      "track_a_observations": {
+        "metar_daily_past72h": {
+          "2026-12-19": {
+            "n_obs": 30,
+            "tmax_c": -2.0,
+            "tmin_c": -13.0,
+            "max_wind_kt": 6.0,
+            "snow_observed": false,
+            "rain_observed": false,
+            "sample_wx": []
+          },
+          "2026-12-20": {
+            "n_obs": 10,
+            "tmax_c": 1.0,
+            "tmin_c": -12.0,
+            "max_wind_kt": 6.0,
+            "snow_observed": false,
+            "rain_observed": false,
+            "sample_wx": []
+          }
+        },
+        "recent_metar_raw": [
+          {
+            "time_utc": "2026-12-19T23:00:00Z",
+            "temp_c": -13,
+            "dewp_c": -15,
+            "wspd_kt": 2,
+            "wdir_deg": "VRB",
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR ZBAA 192300Z VRB01MPS CAVOK M13/M15 Q1036 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-19T23:30:00Z",
+            "temp_c": -12,
+            "dewp_c": -14,
+            "wspd_kt": 0,
+            "wdir_deg": 0,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR ZBAA 192330Z 00000MPS CAVOK M12/M14 Q1036 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T00:00:00Z",
+            "temp_c": -12,
+            "dewp_c": -14,
+            "wspd_kt": 2,
+            "wdir_deg": "VRB",
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR ZBAA 200000Z VRB01MPS CAVOK M12/M14 Q1035 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T00:30:00Z",
+            "temp_c": -10,
+            "dewp_c": -13,
+            "wspd_kt": 2,
+            "wdir_deg": "VRB",
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR ZBAA 200030Z VRB01MPS CAVOK M10/M13 Q1035 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T01:00:00Z",
+            "temp_c": -6,
+            "dewp_c": -10,
+            "wspd_kt": 2,
+            "wdir_deg": "VRB",
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR ZBAA 200100Z VRB01MPS CAVOK M06/M10 Q1035 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T01:30:00Z",
+            "temp_c": -5,
+            "dewp_c": -11,
+            "wspd_kt": 2,
+            "wdir_deg": "VRB",
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR ZBAA 200130Z VRB01MPS CAVOK M05/M11 Q1035 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T02:00:00Z",
+            "temp_c": -4,
+            "dewp_c": -11,
+            "wspd_kt": 2,
+            "wdir_deg": "VRB",
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR ZBAA 200200Z VRB01MPS CAVOK M04/M11 Q1035 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T02:30:00Z",
+            "temp_c": -2,
+            "dewp_c": -12,
+            "wspd_kt": 2,
+            "wdir_deg": "VRB",
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR ZBAA 200230Z VRB01MPS CAVOK M02/M12 Q1034 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T03:00:00Z",
+            "temp_c": -2,
+            "dewp_c": -12,
+            "wspd_kt": 4,
+            "wdir_deg": 270,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR ZBAA 200300Z 27002MPS 230V330 CAVOK M02/M12 Q1034 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T03:30:00Z",
+            "temp_c": -1,
+            "dewp_c": -12,
+            "wspd_kt": 4,
+            "wdir_deg": 260,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR ZBAA 200330Z 26002MPS 210V330 CAVOK M01/M12 Q1033 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T04:00:00Z",
+            "temp_c": 0,
+            "dewp_c": -14,
+            "wspd_kt": 6,
+            "wdir_deg": 260,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR ZBAA 200400Z 26003MPS 220V330 CAVOK 00/M14 Q1033 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T04:30:00Z",
+            "temp_c": 1,
+            "dewp_c": -14,
+            "wspd_kt": 4,
+            "wdir_deg": 260,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR ZBAA 200430Z 26002MPS 200V310 CAVOK 01/M14 Q1032 NOSIG"
+          }
+        ],
+        "open_meteo_past_daily": {
+          "2026-12-17": {
+            "tmax_c": 1.5,
+            "tmin_c": -7.5,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 11.0
+          },
+          "2026-12-18": {
+            "tmax_c": -0.2,
+            "tmin_c": -7.1,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 8.6
+          },
+          "2026-12-19": {
+            "tmax_c": 0.3,
+            "tmin_c": -10.0,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 6.5
+          }
+        }
+      },
+      "track_b_nwp_forecasts": {
+        "ecmwf_ifs025": {
+          "2026-12-21": {
+            "tmax_c": 1.7,
+            "tmin_c": -10.0,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 4.1
+          },
+          "2026-12-23": {
+            "tmax_c": 4.0,
+            "tmin_c": -6.6,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 5.1
+          },
+          "2026-12-27": {
+            "tmax_c": 0.4,
+            "tmin_c": -10.3,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 7.0
+          }
+        },
+        "gfs_seamless": {
+          "2026-12-21": {
+            "tmax_c": -0.1,
+            "tmin_c": -7.6,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 4.0
+          },
+          "2026-12-23": {
+            "tmax_c": 0.8,
+            "tmin_c": -5.6,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 4.2
+          },
+          "2026-12-27": {
+            "tmax_c": -1.4,
+            "tmin_c": -7.7,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 5.2
+          }
+        },
+        "icon_seamless": {
+          "2026-12-21": {
+            "tmax_c": 1.4,
+            "tmin_c": -9.3,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 2.1
+          },
+          "2026-12-23": {
+            "tmax_c": 3.5,
+            "tmin_c": -8.9,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 2.4
+          },
+          "2026-12-27": {
+            "tmax_c": null,
+            "tmin_c": null,
+            "precip_mm": null,
+            "snowfall_cm": null,
+            "max_wind_kt": null
+          }
+        }
+      }
+    },
+    "ZSPD": {
+      "meta": {
+        "icao": "ZSPD",
+        "name": "Shanghai Pudong",
+        "country": "CN",
+        "region": "china",
+        "climate_zone": "coastal",
+        "lat": 31.1443,
+        "lon": 121.8083,
+        "elevation_m": 4
+      },
+      "track_a_observations": {
+        "metar_daily_past72h": {
+          "2026-12-19": {
+            "n_obs": 29,
+            "tmax_c": 6.0,
+            "tmin_c": 4.0,
+            "max_wind_kt": 23.0,
+            "snow_observed": false,
+            "rain_observed": true,
+            "sample_wx": [
+              "-RA"
+            ]
+          },
+          "2026-12-20": {
+            "n_obs": 10,
+            "tmax_c": 8.0,
+            "tmin_c": 4.0,
+            "max_wind_kt": 19.0,
+            "snow_observed": false,
+            "rain_observed": false,
+            "sample_wx": []
+          }
+        },
+        "recent_metar_raw": [
+          {
+            "time_utc": "2026-12-19T23:00:00Z",
+            "temp_c": 4,
+            "dewp_c": 1,
+            "wspd_kt": 14,
+            "wdir_deg": 310,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR ZSPD 192300Z 31007MPS CAVOK 04/01 Q1032 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-19T23:30:00Z",
+            "temp_c": 4,
+            "dewp_c": 1,
+            "wspd_kt": 14,
+            "wdir_deg": 320,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR ZSPD 192330Z 32007MPS CAVOK 04/01 Q1033 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T00:00:00Z",
+            "temp_c": 4,
+            "dewp_c": 1,
+            "wspd_kt": 16,
+            "wdir_deg": 320,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR ZSPD 200000Z 32008MPS CAVOK 04/01 Q1032 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T00:30:00Z",
+            "temp_c": 4,
+            "dewp_c": 1,
+            "wspd_kt": 16,
+            "wdir_deg": 320,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR ZSPD 200030Z 32008MPS CAVOK 04/01 Q1033 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T01:00:00Z",
+            "temp_c": 5,
+            "dewp_c": 1,
+            "wspd_kt": 17,
+            "wdir_deg": 320,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR ZSPD 200100Z 32009MPS CAVOK 05/01 Q1033 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T01:30:00Z",
+            "temp_c": 6,
+            "dewp_c": 2,
+            "wspd_kt": 16,
+            "wdir_deg": 320,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR ZSPD 200130Z 32008MPS CAVOK 06/02 Q1033 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T02:00:00Z",
+            "temp_c": 6,
+            "dewp_c": 1,
+            "wspd_kt": 17,
+            "wdir_deg": 320,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR ZSPD 200200Z 32009MPS CAVOK 06/01 Q1033 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T02:30:00Z",
+            "temp_c": 7,
+            "dewp_c": 2,
+            "wspd_kt": 17,
+            "wdir_deg": 320,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR ZSPD 200230Z 32009MPS CAVOK 07/02 Q1033 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T03:00:00Z",
+            "temp_c": 7,
+            "dewp_c": 1,
+            "wspd_kt": 19,
+            "wdir_deg": 310,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR ZSPD 200300Z 31010MPS 9999 FEW026 07/01 Q1033 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T03:30:00Z",
+            "temp_c": 7,
+            "dewp_c": 2,
+            "wspd_kt": 17,
+            "wdir_deg": 320,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR ZSPD 200330Z 32009MPS 9999 FEW026 07/02 Q1032 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T04:00:00Z",
+            "temp_c": 7,
+            "dewp_c": 0,
+            "wspd_kt": 19,
+            "wdir_deg": 320,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR ZSPD 200400Z 32010MPS 9999 FEW026 07/00 Q1032 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T04:30:00Z",
+            "temp_c": 8,
+            "dewp_c": 1,
+            "wspd_kt": 17,
+            "wdir_deg": 330,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR ZSPD 200430Z 33009MPS 9999 SCT030 08/01 Q1032 NOSIG"
+          }
+        ],
+        "open_meteo_past_daily": {
+          "2026-12-17": {
+            "tmax_c": 8.2,
+            "tmin_c": 3.6,
+            "precip_mm": 0.2,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 9.1
+          },
+          "2026-12-18": {
+            "tmax_c": 9.4,
+            "tmin_c": 7.9,
+            "precip_mm": 14.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 13.0
+          },
+          "2026-12-19": {
+            "tmax_c": 8.1,
+            "tmin_c": 3.3,
+            "precip_mm": 20.6,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 15.4
+          }
+        }
+      },
+      "track_b_nwp_forecasts": {
+        "ecmwf_ifs025": {
+          "2026-12-21": {
+            "tmax_c": 5.4,
+            "tmin_c": 1.7,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 7.2
+          },
+          "2026-12-23": {
+            "tmax_c": 13.6,
+            "tmin_c": 11.1,
+            "precip_mm": 2.3,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 7.0
+          },
+          "2026-12-27": {
+            "tmax_c": 6.9,
+            "tmin_c": 0.0,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 5.4
+          }
+        },
+        "gfs_seamless": {
+          "2026-12-21": {
+            "tmax_c": 8.6,
+            "tmin_c": 1.9,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 6.6
+          },
+          "2026-12-23": {
+            "tmax_c": 10.2,
+            "tmin_c": 6.8,
+            "precip_mm": 4.2,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 10.1
+          },
+          "2026-12-27": {
+            "tmax_c": 7.9,
+            "tmin_c": 2.4,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 10.8
+          }
+        },
+        "icon_seamless": {
+          "2026-12-21": {
+            "tmax_c": 5.3,
+            "tmin_c": 0.2,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 7.0
+          },
+          "2026-12-23": {
+            "tmax_c": 11.1,
+            "tmin_c": 7.2,
+            "precip_mm": 2.2,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 7.7
+          },
+          "2026-12-27": {
+            "tmax_c": null,
+            "tmin_c": null,
+            "precip_mm": null,
+            "snowfall_cm": null,
+            "max_wind_kt": null
+          }
+        }
+      }
+    },
+    "ZWWW": {
+      "meta": {
+        "icao": "ZWWW",
+        "name": "Urumqi Diwopu",
+        "country": "CN",
+        "region": "china",
+        "climate_zone": "arid",
+        "lat": 43.9071,
+        "lon": 87.4742,
+        "elevation_m": 648
+      },
+      "track_a_observations": {
+        "metar_daily_past72h": {
+          "2026-12-19": {
+            "n_obs": 30,
+            "tmax_c": -15.0,
+            "tmin_c": -20.0,
+            "max_wind_kt": 6.0,
+            "snow_observed": false,
+            "rain_observed": false,
+            "sample_wx": [
+              "BR",
+              "HZ"
+            ]
+          },
+          "2026-12-20": {
+            "n_obs": 10,
+            "tmax_c": -13.0,
+            "tmin_c": -17.0,
+            "max_wind_kt": 4.0,
+            "snow_observed": false,
+            "rain_observed": false,
+            "sample_wx": []
+          }
+        },
+        "recent_metar_raw": [
+          {
+            "time_utc": "2026-12-19T23:00:00Z",
+            "temp_c": -18,
+            "dewp_c": -21,
+            "wspd_kt": 0,
+            "wdir_deg": 0,
+            "slp_hpa": null,
+            "visib": 4.97,
+            "wx": "",
+            "raw": "METAR ZWWW 192300Z 00000MPS 8000 NSC M18/M21 Q1033 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-19T23:30:00Z",
+            "temp_c": -18,
+            "dewp_c": -21,
+            "wspd_kt": 0,
+            "wdir_deg": 0,
+            "slp_hpa": null,
+            "visib": 4.97,
+            "wx": "",
+            "raw": "METAR ZWWW 192330Z 00000MPS 8000 NSC M18/M21 Q1033 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T00:00:00Z",
+            "temp_c": -17,
+            "dewp_c": -20,
+            "wspd_kt": 2,
+            "wdir_deg": 240,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR ZWWW 200000Z 24001MPS CAVOK M17/M20 Q1033 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T00:30:00Z",
+            "temp_c": -17,
+            "dewp_c": -20,
+            "wspd_kt": 0,
+            "wdir_deg": 0,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR ZWWW 200030Z 00000MPS CAVOK M17/M20 Q1033 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T01:00:00Z",
+            "temp_c": -16,
+            "dewp_c": -19,
+            "wspd_kt": 4,
+            "wdir_deg": 210,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR ZWWW 200100Z 21002MPS CAVOK M16/M19 Q1033 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T01:30:00Z",
+            "temp_c": -15,
+            "dewp_c": -19,
+            "wspd_kt": 2,
+            "wdir_deg": "VRB",
+            "slp_hpa": null,
+            "visib": 4.97,
+            "wx": "",
+            "raw": "METAR ZWWW 200130Z VRB01MPS 8000 NSC M15/M19 Q1033 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T02:00:00Z",
+            "temp_c": -15,
+            "dewp_c": -18,
+            "wspd_kt": 2,
+            "wdir_deg": "VRB",
+            "slp_hpa": null,
+            "visib": 4.97,
+            "wx": "",
+            "raw": "METAR ZWWW 200200Z VRB01MPS 8000 NSC M15/M18 Q1032 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T02:30:00Z",
+            "temp_c": -15,
+            "dewp_c": -19,
+            "wspd_kt": 4,
+            "wdir_deg": 10,
+            "slp_hpa": null,
+            "visib": 4.97,
+            "wx": "",
+            "raw": "METAR ZWWW 200230Z 01002MPS 8000 NSC M15/M19 Q1033 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T03:00:00Z",
+            "temp_c": -16,
+            "dewp_c": -19,
+            "wspd_kt": 2,
+            "wdir_deg": "VRB",
+            "slp_hpa": null,
+            "visib": 4.97,
+            "wx": "",
+            "raw": "METAR ZWWW 200300Z VRB01MPS 8000 NSC M16/M19 Q1033 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T03:30:00Z",
+            "temp_c": -15,
+            "dewp_c": -18,
+            "wspd_kt": 2,
+            "wdir_deg": "VRB",
+            "slp_hpa": null,
+            "visib": 4.97,
+            "wx": "",
+            "raw": "METAR ZWWW 200330Z VRB01MPS 8000 NSC M15/M18 Q1033 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T04:00:00Z",
+            "temp_c": -13,
+            "dewp_c": -18,
+            "wspd_kt": 2,
+            "wdir_deg": "VRB",
+            "slp_hpa": null,
+            "visib": 4.97,
+            "wx": "",
+            "raw": "METAR ZWWW 200400Z VRB01MPS 8000 NSC M13/M18 Q1033 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T04:30:00Z",
+            "temp_c": -13,
+            "dewp_c": -18,
+            "wspd_kt": 2,
+            "wdir_deg": 310,
+            "slp_hpa": null,
+            "visib": 4.97,
+            "wx": "",
+            "raw": "METAR ZWWW 200430Z 31001MPS 8000 NSC M13/M18 Q1033 NOSIG"
+          }
+        ],
+        "open_meteo_past_daily": {
+          "2026-12-17": {
+            "tmax_c": -13.1,
+            "tmin_c": -20.9,
+            "precip_mm": 0.3,
+            "snowfall_cm": 0.21,
+            "max_wind_kt": 2.7
+          },
+          "2026-12-18": {
+            "tmax_c": -16.6,
+            "tmin_c": -28.2,
+            "precip_mm": 0.5,
+            "snowfall_cm": 0.35,
+            "max_wind_kt": 4.1
+          },
+          "2026-12-19": {
+            "tmax_c": -20.3,
+            "tmin_c": -28.2,
+            "precip_mm": 0.4,
+            "snowfall_cm": 0.07,
+            "max_wind_kt": 3.8
+          }
+        }
+      },
+      "track_b_nwp_forecasts": {
+        "ecmwf_ifs025": {
+          "2026-12-21": {
+            "tmax_c": -12.0,
+            "tmin_c": -21.1,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 2.3
+          },
+          "2026-12-23": {
+            "tmax_c": -9.6,
+            "tmin_c": -23.8,
+            "precip_mm": 2.2,
+            "snowfall_cm": 1.47,
+            "max_wind_kt": 3.9
+          },
+          "2026-12-27": {
+            "tmax_c": -14.7,
+            "tmin_c": -22.6,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 0.9
+          }
+        },
+        "gfs_seamless": {
+          "2026-12-21": {
+            "tmax_c": -8.4,
+            "tmin_c": -12.7,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 4.3
+          },
+          "2026-12-23": {
+            "tmax_c": -7.2,
+            "tmin_c": -15.8,
+            "precip_mm": 6.9,
+            "snowfall_cm": 4.83,
+            "max_wind_kt": 13.2
+          },
+          "2026-12-27": {
+            "tmax_c": -11.4,
+            "tmin_c": -17.4,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 4.1
+          }
+        },
+        "icon_seamless": {
+          "2026-12-21": {
+            "tmax_c": -13.6,
+            "tmin_c": -21.6,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 3.3
+          },
+          "2026-12-23": {
+            "tmax_c": -8.6,
+            "tmin_c": -23.5,
+            "precip_mm": 1.5,
+            "snowfall_cm": 1.05,
+            "max_wind_kt": 5.1
+          },
+          "2026-12-27": {
+            "tmax_c": null,
+            "tmin_c": null,
+            "precip_mm": null,
+            "snowfall_cm": null,
+            "max_wind_kt": null
+          }
+        }
+      }
+    },
+    "ZULS": {
+      "meta": {
+        "icao": "ZULS",
+        "name": "Lhasa Gonggar",
+        "country": "CN",
+        "region": "china",
+        "climate_zone": "highland",
+        "lat": 29.2978,
+        "lon": 90.9119,
+        "elevation_m": 3570
+      },
+      "track_a_observations": {
+        "metar_daily_past72h": {},
+        "recent_metar_raw": [],
+        "open_meteo_past_daily": {
+          "2026-12-17": {
+            "tmax_c": 4.2,
+            "tmin_c": -6.3,
+            "precip_mm": 1.1,
+            "snowfall_cm": 0.42,
+            "max_wind_kt": 3.9
+          },
+          "2026-12-18": {
+            "tmax_c": 0.0,
+            "tmin_c": -10.4,
+            "precip_mm": 0.4,
+            "snowfall_cm": 0.28,
+            "max_wind_kt": 7.2
+          },
+          "2026-12-19": {
+            "tmax_c": 5.3,
+            "tmin_c": -11.1,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 3.2
+          }
+        }
+      },
+      "track_b_nwp_forecasts": {
+        "ecmwf_ifs025": {
+          "2026-12-21": {
+            "tmax_c": 13.2,
+            "tmin_c": -0.8,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 2.9
+          },
+          "2026-12-23": {
+            "tmax_c": 15.5,
+            "tmin_c": 1.0,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 4.1
+          },
+          "2026-12-27": {
+            "tmax_c": 13.1,
+            "tmin_c": 1.7,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 3.5
+          }
+        },
+        "gfs_seamless": {
+          "2026-12-21": {
+            "tmax_c": 10.5,
+            "tmin_c": -4.9,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 2.6
+          },
+          "2026-12-23": {
+            "tmax_c": 15.4,
+            "tmin_c": -0.6,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 4.6
+          },
+          "2026-12-27": {
+            "tmax_c": 11.8,
+            "tmin_c": -1.3,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 1.4
+          }
+        },
+        "icon_seamless": {
+          "2026-12-21": {
+            "tmax_c": 15.7,
+            "tmin_c": -8.7,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 17.0
+          },
+          "2026-12-23": {
+            "tmax_c": 16.2,
+            "tmin_c": -5.5,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 15.2
+          },
+          "2026-12-27": {
+            "tmax_c": null,
+            "tmin_c": null,
+            "precip_mm": null,
+            "snowfall_cm": null,
+            "max_wind_kt": null
+          }
+        }
+      }
+    },
+    "OMDB": {
+      "meta": {
+        "icao": "OMDB",
+        "name": "Dubai Intl",
+        "country": "AE",
+        "region": "other_global",
+        "climate_zone": "arid",
+        "lat": 25.2532,
+        "lon": 55.3657,
+        "elevation_m": 19
+      },
+      "track_a_observations": {
+        "metar_daily_past72h": {
+          "2026-12-19": {
+            "n_obs": 29,
+            "tmax_c": 25.0,
+            "tmin_c": 21.0,
+            "max_wind_kt": 21.0,
+            "snow_observed": false,
+            "rain_observed": false,
+            "sample_wx": []
+          },
+          "2026-12-20": {
+            "n_obs": 10,
+            "tmax_c": 21.0,
+            "tmin_c": 20.0,
+            "max_wind_kt": 23.0,
+            "snow_observed": false,
+            "rain_observed": false,
+            "sample_wx": []
+          }
+        },
+        "recent_metar_raw": [
+          {
+            "time_utc": "2026-12-19T22:30:00Z",
+            "temp_c": 22,
+            "dewp_c": 10,
+            "wspd_kt": 21,
+            "wdir_deg": 290,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR OMDB 192230Z 29021KT 9999 SCT045 22/10 Q1020 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-19T23:00:00Z",
+            "temp_c": 21,
+            "dewp_c": 8,
+            "wspd_kt": 17,
+            "wdir_deg": 290,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR OMDB 192300Z 29017KT 9999 SCT045 21/08 Q1020 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T00:00:00Z",
+            "temp_c": 21,
+            "dewp_c": 11,
+            "wspd_kt": 18,
+            "wdir_deg": 290,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR OMDB 200000Z 29018KT 9999 SCT045 21/11 Q1020 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T00:30:00Z",
+            "temp_c": 21,
+            "dewp_c": 10,
+            "wspd_kt": 23,
+            "wdir_deg": 310,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR OMDB 200030Z 31023KT 9999 SCT045 21/10 Q1020 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T01:00:00Z",
+            "temp_c": 20,
+            "dewp_c": 9,
+            "wspd_kt": 23,
+            "wdir_deg": 300,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR OMDB 200100Z 30023KT 9999 SCT045 20/09 Q1021 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T01:30:00Z",
+            "temp_c": 20,
+            "dewp_c": 7,
+            "wspd_kt": 20,
+            "wdir_deg": 300,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR OMDB 200130Z 30020KT 9999 SCT045 20/07 Q1021 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T02:00:00Z",
+            "temp_c": 21,
+            "dewp_c": 6,
+            "wspd_kt": 18,
+            "wdir_deg": 300,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR OMDB 200200Z 30018KT 260V320 9999 SCT045 21/06 Q1021 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T02:30:00Z",
+            "temp_c": 20,
+            "dewp_c": 6,
+            "wspd_kt": 17,
+            "wdir_deg": 300,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR OMDB 200230Z 30017KT 9999 SCT045 20/06 Q1022 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T03:00:00Z",
+            "temp_c": 20,
+            "dewp_c": 7,
+            "wspd_kt": 15,
+            "wdir_deg": 300,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR OMDB 200300Z 30015KT 9999 SCT045 20/07 Q1022 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T03:30:00Z",
+            "temp_c": 20,
+            "dewp_c": 7,
+            "wspd_kt": 16,
+            "wdir_deg": 290,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR OMDB 200330Z 29016KT 9999 SCT045 20/07 Q1022 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T04:00:00Z",
+            "temp_c": 20,
+            "dewp_c": 7,
+            "wspd_kt": 19,
+            "wdir_deg": 300,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR OMDB 200400Z 30019KT 270V340 9999 FEW045 20/07 Q1022 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T04:30:00Z",
+            "temp_c": 20,
+            "dewp_c": 8,
+            "wspd_kt": 19,
+            "wdir_deg": 310,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR OMDB 200430Z 31019KT 9999 FEW045 20/08 Q1022 NOSIG"
+          }
+        ],
+        "open_meteo_past_daily": {
+          "2026-12-17": {
+            "tmax_c": 30.9,
+            "tmin_c": 18.5,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 8.6
+          },
+          "2026-12-18": {
+            "tmax_c": 29.3,
+            "tmin_c": 20.5,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 13.0
+          },
+          "2026-12-19": {
+            "tmax_c": 25.1,
+            "tmin_c": 19.3,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 12.2
+          }
+        }
+      },
+      "track_b_nwp_forecasts": {
+        "ecmwf_ifs025": {
+          "2026-12-21": {
+            "tmax_c": 23.6,
+            "tmin_c": 13.3,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 10.0
+          },
+          "2026-12-23": {
+            "tmax_c": 23.8,
+            "tmin_c": 12.7,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 10.0
+          },
+          "2026-12-27": {
+            "tmax_c": 23.2,
+            "tmin_c": 10.3,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 6.4
+          }
+        },
+        "gfs_seamless": {
+          "2026-12-21": {
+            "tmax_c": 23.7,
+            "tmin_c": 14.4,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 12.0
+          },
+          "2026-12-23": {
+            "tmax_c": 24.5,
+            "tmin_c": 14.2,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 12.5
+          },
+          "2026-12-27": {
+            "tmax_c": 22.7,
+            "tmin_c": 12.4,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 12.3
+          }
+        },
+        "icon_seamless": {
+          "2026-12-21": {
+            "tmax_c": 24.3,
+            "tmin_c": 14.3,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 6.8
+          },
+          "2026-12-23": {
+            "tmax_c": 24.3,
+            "tmin_c": 13.2,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 5.1
+          },
+          "2026-12-27": {
+            "tmax_c": null,
+            "tmin_c": null,
+            "precip_mm": null,
+            "snowfall_cm": null,
+            "max_wind_kt": null
+          }
+        }
+      }
+    },
+    "ENGM": {
+      "meta": {
+        "icao": "ENGM",
+        "name": "Oslo Gardermoen",
+        "country": "NO",
+        "region": "europe",
+        "climate_zone": "high_latitude",
+        "lat": 60.1976,
+        "lon": 11.1004,
+        "elevation_m": 208
+      },
+      "track_a_observations": {
+        "metar_daily_past72h": {
+          "2026-12-19": {
+            "n_obs": 30,
+            "tmax_c": 3.0,
+            "tmin_c": 2.0,
+            "max_wind_kt": 6.0,
+            "snow_observed": false,
+            "rain_observed": true,
+            "sample_wx": [
+              "-DZ",
+              "-DZ -RA BR",
+              "-DZ BR",
+              "-RA",
+              "-RA BR",
+              "-RA DZ",
+              "BR",
+              "DZ RA"
+            ]
+          },
+          "2026-12-20": {
+            "n_obs": 9,
+            "tmax_c": 2.0,
+            "tmin_c": 2.0,
+            "max_wind_kt": 6.0,
+            "snow_observed": false,
+            "rain_observed": true,
+            "sample_wx": [
+              "-DZ"
+            ]
+          }
+        },
+        "recent_metar_raw": [
+          {
+            "time_utc": "2026-12-19T22:50:00Z",
+            "temp_c": 2,
+            "dewp_c": 2,
+            "wspd_kt": 3,
+            "wdir_deg": 80,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR ENGM 192250Z 08003KT 040V120 9999 FEW003 OVC013 02/02 Q0999"
+          },
+          {
+            "time_utc": "2026-12-19T23:20:00Z",
+            "temp_c": 2,
+            "dewp_c": 2,
+            "wspd_kt": 4,
+            "wdir_deg": 70,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR ENGM 192320Z 07004KT 040V100 9999 BKN002 02/02 Q0999"
+          },
+          {
+            "time_utc": "2026-12-19T23:50:00Z",
+            "temp_c": 2,
+            "dewp_c": 1,
+            "wspd_kt": 4,
+            "wdir_deg": 60,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR ENGM 192350Z 06004KT 9999 BKN003 02/01 Q0999"
+          },
+          {
+            "time_utc": "2026-12-20T00:20:00Z",
+            "temp_c": 2,
+            "dewp_c": 2,
+            "wspd_kt": 4,
+            "wdir_deg": 70,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR ENGM 200020Z 07004KT 040V100 9999 BKN004 02/02 Q0999"
+          },
+          {
+            "time_utc": "2026-12-20T00:50:00Z",
+            "temp_c": 2,
+            "dewp_c": 2,
+            "wspd_kt": 5,
+            "wdir_deg": 70,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR ENGM 200050Z 07005KT 9999 FEW003 SCT005 OVC015 02/02 Q0999"
+          },
+          {
+            "time_utc": "2026-12-20T01:20:00Z",
+            "temp_c": 2,
+            "dewp_c": 2,
+            "wspd_kt": 5,
+            "wdir_deg": 70,
+            "slp_hpa": null,
+            "visib": 5.59,
+            "wx": "",
+            "raw": "METAR ENGM 200120Z 07005KT 9000 FEW003 SCT012 BKN016 02/02 Q0999"
+          },
+          {
+            "time_utc": "2026-12-20T01:50:00Z",
+            "temp_c": 2,
+            "dewp_c": 1,
+            "wspd_kt": 4,
+            "wdir_deg": 60,
+            "slp_hpa": null,
+            "visib": 4.97,
+            "wx": "",
+            "raw": "METAR ENGM 200150Z 06004KT 8000 FEW003 SCT005 BKN010 02/01 Q0999"
+          },
+          {
+            "time_utc": "2026-12-20T02:20:00Z",
+            "temp_c": 2,
+            "dewp_c": 1,
+            "wspd_kt": 4,
+            "wdir_deg": 70,
+            "slp_hpa": null,
+            "visib": 4.97,
+            "wx": "",
+            "raw": "METAR ENGM 200220Z 07004KT 8000 SCT004 BKN010 02/01 Q0999"
+          },
+          {
+            "time_utc": "2026-12-20T02:50:00Z",
+            "temp_c": 2,
+            "dewp_c": 1,
+            "wspd_kt": 3,
+            "wdir_deg": 70,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "-DZ",
+            "raw": "METAR ENGM 200250Z 07003KT 9999 -DZ FEW004 BKN013 02/01 Q1000"
+          },
+          {
+            "time_utc": "2026-12-20T03:20:00Z",
+            "temp_c": 2,
+            "dewp_c": 1,
+            "wspd_kt": 5,
+            "wdir_deg": 60,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "-DZ",
+            "raw": "METAR ENGM 200320Z 06005KT 9999 -DZ FEW004 BKN016 02/01 Q0999"
+          },
+          {
+            "time_utc": "2026-12-20T03:50:00Z",
+            "temp_c": 2,
+            "dewp_c": 1,
+            "wspd_kt": 6,
+            "wdir_deg": 40,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR ENGM 200350Z 04006KT 9999 FEW012 BKN017 02/01 Q0999"
+          },
+          {
+            "time_utc": "2026-12-20T04:20:00Z",
+            "temp_c": 2,
+            "dewp_c": 1,
+            "wspd_kt": 5,
+            "wdir_deg": 60,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR ENGM 200420Z 06005KT 9999 FEW005 SCT014 BKN016 02/01 Q0999"
+          }
+        ],
+        "open_meteo_past_daily": {
+          "2026-12-17": {
+            "tmax_c": -1.0,
+            "tmin_c": -3.5,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 2.5
+          },
+          "2026-12-18": {
+            "tmax_c": 1.2,
+            "tmin_c": -3.7,
+            "precip_mm": 5.4,
+            "snowfall_cm": 2.87,
+            "max_wind_kt": 7.7
+          },
+          "2026-12-19": {
+            "tmax_c": 2.5,
+            "tmin_c": 0.8,
+            "precip_mm": 20.1,
+            "snowfall_cm": 5.39,
+            "max_wind_kt": 6.2
+          }
+        }
+      },
+      "track_b_nwp_forecasts": {
+        "ecmwf_ifs025": {
+          "2026-12-21": {
+            "tmax_c": 1.0,
+            "tmin_c": -0.6,
+            "precip_mm": 0.1,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 1.8
+          },
+          "2026-12-23": {
+            "tmax_c": 1.6,
+            "tmin_c": 0.4,
+            "precip_mm": 6.3,
+            "snowfall_cm": 2.66,
+            "max_wind_kt": 7.0
+          },
+          "2026-12-27": {
+            "tmax_c": 1.3,
+            "tmin_c": -6.4,
+            "precip_mm": 0.3,
+            "snowfall_cm": 0.07,
+            "max_wind_kt": 7.7
+          }
+        },
+        "gfs_seamless": {
+          "2026-12-21": {
+            "tmax_c": 0.5,
+            "tmin_c": -1.2,
+            "precip_mm": 0.1,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 1.3
+          },
+          "2026-12-23": {
+            "tmax_c": 3.2,
+            "tmin_c": 1.9,
+            "precip_mm": 6.2,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 8.0
+          },
+          "2026-12-27": {
+            "tmax_c": 5.2,
+            "tmin_c": -2.1,
+            "precip_mm": 7.5,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 10.1
+          }
+        },
+        "icon_seamless": {
+          "2026-12-21": {
+            "tmax_c": 0.4,
+            "tmin_c": -0.0,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 1.4
+          },
+          "2026-12-23": {
+            "tmax_c": 1.1,
+            "tmin_c": -0.0,
+            "precip_mm": 8.7,
+            "snowfall_cm": 2.38,
+            "max_wind_kt": 4.4
+          },
+          "2026-12-27": {
+            "tmax_c": null,
+            "tmin_c": null,
+            "precip_mm": null,
+            "snowfall_cm": null,
+            "max_wind_kt": null
+          }
+        }
+      }
+    },
+    "EGLL": {
+      "meta": {
+        "icao": "EGLL",
+        "name": "London Heathrow",
+        "country": "GB",
+        "region": "europe",
+        "climate_zone": "coastal",
+        "lat": 51.47,
+        "lon": -0.4543,
+        "elevation_m": 25
+      },
+      "track_a_observations": {
+        "metar_daily_past72h": {
+          "2026-12-19": {
+            "n_obs": 30,
+            "tmax_c": 10.0,
+            "tmin_c": 6.0,
+            "max_wind_kt": 13.0,
+            "snow_observed": false,
+            "rain_observed": true,
+            "sample_wx": [
+              "-RA",
+              "-RA -DZ",
+              "-SHRA",
+              "RA"
+            ]
+          },
+          "2026-12-20": {
+            "n_obs": 9,
+            "tmax_c": 9.0,
+            "tmin_c": 8.0,
+            "max_wind_kt": 7.0,
+            "snow_observed": false,
+            "rain_observed": true,
+            "sample_wx": [
+              "-RA",
+              "-RA -DZ"
+            ]
+          }
+        },
+        "recent_metar_raw": [
+          {
+            "time_utc": "2026-12-19T22:50:00Z",
+            "temp_c": 9,
+            "dewp_c": 8,
+            "wspd_kt": 4,
+            "wdir_deg": 80,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "-RA",
+            "raw": "METAR EGLL 192250Z AUTO 08004KT 9999 -RA FEW014/// BKN021/// BKN030/// //////CB 09/08 Q0980 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-19T23:20:00Z",
+            "temp_c": 8,
+            "dewp_c": 8,
+            "wspd_kt": 6,
+            "wdir_deg": 90,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR EGLL 192320Z AUTO 09006KT 9999 FEW013/// SCT017/// BKN022/// //////CB 08/08 Q0980 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-19T23:50:00Z",
+            "temp_c": 8,
+            "dewp_c": 8,
+            "wspd_kt": 4,
+            "wdir_deg": 100,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR EGLL 192350Z AUTO 10004KT 9999 SCT021/// SCT034/// //////CB 08/08 Q0981 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T00:20:00Z",
+            "temp_c": 8,
+            "dewp_c": 8,
+            "wspd_kt": 5,
+            "wdir_deg": 90,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "-RA",
+            "raw": "METAR EGLL 200020Z AUTO 09005KT 9999 -RA SCT015/// BKN021/// BKN048/// //////CB 08/08 Q0981 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T00:50:00Z",
+            "temp_c": 8,
+            "dewp_c": 8,
+            "wspd_kt": 3,
+            "wdir_deg": 70,
+            "slp_hpa": null,
+            "visib": 3.73,
+            "wx": "-RA",
+            "raw": "METAR EGLL 200050Z AUTO 07003KT 6000 -RA FEW016/// SCT027/// BKN044/// //////TCU 08/08 Q0981 TEMPO 4000 RADZ BKN013"
+          },
+          {
+            "time_utc": "2026-12-20T01:20:00Z",
+            "temp_c": 8,
+            "dewp_c": 8,
+            "wspd_kt": 4,
+            "wdir_deg": 60,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR EGLL 200120Z AUTO 06004KT 9999 SCT016/// BKN020/// BKN025/// //////CB 08/08 Q0982 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T01:50:00Z",
+            "temp_c": 9,
+            "dewp_c": 8,
+            "wspd_kt": 4,
+            "wdir_deg": 40,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "-RA",
+            "raw": "METAR EGLL 200150Z AUTO 04004KT 9999 -RA SCT025/// SCT036/// //////TCU 09/08 Q0982 TEMPO 3000 +RA RADZ BKN004"
+          },
+          {
+            "time_utc": "2026-12-20T02:20:00Z",
+            "temp_c": 8,
+            "dewp_c": 8,
+            "wspd_kt": 4,
+            "wdir_deg": 350,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "-RA",
+            "raw": "METAR EGLL 200220Z AUTO 35004KT 9999 -RA BKN045/// //////CB 08/08 Q0982 TEMPO 3000 +RA RADZ BKN004"
+          },
+          {
+            "time_utc": "2026-12-20T02:50:00Z",
+            "temp_c": 9,
+            "dewp_c": 8,
+            "wspd_kt": 4,
+            "wdir_deg": 30,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "-RA -DZ",
+            "raw": "METAR EGLL 200250Z AUTO 03004KT 360V060 9999 -RADZ BKN043/// //////TCU 09/08 Q0983 TEMPO 3000 RADZ BKN004"
+          },
+          {
+            "time_utc": "2026-12-20T03:20:00Z",
+            "temp_c": 8,
+            "dewp_c": 8,
+            "wspd_kt": 5,
+            "wdir_deg": 350,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR EGLL 200320Z AUTO 35005KT 320V020 9999 FEW011/// SCT016/// BKN030/// //////CB 08/08 Q0983 TEMPO RA BKN010"
+          },
+          {
+            "time_utc": "2026-12-20T03:50:00Z",
+            "temp_c": 8,
+            "dewp_c": 8,
+            "wspd_kt": 7,
+            "wdir_deg": 360,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR EGLL 200350Z AUTO 36007KT 9999 FEW013/// SCT019/// BKN028/// //////TCU 08/08 Q0984 TEMPO RA BKN013"
+          },
+          {
+            "time_utc": "2026-12-20T04:20:00Z",
+            "temp_c": 8,
+            "dewp_c": 8,
+            "wspd_kt": 6,
+            "wdir_deg": 350,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "-RA",
+            "raw": "METAR EGLL 200420Z AUTO 35006KT 280V030 9999 -RA SCT006/// BKN010/// BKN018/// //////CB 08/08 Q0984 NOSIG"
+          }
+        ],
+        "open_meteo_past_daily": {
+          "2026-12-17": {
+            "tmax_c": 9.8,
+            "tmin_c": 3.7,
+            "precip_mm": 0.2,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 10.5
+          },
+          "2026-12-18": {
+            "tmax_c": 10.3,
+            "tmin_c": 7.0,
+            "precip_mm": 3.7,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 13.3
+          },
+          "2026-12-19": {
+            "tmax_c": 9.6,
+            "tmin_c": 6.5,
+            "precip_mm": 9.3,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 14.8
+          }
+        }
+      },
+      "track_b_nwp_forecasts": {
+        "ecmwf_ifs025": {
+          "2026-12-21": {
+            "tmax_c": 8.3,
+            "tmin_c": 3.0,
+            "precip_mm": 5.3,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 10.7
+          },
+          "2026-12-23": {
+            "tmax_c": 13.4,
+            "tmin_c": 5.7,
+            "precip_mm": 0.2,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 14.2
+          },
+          "2026-12-27": {
+            "tmax_c": 8.9,
+            "tmin_c": 5.0,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 8.7
+          }
+        },
+        "gfs_seamless": {
+          "2026-12-21": {
+            "tmax_c": 8.5,
+            "tmin_c": 5.8,
+            "precip_mm": 4.1,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 12.8
+          },
+          "2026-12-23": {
+            "tmax_c": 10.7,
+            "tmin_c": 4.8,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 10.4
+          },
+          "2026-12-27": {
+            "tmax_c": 10.9,
+            "tmin_c": 5.1,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 10.4
+          }
+        },
+        "icon_seamless": {
+          "2026-12-21": {
+            "tmax_c": 7.6,
+            "tmin_c": 4.2,
+            "precip_mm": 8.6,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 10.0
+          },
+          "2026-12-23": {
+            "tmax_c": 12.5,
+            "tmin_c": 5.3,
+            "precip_mm": 0.2,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 10.4
+          },
+          "2026-12-27": {
+            "tmax_c": null,
+            "tmin_c": null,
+            "precip_mm": null,
+            "snowfall_cm": null,
+            "max_wind_kt": null
+          }
+        }
+      }
+    },
+    "VIDP": {
+      "meta": {
+        "icao": "VIDP",
+        "name": "New Delhi Indira Gandhi",
+        "country": "IN",
+        "region": "other_global",
+        "climate_zone": "continental",
+        "lat": 28.5562,
+        "lon": 77.1,
+        "elevation_m": 237
+      },
+      "track_a_observations": {
+        "metar_daily_past72h": {
+          "2026-12-19": {
+            "n_obs": 29,
+            "tmax_c": 21.0,
+            "tmin_c": 11.0,
+            "max_wind_kt": 6.0,
+            "snow_observed": false,
+            "rain_observed": false,
+            "sample_wx": [
+              "BR",
+              "HZ"
+            ]
+          },
+          "2026-12-20": {
+            "n_obs": 10,
+            "tmax_c": 16.0,
+            "tmin_c": 10.0,
+            "max_wind_kt": 6.0,
+            "snow_observed": false,
+            "rain_observed": false,
+            "sample_wx": [
+              "BR",
+              "HZ"
+            ]
+          }
+        },
+        "recent_metar_raw": [
+          {
+            "time_utc": "2026-12-19T23:00:00Z",
+            "temp_c": 11,
+            "dewp_c": 8,
+            "wspd_kt": 3,
+            "wdir_deg": 220,
+            "slp_hpa": null,
+            "visib": 1.3,
+            "wx": "BR",
+            "raw": "METAR VIDP 192300Z 22003KT 2100 BR NSC 11/08 Q1019 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-19T23:30:00Z",
+            "temp_c": 11,
+            "dewp_c": 8,
+            "wspd_kt": 3,
+            "wdir_deg": 220,
+            "slp_hpa": null,
+            "visib": 1.24,
+            "wx": "BR",
+            "raw": "METAR VIDP 192330Z 22003KT 2000 R28/P2000 R27/P2000 R29R/P2000 R29L/P2000 BR NSC 11/08 Q1018 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T00:00:00Z",
+            "temp_c": 11,
+            "dewp_c": 8,
+            "wspd_kt": 2,
+            "wdir_deg": "VRB",
+            "slp_hpa": null,
+            "visib": 1.24,
+            "wx": "BR",
+            "raw": "METAR VIDP 200000Z VRB02KT 2000 R28/P2000 R27/P2000 R29R/P2000 R29L/P2000 BR NSC 11/08 Q1019 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T00:30:00Z",
+            "temp_c": 11,
+            "dewp_c": 8,
+            "wspd_kt": 3,
+            "wdir_deg": 240,
+            "slp_hpa": null,
+            "visib": 1.18,
+            "wx": "BR",
+            "raw": "METAR VIDP 200030Z 24003KT 1900 R28/P2000 R27/P2000 R29R/P2000 R29L/P2000 BR NSC 11/08 Q1019 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T01:00:00Z",
+            "temp_c": 11,
+            "dewp_c": 8,
+            "wspd_kt": 3,
+            "wdir_deg": 240,
+            "slp_hpa": null,
+            "visib": 1.18,
+            "wx": "BR",
+            "raw": "METAR VIDP 200100Z 24003KT 1900 R28/P2000 R27/P2000 R29R/P2000 R29L/P2000 BR NSC 11/08 Q1019 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T01:30:00Z",
+            "temp_c": 10,
+            "dewp_c": 8,
+            "wspd_kt": 3,
+            "wdir_deg": 220,
+            "slp_hpa": null,
+            "visib": 1.12,
+            "wx": "BR",
+            "raw": "METAR VIDP 200130Z COR 22003KT 1800 R28/P2000 R27/P2000 R29R/P2000 R29L/P2000 BR FEW100 10/08 Q1020 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T02:00:00Z",
+            "temp_c": 10,
+            "dewp_c": 8,
+            "wspd_kt": 3,
+            "wdir_deg": 240,
+            "slp_hpa": null,
+            "visib": 0.99,
+            "wx": "BR",
+            "raw": "METAR VIDP 200200Z 24003KT 1600 R28/P2000 R27/P2000 R29R/P2000 R29L/P2000 BR FEW100 10/08 Q1020 TEMPO 1500 BR"
+          },
+          {
+            "time_utc": "2026-12-20T02:30:00Z",
+            "temp_c": 11,
+            "dewp_c": 8,
+            "wspd_kt": 3,
+            "wdir_deg": 220,
+            "slp_hpa": null,
+            "visib": 0.81,
+            "wx": "BR",
+            "raw": "METAR VIDP 200230Z 22003KT 1300 R28/P2000 R27/P2000 R29R/P2000 R29L/P2000 BR FEW100 11/08 Q1020 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T03:00:00Z",
+            "temp_c": 12,
+            "dewp_c": 8,
+            "wspd_kt": 5,
+            "wdir_deg": 230,
+            "slp_hpa": null,
+            "visib": 0.81,
+            "wx": "BR",
+            "raw": "METAR VIDP 200300Z 23005KT 1300 R28/P2000 R27/P2000 R29R/P2000 R29L/P2000 BR NSC 12/08 Q1021 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T03:30:00Z",
+            "temp_c": 13,
+            "dewp_c": 8,
+            "wspd_kt": 4,
+            "wdir_deg": 210,
+            "slp_hpa": null,
+            "visib": 0.81,
+            "wx": "HZ",
+            "raw": "METAR VIDP 200330Z 21004KT 1300 R28/P2000 R27/P2000 R29R/P2000 R29L/P2000 HZ NSC 13/08 Q1021 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T04:00:00Z",
+            "temp_c": 15,
+            "dewp_c": 8,
+            "wspd_kt": 3,
+            "wdir_deg": 240,
+            "slp_hpa": null,
+            "visib": 0.81,
+            "wx": "HZ",
+            "raw": "METAR VIDP 200400Z 24003KT 1300 R28/P2000 R27/P2000 R29R/P2000 R29L/P2000 HZ NSC 15/08 Q1022 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T04:30:00Z",
+            "temp_c": 16,
+            "dewp_c": 8,
+            "wspd_kt": 6,
+            "wdir_deg": 240,
+            "slp_hpa": null,
+            "visib": 0.87,
+            "wx": "HZ",
+            "raw": "METAR VIDP 200430Z 24006KT 1400 R28/P2000 R27/P2000 R29R/P2000 R29L/P2000 HZ NSC 16/08 Q1022 BECMG 1500 HZ"
+          }
+        ],
+        "open_meteo_past_daily": {
+          "2026-12-17": {
+            "tmax_c": 19.4,
+            "tmin_c": 8.0,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 4.9
+          },
+          "2026-12-18": {
+            "tmax_c": 19.0,
+            "tmin_c": 8.1,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 7.1
+          },
+          "2026-12-19": {
+            "tmax_c": 19.8,
+            "tmin_c": 7.1,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 2.8
+          }
+        }
+      },
+      "track_b_nwp_forecasts": {
+        "ecmwf_ifs025": {
+          "2026-12-21": {
+            "tmax_c": 22.9,
+            "tmin_c": 10.7,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 4.3
+          },
+          "2026-12-23": {
+            "tmax_c": 20.8,
+            "tmin_c": 11.6,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 3.0
+          },
+          "2026-12-27": {
+            "tmax_c": 23.3,
+            "tmin_c": 13.1,
+            "precip_mm": 9.8,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 9.9
+          }
+        },
+        "gfs_seamless": {
+          "2026-12-21": {
+            "tmax_c": 25.4,
+            "tmin_c": 16.6,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 4.0
+          },
+          "2026-12-23": {
+            "tmax_c": 25.8,
+            "tmin_c": 16.7,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 4.1
+          },
+          "2026-12-27": {
+            "tmax_c": 27.8,
+            "tmin_c": 17.1,
+            "precip_mm": 2.5,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 9.3
+          }
+        },
+        "icon_seamless": {
+          "2026-12-21": {
+            "tmax_c": 22.3,
+            "tmin_c": 9.7,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 3.2
+          },
+          "2026-12-23": {
+            "tmax_c": 23.1,
+            "tmin_c": 12.8,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 2.3
+          },
+          "2026-12-27": {
+            "tmax_c": null,
+            "tmin_c": null,
+            "precip_mm": null,
+            "snowfall_cm": null,
+            "max_wind_kt": null
+          }
+        }
+      }
+    },
+    "WSSS": {
+      "meta": {
+        "icao": "WSSS",
+        "name": "Singapore Changi",
+        "country": "SG",
+        "region": "east_asia",
+        "climate_zone": "tropical",
+        "lat": 1.3644,
+        "lon": 103.9915,
+        "elevation_m": 7
+      },
+      "track_a_observations": {
+        "metar_daily_past72h": {
+          "2026-12-19": {
+            "n_obs": 30,
+            "tmax_c": 31.0,
+            "tmin_c": 26.0,
+            "max_wind_kt": 10.0,
+            "snow_observed": false,
+            "rain_observed": true,
+            "sample_wx": [
+              "-SHRA"
+            ]
+          },
+          "2026-12-20": {
+            "n_obs": 10,
+            "tmax_c": 28.0,
+            "tmin_c": 27.0,
+            "max_wind_kt": 6.0,
+            "snow_observed": false,
+            "rain_observed": true,
+            "sample_wx": [
+              "-SHRA"
+            ]
+          }
+        },
+        "recent_metar_raw": [
+          {
+            "time_utc": "2026-12-19T23:00:00Z",
+            "temp_c": 27,
+            "dewp_c": 25,
+            "wspd_kt": 2,
+            "wdir_deg": "VRB",
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR WSSS 192300Z VRB02KT 9999 FEW016 SCT140 BKN300 27/25 Q1011 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-19T23:30:00Z",
+            "temp_c": 27,
+            "dewp_c": 25,
+            "wspd_kt": 4,
+            "wdir_deg": 330,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR WSSS 192330Z 33004KT 9999 FEW016 FEW018TCU SCT140 27/25 Q1011 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T00:00:00Z",
+            "temp_c": 27,
+            "dewp_c": 25,
+            "wspd_kt": 5,
+            "wdir_deg": 320,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR WSSS 200000Z 32005KT 270V350 9999 FEW016 FEW018TCU BKN270 27/25 Q1012 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T00:30:00Z",
+            "temp_c": 27,
+            "dewp_c": 25,
+            "wspd_kt": 3,
+            "wdir_deg": 320,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR WSSS 200030Z 32003KT 250V360 9999 FEW016 FEW018TCU BKN270 27/25 Q1012 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T01:00:00Z",
+            "temp_c": 28,
+            "dewp_c": 25,
+            "wspd_kt": 5,
+            "wdir_deg": 320,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR WSSS 200100Z 32005KT 280V360 9999 FEW016 FEW018TCU FEW020CB SCT270 28/25 Q1012 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T01:30:00Z",
+            "temp_c": 28,
+            "dewp_c": 25,
+            "wspd_kt": 5,
+            "wdir_deg": 330,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR WSSS 200130Z 33005KT 270V010 9999 FEW016 FEW018TCU FEW020CB SCT270 28/25 Q1012 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T02:00:00Z",
+            "temp_c": 28,
+            "dewp_c": 25,
+            "wspd_kt": 5,
+            "wdir_deg": 330,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR WSSS 200200Z 33005KT 9999 FEW016 FEW018TCU SCT270 28/25 Q1013 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T02:30:00Z",
+            "temp_c": 28,
+            "dewp_c": 25,
+            "wspd_kt": 5,
+            "wdir_deg": 330,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR WSSS 200230Z 33005KT 300V360 9999 FEW016 FEW018TCU SCT160 28/25 Q1013 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T03:00:00Z",
+            "temp_c": 28,
+            "dewp_c": 25,
+            "wspd_kt": 5,
+            "wdir_deg": 340,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR WSSS 200300Z 34005KT 9999 FEW014 FEW017TCU SCT160 28/25 Q1013 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T03:30:00Z",
+            "temp_c": 28,
+            "dewp_c": 25,
+            "wspd_kt": 6,
+            "wdir_deg": 340,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "-SHRA",
+            "raw": "METAR WSSS 200330Z 34006KT 310V010 9999 -SHRA FEW014 FEW017TCU SCT160 28/25 Q1012 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T04:00:00Z",
+            "temp_c": 28,
+            "dewp_c": 25,
+            "wspd_kt": 4,
+            "wdir_deg": 350,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "-SHRA",
+            "raw": "METAR WSSS 200400Z 35004KT 320V030 9999 -SHRA FEW014 FEW016TCU FEW018CB SCT160 28/25 Q1012 NOSIG"
+          },
+          {
+            "time_utc": "2026-12-20T04:30:00Z",
+            "temp_c": 28,
+            "dewp_c": 25,
+            "wspd_kt": 4,
+            "wdir_deg": 350,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "-SHRA",
+            "raw": "METAR WSSS 200430Z 35004KT 9999 -SHRA FEW014 FEW016TCU FEW018CB SCT040 28/25 Q1012 TEMPO FM0450 TL0550 4500 SHRA"
+          }
+        ],
+        "open_meteo_past_daily": {
+          "2026-12-17": {
+            "tmax_c": 26.7,
+            "tmin_c": 25.1,
+            "precip_mm": 24.6,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 5.4
+          },
+          "2026-12-18": {
+            "tmax_c": 31.4,
+            "tmin_c": 25.8,
+            "precip_mm": 7.9,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 5.7
+          },
+          "2026-12-19": {
+            "tmax_c": 30.3,
+            "tmin_c": 24.9,
+            "precip_mm": 16.8,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 6.6
+          }
+        }
+      },
+      "track_b_nwp_forecasts": {
+        "ecmwf_ifs025": {
+          "2026-12-21": {
+            "tmax_c": 30.6,
+            "tmin_c": 24.7,
+            "precip_mm": 1.8,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 8.7
+          },
+          "2026-12-23": {
+            "tmax_c": 29.4,
+            "tmin_c": 24.4,
+            "precip_mm": 12.7,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 6.3
+          },
+          "2026-12-27": {
+            "tmax_c": 28.2,
+            "tmin_c": 24.0,
+            "precip_mm": 28.2,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 6.8
+          }
+        },
+        "gfs_seamless": {
+          "2026-12-21": {
+            "tmax_c": 30.1,
+            "tmin_c": 25.7,
+            "precip_mm": 5.2,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 12.3
+          },
+          "2026-12-23": {
+            "tmax_c": 32.2,
+            "tmin_c": 25.9,
+            "precip_mm": 2.3,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 10.9
+          },
+          "2026-12-27": {
+            "tmax_c": 30.7,
+            "tmin_c": 25.9,
+            "precip_mm": 8.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 11.3
+          }
+        },
+        "icon_seamless": {
+          "2026-12-21": {
+            "tmax_c": 30.2,
+            "tmin_c": 25.8,
+            "precip_mm": 2.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 6.3
+          },
+          "2026-12-23": {
+            "tmax_c": 31.7,
+            "tmin_c": 26.0,
+            "precip_mm": 3.9,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 5.8
+          },
+          "2026-12-27": {
+            "tmax_c": null,
+            "tmin_c": null,
+            "precip_mm": null,
+            "snowfall_cm": null,
+            "max_wind_kt": null
+          }
+        }
+      }
+    },
+    "KDEN": {
+      "meta": {
+        "icao": "KDEN",
+        "name": "Denver Intl",
+        "country": "US",
+        "region": "north_america",
+        "climate_zone": "highland",
+        "lat": 39.8561,
+        "lon": -104.6737,
+        "elevation_m": 1656
+      },
+      "track_a_observations": {
+        "metar_daily_past72h": {
+          "2026-12-19": {
+            "n_obs": 15,
+            "tmax_c": 16.7,
+            "tmin_c": 3.9,
+            "max_wind_kt": 21.0,
+            "snow_observed": false,
+            "rain_observed": false,
+            "sample_wx": []
+          },
+          "2026-12-20": {
+            "n_obs": 4,
+            "tmax_c": 12.2,
+            "tmin_c": 8.9,
+            "max_wind_kt": 18.0,
+            "snow_observed": false,
+            "rain_observed": false,
+            "sample_wx": []
+          }
+        },
+        "recent_metar_raw": [
+          {
+            "time_utc": "2026-12-19T16:53:00Z",
+            "temp_c": 12.2,
+            "dewp_c": -4.4,
+            "wspd_kt": 8,
+            "wdir_deg": 190,
+            "slp_hpa": 1010.5,
+            "visib": "10+",
+            "wx": "",
+            "raw": "METAR KDEN 191653Z 19008KT 10SM FEW080 FEW140 BKN220 12/M04 A2995 RMK AO2 SLP105 T01221044"
+          },
+          {
+            "time_utc": "2026-12-19T17:53:00Z",
+            "temp_c": 15.6,
+            "dewp_c": -5,
+            "wspd_kt": 16,
+            "wdir_deg": 280,
+            "slp_hpa": 1009.1,
+            "visib": "10+",
+            "wx": "",
+            "raw": "METAR KDEN 191753Z 28016G24KT 10SM FEW080 SCT140 BKN220 16/M05 A2994 RMK AO2 SLP091 T01561050 10156 20039 50001"
+          },
+          {
+            "time_utc": "2026-12-19T18:53:00Z",
+            "temp_c": 16.7,
+            "dewp_c": -5.6,
+            "wspd_kt": 21,
+            "wdir_deg": 280,
+            "slp_hpa": 1008.1,
+            "visib": "10+",
+            "wx": "",
+            "raw": "METAR KDEN 191853Z 28021G26KT 10SM FEW090 FEW140 BKN220 17/M06 A2991 RMK AO2 PK WND 27031/1828 SLP081 T01671056"
+          },
+          {
+            "time_utc": "2026-12-19T19:53:00Z",
+            "temp_c": 15.6,
+            "dewp_c": -6.1,
+            "wspd_kt": 19,
+            "wdir_deg": 280,
+            "slp_hpa": 1007.5,
+            "visib": "10+",
+            "wx": "",
+            "raw": "METAR KDEN 191953Z 28019G24KT 10SM FEW090 SCT140 BKN220 16/M06 A2990 RMK AO2 PK WND 28033/1929 SLP075 T01561061"
+          },
+          {
+            "time_utc": "2026-12-19T20:53:00Z",
+            "temp_c": 14.4,
+            "dewp_c": -5.6,
+            "wspd_kt": 14,
+            "wdir_deg": 290,
+            "slp_hpa": 1007.7,
+            "visib": "10+",
+            "wx": "",
+            "raw": "METAR KDEN 192053Z 29014KT 10SM FEW090 SCT140 BKN220 14/M06 A2990 RMK AO2 SLP077 T01441056 56012"
+          },
+          {
+            "time_utc": "2026-12-19T21:53:00Z",
+            "temp_c": 13.9,
+            "dewp_c": -6.7,
+            "wspd_kt": 8,
+            "wdir_deg": 320,
+            "slp_hpa": 1007.9,
+            "visib": "10+",
+            "wx": "",
+            "raw": "METAR KDEN 192153Z 32008KT 10SM FEW090 BKN150 BKN220 14/M07 A2989 RMK AO2 SLP079 T01391067"
+          },
+          {
+            "time_utc": "2026-12-19T22:53:00Z",
+            "temp_c": 13.9,
+            "dewp_c": -6.7,
+            "wspd_kt": 12,
+            "wdir_deg": 300,
+            "slp_hpa": 1007.6,
+            "visib": "10+",
+            "wx": "",
+            "raw": "METAR KDEN 192253Z 30012G20KT 270V340 10SM FEW090 SCT150 BKN220 14/M07 A2989 RMK AO2 SLP076 T01391067"
+          },
+          {
+            "time_utc": "2026-12-19T23:53:00Z",
+            "temp_c": 12.8,
+            "dewp_c": -6.7,
+            "wspd_kt": 9,
+            "wdir_deg": 280,
+            "slp_hpa": 1007.7,
+            "visib": "10+",
+            "wx": "",
+            "raw": "METAR KDEN 192353Z 28009G19KT 10SM FEW090 SCT160 BKN220 13/M07 A2988 RMK AO2 SLP077 ACSL DSNT NW T01281067 10167 20100 58005"
+          },
+          {
+            "time_utc": "2026-12-20T00:53:00Z",
+            "temp_c": 10.6,
+            "dewp_c": -6.7,
+            "wspd_kt": 10,
+            "wdir_deg": 240,
+            "slp_hpa": 1008.7,
+            "visib": "10+",
+            "wx": "",
+            "raw": "METAR KDEN 200053Z 24010KT 10SM FEW160 BKN220 11/M07 A2988 RMK AO2 SLP087 T01061067"
+          },
+          {
+            "time_utc": "2026-12-20T01:53:00Z",
+            "temp_c": 12.2,
+            "dewp_c": -7.2,
+            "wspd_kt": 18,
+            "wdir_deg": 240,
+            "slp_hpa": 1008.6,
+            "visib": "10+",
+            "wx": "",
+            "raw": "METAR KDEN 200153Z 24018G24KT 10SM BKN220 12/M07 A2989 RMK AO2 PK WND 28027/0116 SLP086 T01221072"
+          },
+          {
+            "time_utc": "2026-12-20T02:53:00Z",
+            "temp_c": 11.1,
+            "dewp_c": -7.2,
+            "wspd_kt": 14,
+            "wdir_deg": 290,
+            "slp_hpa": 1010,
+            "visib": "10+",
+            "wx": "",
+            "raw": "METAR KDEN 200253Z 29014KT 10SM BKN220 11/M07 A2990 RMK AO2 SLP100 T01111072 53008"
+          },
+          {
+            "time_utc": "2026-12-20T03:53:00Z",
+            "temp_c": 8.9,
+            "dewp_c": -7.2,
+            "wspd_kt": 12,
+            "wdir_deg": 250,
+            "slp_hpa": 1009.1,
+            "visib": "10+",
+            "wx": "",
+            "raw": "METAR KDEN 200353Z 25012KT 10SM BKN220 09/M07 A2990 RMK AO2 SLP091 T00891072"
+          }
+        ],
+        "open_meteo_past_daily": {
+          "2026-12-17": {
+            "tmax_c": 9.7,
+            "tmin_c": -4.0,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 11.1
+          },
+          "2026-12-18": {
+            "tmax_c": 9.2,
+            "tmin_c": -3.6,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 13.8
+          },
+          "2026-12-19": {
+            "tmax_c": 15.5,
+            "tmin_c": 4.7,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 10.1
+          }
+        }
+      },
+      "track_b_nwp_forecasts": {
+        "ecmwf_ifs025": {
+          "2026-12-21": {
+            "tmax_c": 16.7,
+            "tmin_c": 9.0,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 13.5
+          },
+          "2026-12-23": {
+            "tmax_c": -3.2,
+            "tmin_c": -8.9,
+            "precip_mm": 0.2,
+            "snowfall_cm": 0.14,
+            "max_wind_kt": 8.8
+          },
+          "2026-12-27": {
+            "tmax_c": 11.0,
+            "tmin_c": -2.4,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 10.5
+          }
+        },
+        "gfs_seamless": {
+          "2026-12-21": {
+            "tmax_c": 17.0,
+            "tmin_c": 6.4,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 22.1
+          },
+          "2026-12-23": {
+            "tmax_c": -2.4,
+            "tmin_c": -9.7,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 14.0
+          },
+          "2026-12-27": {
+            "tmax_c": 7.7,
+            "tmin_c": -2.1,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 9.2
+          }
+        },
+        "icon_seamless": {
+          "2026-12-21": {
+            "tmax_c": 17.0,
+            "tmin_c": 6.9,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 17.6
+          },
+          "2026-12-23": {
+            "tmax_c": -2.2,
+            "tmin_c": -8.5,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 17.3
+          },
+          "2026-12-27": {
+            "tmax_c": null,
+            "tmin_c": null,
+            "precip_mm": null,
+            "snowfall_cm": null,
+            "max_wind_kt": null
+          }
+        }
+      }
+    },
+    "NZAA": {
+      "meta": {
+        "icao": "NZAA",
+        "name": "Auckland Intl",
+        "country": "NZ",
+        "region": "other_global",
+        "climate_zone": "coastal",
+        "lat": -37.0082,
+        "lon": 174.785,
+        "elevation_m": 7
+      },
+      "track_a_observations": {
+        "metar_daily_past72h": {
+          "2026-12-19": {
+            "n_obs": 28,
+            "tmax_c": 22.0,
+            "tmin_c": 16.0,
+            "max_wind_kt": 19.0,
+            "snow_observed": false,
+            "rain_observed": false,
+            "sample_wx": []
+          },
+          "2026-12-20": {
+            "n_obs": 10,
+            "tmax_c": 22.0,
+            "tmin_c": 20.0,
+            "max_wind_kt": 20.0,
+            "snow_observed": false,
+            "rain_observed": true,
+            "sample_wx": [
+              "-RA"
+            ]
+          }
+        },
+        "recent_metar_raw": [
+          {
+            "time_utc": "2026-12-19T23:00:00Z",
+            "temp_c": 20,
+            "dewp_c": 11,
+            "wspd_kt": 19,
+            "wdir_deg": 250,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR NZAA 192300Z AUTO 25019KT 9999 SCT033/// SCT045/// 20/11 Q1012"
+          },
+          {
+            "time_utc": "2026-12-19T23:30:00Z",
+            "temp_c": 22,
+            "dewp_c": 12,
+            "wspd_kt": 19,
+            "wdir_deg": 260,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR NZAA 192330Z AUTO 26019KT 9999 FEW035/// SCT047/// 22/12 Q1011"
+          },
+          {
+            "time_utc": "2026-12-20T00:00:00Z",
+            "temp_c": 22,
+            "dewp_c": 13,
+            "wspd_kt": 20,
+            "wdir_deg": 240,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR NZAA 200000Z AUTO 24020KT 9999 FEW036/// BKN060/// BKN070/// 22/13 Q1011"
+          },
+          {
+            "time_utc": "2026-12-20T00:30:00Z",
+            "temp_c": 21,
+            "dewp_c": 14,
+            "wspd_kt": 17,
+            "wdir_deg": 240,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR NZAA 200030Z AUTO 24017KT 9999 FEW030/// SCT043/// BKN075/// 21/14 Q1011"
+          },
+          {
+            "time_utc": "2026-12-20T01:00:00Z",
+            "temp_c": 21,
+            "dewp_c": 12,
+            "wspd_kt": 19,
+            "wdir_deg": 240,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR NZAA 200100Z AUTO 24019KT 9999 FEW034/// SCT045/// 21/12 Q1011"
+          },
+          {
+            "time_utc": "2026-12-20T01:30:00Z",
+            "temp_c": 22,
+            "dewp_c": 12,
+            "wspd_kt": 20,
+            "wdir_deg": 260,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR NZAA 200130Z AUTO 26020KT 9999 SCT036/// SCT044/// 22/12 Q1011"
+          },
+          {
+            "time_utc": "2026-12-20T02:00:00Z",
+            "temp_c": 21,
+            "dewp_c": 12,
+            "wspd_kt": 17,
+            "wdir_deg": 240,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR NZAA 200200Z AUTO 24017KT 9999 BKN037/// BKN046/// BKN080/// 21/12 Q1010"
+          },
+          {
+            "time_utc": "2026-12-20T02:30:00Z",
+            "temp_c": 20,
+            "dewp_c": 12,
+            "wspd_kt": 18,
+            "wdir_deg": 250,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR NZAA 200230Z AUTO 25018KT 9999 SCT033/// SCT041/// 20/12 Q1010"
+          },
+          {
+            "time_utc": "2026-12-20T03:00:00Z",
+            "temp_c": 21,
+            "dewp_c": 13,
+            "wspd_kt": 18,
+            "wdir_deg": 240,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR NZAA 200300Z AUTO 24018KT 9999 FEW033/// SCT090/// 21/13 Q1010"
+          },
+          {
+            "time_utc": "2026-12-20T03:30:00Z",
+            "temp_c": 21,
+            "dewp_c": 13,
+            "wspd_kt": 17,
+            "wdir_deg": 250,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR NZAA 200330Z AUTO 25017KT 9999 SCT033/// SCT041/// 21/13 Q1010"
+          },
+          {
+            "time_utc": "2026-12-20T04:00:00Z",
+            "temp_c": 21,
+            "dewp_c": 14,
+            "wspd_kt": 18,
+            "wdir_deg": 250,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "",
+            "raw": "METAR NZAA 200400Z AUTO 25018KT 9999 FEW033/// SCT080/// 21/14 Q1009"
+          },
+          {
+            "time_utc": "2026-12-20T04:30:00Z",
+            "temp_c": 20,
+            "dewp_c": 13,
+            "wspd_kt": 20,
+            "wdir_deg": 250,
+            "slp_hpa": null,
+            "visib": "6+",
+            "wx": "-RA",
+            "raw": "METAR NZAA 200430Z AUTO 25020KT 9999 -RA FEW030/// BKN035/// BKN045/// 20/13 Q1009"
+          }
+        ],
+        "open_meteo_past_daily": {
+          "2026-12-17": {
+            "tmax_c": 23.7,
+            "tmin_c": 10.8,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 9.0
+          },
+          "2026-12-18": {
+            "tmax_c": 24.4,
+            "tmin_c": 17.9,
+            "precip_mm": 2.7,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 7.6
+          },
+          "2026-12-19": {
+            "tmax_c": 23.9,
+            "tmin_c": 15.2,
+            "precip_mm": 4.3,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 13.8
+          }
+        }
+      },
+      "track_b_nwp_forecasts": {
+        "ecmwf_ifs025": {
+          "2026-12-21": {
+            "tmax_c": 20.3,
+            "tmin_c": 15.1,
+            "precip_mm": 3.7,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 20.6
+          },
+          "2026-12-23": {
+            "tmax_c": 22.1,
+            "tmin_c": 12.5,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 8.4
+          },
+          "2026-12-27": {
+            "tmax_c": 22.2,
+            "tmin_c": 15.2,
+            "precip_mm": 0.3,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 15.7
+          }
+        },
+        "gfs_seamless": {
+          "2026-12-21": {
+            "tmax_c": 19.9,
+            "tmin_c": 17.1,
+            "precip_mm": 2.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 21.6
+          },
+          "2026-12-23": {
+            "tmax_c": 20.7,
+            "tmin_c": 14.8,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 10.9
+          },
+          "2026-12-27": {
+            "tmax_c": 22.2,
+            "tmin_c": 15.9,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 14.6
+          }
+        },
+        "icon_seamless": {
+          "2026-12-21": {
+            "tmax_c": 21.6,
+            "tmin_c": 16.6,
+            "precip_mm": 0.3,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 20.4
+          },
+          "2026-12-23": {
+            "tmax_c": 23.5,
+            "tmin_c": 15.8,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 8.2
+          },
+          "2026-12-27": {
+            "tmax_c": null,
+            "tmin_c": null,
+            "precip_mm": null,
+            "snowfall_cm": null,
+            "max_wind_kt": null
+          }
+        }
+      }
+    },
+    "CYYZ": {
+      "meta": {
+        "icao": "CYYZ",
+        "name": "Toronto Pearson",
+        "country": "CA",
+        "region": "north_america",
+        "climate_zone": "continental",
+        "lat": 43.6777,
+        "lon": -79.6248,
+        "elevation_m": 173
+      },
+      "track_a_observations": {
+        "metar_daily_past72h": {
+          "2026-12-19": {
+            "n_obs": 20,
+            "tmax_c": -1.0,
+            "tmin_c": -5.0,
+            "max_wind_kt": 7.0,
+            "snow_observed": true,
+            "rain_observed": false,
+            "sample_wx": [
+              "-SHSN"
+            ]
+          },
+          "2026-12-20": {
+            "n_obs": 8,
+            "tmax_c": 0.0,
+            "tmin_c": -1.0,
+            "max_wind_kt": 9.0,
+            "snow_observed": true,
+            "rain_observed": false,
+            "sample_wx": [
+              "-SN"
+            ]
+          }
+        },
+        "recent_metar_raw": [
+          {
+            "time_utc": "2026-12-19T20:00:00Z",
+            "temp_c": -1,
+            "dewp_c": -5,
+            "wspd_kt": 4,
+            "wdir_deg": 200,
+            "slp_hpa": 1017,
+            "visib": 15,
+            "wx": "",
+            "raw": "METAR CYYZ 192000Z 20004KT 15SM FEW020 BKN051 BKN220 M01/M05 A3000 RMK CU2SC3CI1 SLP170"
+          },
+          {
+            "time_utc": "2026-12-19T21:00:00Z",
+            "temp_c": -1,
+            "dewp_c": -6,
+            "wspd_kt": 5,
+            "wdir_deg": 200,
+            "slp_hpa": 1016.7,
+            "visib": 15,
+            "wx": "",
+            "raw": "METAR CYYZ 192100Z 20005KT 170V240 15SM FEW025 BKN047 M01/M06 A2999 RMK CF1SC6 SLP167"
+          },
+          {
+            "time_utc": "2026-12-19T22:00:00Z",
+            "temp_c": -1,
+            "dewp_c": -7,
+            "wspd_kt": 5,
+            "wdir_deg": 230,
+            "slp_hpa": 1016.1,
+            "visib": 15,
+            "wx": "",
+            "raw": "METAR CYYZ 192200Z 23005KT 15SM FEW025 FEW040 OVC140 M01/M07 A2997 RMK CU1SC2AC6 CU TR SLP161"
+          },
+          {
+            "time_utc": "2026-12-19T23:00:00Z",
+            "temp_c": -1,
+            "dewp_c": -9,
+            "wspd_kt": 5,
+            "wdir_deg": 210,
+            "slp_hpa": 1015.8,
+            "visib": 15,
+            "wx": "",
+            "raw": "METAR CYYZ 192300Z 21005KT 15SM SCT100 BKN130 M01/M09 A2997 RMK AC3AS4 SLP158"
+          },
+          {
+            "time_utc": "2026-12-20T00:00:00Z",
+            "temp_c": -1,
+            "dewp_c": -9,
+            "wspd_kt": 5,
+            "wdir_deg": 190,
+            "slp_hpa": 1015.3,
+            "visib": 15,
+            "wx": "",
+            "raw": "METAR CYYZ 200000Z 19005KT 15SM FEW090 BKN110 M01/M09 A2995 RMK AC1AC7 AC TR SLP153"
+          },
+          {
+            "time_utc": "2026-12-20T01:00:00Z",
+            "temp_c": -1,
+            "dewp_c": -8,
+            "wspd_kt": 5,
+            "wdir_deg": 180,
+            "slp_hpa": 1014.7,
+            "visib": 15,
+            "wx": "",
+            "raw": "METAR CYYZ 200100Z 18005KT 15SM SCT044 BKN081 M01/M08 A2993 RMK SC3AC3 SLP147"
+          },
+          {
+            "time_utc": "2026-12-20T02:00:00Z",
+            "temp_c": 0,
+            "dewp_c": -7,
+            "wspd_kt": 6,
+            "wdir_deg": 190,
+            "slp_hpa": 1013.9,
+            "visib": 15,
+            "wx": "",
+            "raw": "METAR CYYZ 200200Z 19006KT 15SM BKN041 BKN100 M00/M07 A2991 RMK SC7AC1 AC TR SLP139"
+          },
+          {
+            "time_utc": "2026-12-20T03:00:00Z",
+            "temp_c": 0,
+            "dewp_c": -6,
+            "wspd_kt": 5,
+            "wdir_deg": 180,
+            "slp_hpa": 1012.9,
+            "visib": 5,
+            "wx": "-SN",
+            "raw": "METAR CYYZ 200300Z 18005KT 150V220 5SM -SN OVC035 M00/M06 A2988 RMK SN3SC5 SLP129"
+          },
+          {
+            "time_utc": "2026-12-20T03:10:00Z",
+            "temp_c": -1,
+            "dewp_c": -5,
+            "wspd_kt": 9,
+            "wdir_deg": 180,
+            "slp_hpa": 1012.8,
+            "visib": 2,
+            "wx": "-SN",
+            "raw": "SPECI CYYZ 200310Z 18009KT 2SM -SN OVC024 M01/M05 A2988 RMK SN6SC2 SLP128"
+          },
+          {
+            "time_utc": "2026-12-20T03:21:00Z",
+            "temp_c": -1,
+            "dewp_c": -4,
+            "wspd_kt": 6,
+            "wdir_deg": 170,
+            "slp_hpa": 1012.6,
+            "visib": 3,
+            "wx": "-SN",
+            "raw": "SPECI CYYZ 200321Z 17006KT 3SM -SN OVC029 M01/M04 A2987 RMK SN6SC2 SLP126"
+          },
+          {
+            "time_utc": "2026-12-20T03:46:00Z",
+            "temp_c": -1,
+            "dewp_c": -3,
+            "wspd_kt": 6,
+            "wdir_deg": 160,
+            "slp_hpa": 1012.4,
+            "visib": 2,
+            "wx": "-SN",
+            "raw": "SPECI CYYZ 200346Z 16006KT 2SM -SN BKN020 OVC050 M01/M03 A2987 RMK SN6SC1SC1 SLP124"
+          },
+          {
+            "time_utc": "2026-12-20T04:00:00Z",
+            "temp_c": -1,
+            "dewp_c": -3,
+            "wspd_kt": 5,
+            "wdir_deg": 160,
+            "slp_hpa": 1012.2,
+            "visib": 5,
+            "wx": "-SN",
+            "raw": "METAR CYYZ 200400Z 16005KT 5SM -SN BKN012 OVC056 M01/M03 A2986 RMK SN5ST1SC2 SLP122"
+          }
+        ],
+        "open_meteo_past_daily": {
+          "2026-12-17": {
+            "tmax_c": 2.6,
+            "tmin_c": -4.0,
+            "precip_mm": 0.1,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 7.4
+          },
+          "2026-12-18": {
+            "tmax_c": 3.2,
+            "tmin_c": -1.1,
+            "precip_mm": 0.3,
+            "snowfall_cm": 0.07,
+            "max_wind_kt": 10.7
+          },
+          "2026-12-19": {
+            "tmax_c": -0.1,
+            "tmin_c": -4.3,
+            "precip_mm": 0.3,
+            "snowfall_cm": 0.07,
+            "max_wind_kt": 6.8
+          }
+        }
+      },
+      "track_b_nwp_forecasts": {
+        "ecmwf_ifs025": {
+          "2026-12-21": {
+            "tmax_c": 3.3,
+            "tmin_c": -0.0,
+            "precip_mm": 3.0,
+            "snowfall_cm": 1.05,
+            "max_wind_kt": 11.5
+          },
+          "2026-12-23": {
+            "tmax_c": 8.5,
+            "tmin_c": 4.4,
+            "precip_mm": 2.4,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 8.0
+          },
+          "2026-12-27": {
+            "tmax_c": 2.9,
+            "tmin_c": -0.0,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 3.9
+          }
+        },
+        "gfs_seamless": {
+          "2026-12-21": {
+            "tmax_c": 3.4,
+            "tmin_c": 0.0,
+            "precip_mm": 3.0,
+            "snowfall_cm": 0.63,
+            "max_wind_kt": 13.9
+          },
+          "2026-12-23": {
+            "tmax_c": 7.4,
+            "tmin_c": 3.8,
+            "precip_mm": 12.2,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 8.1
+          },
+          "2026-12-27": {
+            "tmax_c": 4.3,
+            "tmin_c": 0.2,
+            "precip_mm": 0.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 12.7
+          }
+        },
+        "icon_seamless": {
+          "2026-12-21": {
+            "tmax_c": 4.5,
+            "tmin_c": 0.5,
+            "precip_mm": 0.8,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 11.2
+          },
+          "2026-12-23": {
+            "tmax_c": 9.3,
+            "tmin_c": 5.7,
+            "precip_mm": 17.0,
+            "snowfall_cm": 0.0,
+            "max_wind_kt": 4.6
+          },
+          "2026-12-27": {
+            "tmax_c": null,
+            "tmin_c": null,
+            "precip_mm": null,
+            "snowfall_cm": null,
+            "max_wind_kt": null
+          }
+        }
+      }
+    }
+  },
+  "l3_gradient_pairs": [
+    {
+      "pair": "ZBAA-ZSPD",
+      "station_a": "ZBAA",
+      "station_b": "ZSPD",
+      "description": "Beijing-Shanghai N-S thermal gradient"
+    },
+    {
+      "pair": "ZBAA-ZULS",
+      "station_a": "ZBAA",
+      "station_b": "ZULS",
+      "description": "Beijing-Lhasa lowland-plateau gradient"
+    }
+  ]
+}
