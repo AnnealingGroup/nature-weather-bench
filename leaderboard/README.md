@@ -1,16 +1,16 @@
 # Nature Weather Bench Leaderboard
 
-Updated (UTC): `2026-12-27T05:38:08Z`
+Updated (UTC): `2026-12-28T06:13:00Z`
 
 Unified task: all models and tool-enabled agents are evaluated on the exact same daily station packs (L1 station point, L2 extreme event probabilities, L3 cross-station thermal gradients) against real-world NOAA METAR & Open-Meteo observations.
 
 | Rank | Model / Agent | Category | Tool Usage | Packs | Composite ↑ | Tmax MAE (°C) ↓ | Tmin MAE (°C) ↓ | Precip MAE (mm) ↓ | L2 Brier ↓ | L3 Grad MAE (°C) ↓ |
 | :---: | --- | :---: | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 1 | `ensemble_mean` | `nwp_ensemble` | - | 22 | **0.720** | 1.578 | 1.725 | 1.777 | 0.053 | 2.745 |
-| 2 | `ecmwf_ifs025` | `nwp_physics` | - | 22 | **0.685** | 1.675 | 1.662 | 2.032 | 0.067 | 2.612 |
-| 3 | `gfs_seamless` | `nwp_physics` | - | 22 | **0.655** | 2.031 | 2.407 | 2.109 | 0.067 | 3.231 |
-| 4 | `icon_seamless` | `nwp_physics` | - | 22 | **0.645** | 1.379 | 1.809 | 1.522 | 0.059 | 2.765 |
-| 5 | `persistence` | `reference_baseline` | - | 22 | **0.577** | 4.208 | 4.259 | 3.520 | 0.054 | 5.714 |
+| 1 | `ensemble_mean` | `nwp_ensemble` | - | 23 | **0.724** | 1.722 | 1.665 | 1.720 | 0.052 | 2.487 |
+| 2 | `ecmwf_ifs025` | `nwp_physics` | - | 23 | **0.683** | 1.799 | 1.595 | 1.830 | 0.067 | 2.570 |
+| 3 | `icon_seamless` | `nwp_physics` | - | 23 | **0.655** | 1.478 | 1.664 | 1.616 | 0.057 | 2.746 |
+| 4 | `gfs_seamless` | `nwp_physics` | - | 23 | **0.655** | 2.212 | 2.378 | 2.144 | 0.065 | 2.856 |
+| 5 | `persistence` | `reference_baseline` | - | 23 | **0.587** | 4.300 | 4.341 | 3.469 | 0.053 | 6.639 |
 | 6 | `claude-code-deepseek-agent` | `llm_agent` | 21 calls (Bash:21) | 2 | **0.553** | - | - | - | 0.054 | - |
 | 7 | `ecmwf_aifs025_single` | `ai_weather` | - | 1 | **0.248** | - | - | - | 0.064 | - |
 | 8 | `ncep_aigfs025` | `ai_weather` | - | 1 | **0.235** | - | - | - | 0.074 | - |
