@@ -3,18 +3,18 @@
     "model": "ensemble_mean",
     "category": "nwp_ensemble",
     "pack_date": "2026-12-22",
-    "composite_score": 0.7131,
-    "raw_composite": 0.7131,
+    "composite_score": 0.7569,
+    "raw_composite": 0.7569,
     "completeness": 1.0,
     "l1": {
       "tmax_c": {
-        "mae": 1.5425,
-        "rmse": 2.1603,
+        "mae": 1.1814,
+        "rmse": 1.6562,
         "n": 36
       },
       "tmin_c": {
-        "mae": 1.4431,
-        "rmse": 1.9157,
+        "mae": 1.1764,
+        "rmse": 1.487,
         "n": 36
       },
       "precip_mm": {
@@ -23,8 +23,8 @@
         "n": 36
       },
       "max_wind_kt": {
-        "mae": 2.1772,
-        "rmse": 2.8585,
+        "mae": 1.7133,
+        "rmse": 2.541,
         "n": 36
       }
     },
@@ -38,8 +38,8 @@
       "n": 108
     },
     "l3": {
-      "delta_tmax_mae": 1.8767,
-      "delta_tmax_rmse": 1.968,
+      "delta_tmax_mae": 0.9767,
+      "delta_tmax_rmse": 1.2012,
       "n": 3
     },
     "missing": {
@@ -52,18 +52,18 @@
     "model": "ecmwf_ifs025",
     "category": "nwp_physics",
     "pack_date": "2026-12-22",
-    "composite_score": 0.6778,
-    "raw_composite": 0.6778,
+    "composite_score": 0.7193,
+    "raw_composite": 0.7193,
     "completeness": 1.0,
     "l1": {
       "tmax_c": {
-        "mae": 1.8361,
-        "rmse": 2.7367,
+        "mae": 1.4028,
+        "rmse": 2.0354,
         "n": 36
       },
       "tmin_c": {
-        "mae": 1.7056,
-        "rmse": 2.6126,
+        "mae": 1.475,
+        "rmse": 2.1392,
         "n": 36
       },
       "precip_mm": {
@@ -72,8 +72,8 @@
         "n": 36
       },
       "max_wind_kt": {
-        "mae": 2.0556,
-        "rmse": 3.1259,
+        "mae": 1.625,
+        "rmse": 2.6421,
         "n": 36
       }
     },
@@ -87,8 +87,8 @@
       "n": 108
     },
     "l3": {
-      "delta_tmax_mae": 2.3667,
-      "delta_tmax_rmse": 2.6864,
+      "delta_tmax_mae": 1.4667,
+      "delta_tmax_rmse": 1.5642,
       "n": 3
     },
     "missing": {
@@ -101,18 +101,18 @@
     "model": "gfs_seamless",
     "category": "nwp_physics",
     "pack_date": "2026-12-22",
-    "composite_score": 0.6562,
-    "raw_composite": 0.6562,
+    "composite_score": 0.6712,
+    "raw_composite": 0.6712,
     "completeness": 1.0,
     "l1": {
       "tmax_c": {
-        "mae": 1.8,
-        "rmse": 2.401,
+        "mae": 1.6444,
+        "rmse": 2.2943,
         "n": 36
       },
       "tmin_c": {
-        "mae": 1.4583,
-        "rmse": 1.7832,
+        "mae": 1.2222,
+        "rmse": 1.5848,
         "n": 36
       },
       "precip_mm": {
@@ -121,8 +121,8 @@
         "n": 36
       },
       "max_wind_kt": {
-        "mae": 3.225,
-        "rmse": 4.0546,
+        "mae": 3.0944,
+        "rmse": 3.975,
         "n": 36
       }
     },
@@ -136,8 +136,8 @@
       "n": 108
     },
     "l3": {
-      "delta_tmax_mae": 2.7667,
-      "delta_tmax_rmse": 3.0773,
+      "delta_tmax_mae": 2.7333,
+      "delta_tmax_rmse": 3.0627,
       "n": 3
     },
     "missing": {
@@ -199,18 +199,18 @@
     "model": "persistence",
     "category": "reference_baseline",
     "pack_date": "2026-12-22",
-    "composite_score": 0.5257,
-    "raw_composite": 0.5257,
+    "composite_score": 0.528,
+    "raw_composite": 0.528,
     "completeness": 1.0,
     "l1": {
       "tmax_c": {
-        "mae": 3.0417,
-        "rmse": 3.816,
+        "mae": 3.2972,
+        "rmse": 4.0446,
         "n": 36
       },
       "tmin_c": {
-        "mae": 2.6833,
-        "rmse": 3.3296,
+        "mae": 2.5139,
+        "rmse": 3.1336,
         "n": 36
       },
       "precip_mm": {
@@ -219,8 +219,8 @@
         "n": 36
       },
       "max_wind_kt": {
-        "mae": 4.5278,
-        "rmse": 5.8781,
+        "mae": 4.4639,
+        "rmse": 5.9669,
         "n": 36
       }
     },
@@ -234,8 +234,8 @@
       "n": 108
     },
     "l3": {
-      "delta_tmax_mae": 7.5,
-      "delta_tmax_rmse": 8.3317,
+      "delta_tmax_mae": 6.6,
+      "delta_tmax_rmse": 7.4597,
       "n": 3
     },
     "missing": {
