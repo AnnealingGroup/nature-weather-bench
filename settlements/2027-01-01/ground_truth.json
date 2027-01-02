@@ -1,0 +1,242 @@
+{
+  "pack_date": "2027-01-01",
+  "settled_at_utc": "2027-01-02T06:04:55Z",
+  "matured_dates": [
+    "2027-01-02"
+  ],
+  "l1_station": {
+    "ZBAA": {
+      "2027-01-02": {
+        "tmax_c": 4.0,
+        "tmin_c": -1.0,
+        "precip_mm": 0.0,
+        "max_wind_kt": 17.0,
+        "source": "noaa_metar+open_meteo",
+        "metar_n_obs": 12,
+        "metar_wx": []
+      }
+    },
+    "ZYHB": {
+      "2027-01-02": {
+        "tmax_c": -18.0,
+        "tmin_c": -26.0,
+        "precip_mm": 0.0,
+        "max_wind_kt": 8.0,
+        "source": "noaa_metar+open_meteo",
+        "metar_n_obs": 6,
+        "metar_wx": []
+      }
+    },
+    "ZWWW": {
+      "2027-01-02": {
+        "tmax_c": -15.0,
+        "tmin_c": -20.0,
+        "precip_mm": 0.3,
+        "max_wind_kt": 4.0,
+        "source": "noaa_metar+open_meteo",
+        "metar_n_obs": 12,
+        "metar_wx": [
+          "BR"
+        ]
+      }
+    },
+    "ZULS": {
+      "2027-01-02": {
+        "tmax_c": 8.3,
+        "tmin_c": -2.1,
+        "precip_mm": 0.0,
+        "max_wind_kt": 4.1,
+        "source": "open_meteo_actuals",
+        "metar_n_obs": 0,
+        "metar_wx": []
+      }
+    },
+    "KMIA": {
+      "2027-01-02": {
+        "tmax_c": 19.4,
+        "tmin_c": 16.7,
+        "precip_mm": 0.2,
+        "max_wind_kt": 5.0,
+        "source": "noaa_metar+open_meteo",
+        "metar_n_obs": 6,
+        "metar_wx": []
+      }
+    },
+    "LFPG": {
+      "2027-01-02": {
+        "tmax_c": 3.0,
+        "tmin_c": 1.0,
+        "precip_mm": 0.1,
+        "max_wind_kt": 9.0,
+        "source": "noaa_metar+open_meteo",
+        "metar_n_obs": 13,
+        "metar_wx": []
+      }
+    },
+    "KDEN": {
+      "2027-01-02": {
+        "tmax_c": 7.2,
+        "tmin_c": 2.2,
+        "precip_mm": 0.0,
+        "max_wind_kt": 12.0,
+        "source": "noaa_metar+open_meteo",
+        "metar_n_obs": 6,
+        "metar_wx": []
+      }
+    },
+    "VHHH": {
+      "2027-01-02": {
+        "tmax_c": 18.0,
+        "tmin_c": 15.0,
+        "precip_mm": 0.0,
+        "max_wind_kt": 15.0,
+        "source": "noaa_metar+open_meteo",
+        "metar_n_obs": 13,
+        "metar_wx": []
+      }
+    },
+    "HECA": {
+      "2027-01-02": {
+        "tmax_c": 11.0,
+        "tmin_c": 8.0,
+        "precip_mm": 0.0,
+        "max_wind_kt": 9.0,
+        "source": "noaa_metar+open_meteo",
+        "metar_n_obs": 13,
+        "metar_wx": []
+      }
+    },
+    "RJCC": {
+      "2027-01-02": {
+        "tmax_c": -4.0,
+        "tmin_c": -9.0,
+        "precip_mm": 0.2,
+        "max_wind_kt": 10.0,
+        "source": "noaa_metar+open_meteo",
+        "metar_n_obs": 12,
+        "metar_wx": []
+      }
+    },
+    "VIDP": {
+      "2027-01-02": {
+        "tmax_c": 17.0,
+        "tmin_c": 9.0,
+        "precip_mm": 0.0,
+        "max_wind_kt": 7.0,
+        "source": "noaa_metar+open_meteo",
+        "metar_n_obs": 13,
+        "metar_wx": [
+          "BR",
+          "HZ"
+        ]
+      }
+    },
+    "KLAX": {
+      "2027-01-02": {
+        "tmax_c": 13.9,
+        "tmin_c": 12.2,
+        "precip_mm": 13.3,
+        "max_wind_kt": 11.0,
+        "source": "noaa_metar+open_meteo",
+        "metar_n_obs": 6,
+        "metar_wx": [
+          "-RA",
+          "-RA BR"
+        ]
+      }
+    }
+  },
+  "l2_events": {
+    "ZBAA": {
+      "2027-01-02": {
+        "snow": false,
+        "heavy_rain": false,
+        "cold_snap": false
+      }
+    },
+    "ZYHB": {
+      "2027-01-02": {
+        "snow": false,
+        "heavy_rain": false,
+        "cold_snap": false
+      }
+    },
+    "ZWWW": {
+      "2027-01-02": {
+        "snow": false,
+        "heavy_rain": false,
+        "cold_snap": false
+      }
+    },
+    "ZULS": {
+      "2027-01-02": {
+        "snow": false,
+        "heavy_rain": false,
+        "cold_snap": false
+      }
+    },
+    "KMIA": {
+      "2027-01-02": {
+        "snow": false,
+        "heavy_rain": false,
+        "cold_snap": false
+      }
+    },
+    "LFPG": {
+      "2027-01-02": {
+        "snow": false,
+        "heavy_rain": false,
+        "cold_snap": true
+      }
+    },
+    "KDEN": {
+      "2027-01-02": {
+        "snow": false,
+        "heavy_rain": false,
+        "cold_snap": true
+      }
+    },
+    "VHHH": {
+      "2027-01-02": {
+        "snow": false,
+        "heavy_rain": false,
+        "cold_snap": false
+      }
+    },
+    "HECA": {
+      "2027-01-02": {
+        "snow": false,
+        "heavy_rain": false,
+        "cold_snap": true
+      }
+    },
+    "RJCC": {
+      "2027-01-02": {
+        "snow": false,
+        "heavy_rain": false,
+        "cold_snap": false
+      }
+    },
+    "VIDP": {
+      "2027-01-02": {
+        "snow": false,
+        "heavy_rain": false,
+        "cold_snap": false
+      }
+    },
+    "KLAX": {
+      "2027-01-02": {
+        "snow": false,
+        "heavy_rain": true,
+        "cold_snap": false
+      }
+    }
+  },
+  "l3_gradients": {
+    "ZBAA-ZULS": {
+      "2027-01-02": {
+        "delta_tmax_c": -4.3
+      }
+    }
+  }
+}
